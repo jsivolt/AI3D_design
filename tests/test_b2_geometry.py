@@ -152,3 +152,13 @@ def test_step_round_trip(tmp_path):
     assert back.volume == pytest.approx(g.volume, rel=1e-6)
     assert back.size == pytest.approx(g.size, abs=1e-5)
     assert back.is_valid and back.solid_count == 1
+
+
+def test_sphere_stl_needs_degenerate_face_removal(tmp_path):
+    import trimesh
+    from ai_cad.exporters.io import export_stl
+    export_stl(sphere(20).native, tmp_path / "raw.stl")
+    export_stl(sphere(20).native, tmp_path / "clean.stl", drop_degenerate=True)
+    assert not trimesh.load(str(tmp_path / "raw.stl"), force="mesh").is_watertight  # OCC pole triangles have zero area
+    m = trimesh.load(str(tmp_path / "clean.stl"), force="mesh")
+    assert m.is_watertight and m.volume == pytest.approx(analytic_volume("sphere", diameter=20), rel=0.01)

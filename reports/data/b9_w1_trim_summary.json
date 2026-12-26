@@ -1,0 +1,144 @@
+{
+  "label": "w1_trim",
+  "workers": 1,
+  "release_memory_after_job": true,
+  "jobs_planned": 100,
+  "jobs_run": 100,
+  "wall_s": 99.4,
+  "throughput_jobs_per_min": 60.36,
+  "valid_jobs": 99,
+  "valid_success": 99,
+  "valid_success_rate": 1.0,
+  "overall_warning_or_pass": 99,
+  "injected_failures": 1,
+  "injected_failed_as_expected": 1,
+  "jobs_after_injection": 49,
+  "jobs_after_injection_ok": 49,
+  "latency_total_s": {
+    "n": 99,
+    "p50": 0.442,
+    "p95": 3.27,
+    "max": 3.361,
+    "mean": 0.9
+  },
+  "latency_wall_s": {
+    "n": 99,
+    "p50": 0.443,
+    "p95": 3.277,
+    "max": 3.608,
+    "mean": 0.904
+  },
+  "build_s": {
+    "n": 99,
+    "p50": 0.07,
+    "p95": 0.716,
+    "max": 0.734,
+    "mean": 0.208
+  },
+  "export_s": {
+    "n": 99,
+    "p50": 0.039,
+    "p95": 0.86,
+    "max": 0.921,
+    "mean": 0.162
+  },
+  "validate_s": {
+    "n": 99,
+    "p50": 0.33,
+    "p95": 1.844,
+    "max": 1.902,
+    "mean": 0.529
+  },
+  "latency_first_half_mean_s": 0.901,
+  "latency_second_half_mean_s": 0.907,
+  "per_case_wall_s": {
+    "enclosure": {
+      "n": 12,
+      "p50": 3.272,
+      "p95": 3.472,
+      "max": 3.608,
+      "mean": 3.301
+    },
+    "mounting_plate": {
+      "n": 11,
+      "p50": 0.286,
+      "p95": 0.319,
+      "max": 0.319,
+      "mean": 0.292
+    },
+    "l_bracket": {
+      "n": 11,
+      "p50": 0.247,
+      "p95": 0.303,
+      "max": 0.32,
+      "mean": 0.259
+    },
+    "pcb_holder": {
+      "n": 11,
+      "p50": 0.726,
+      "p95": 0.759,
+      "max": 0.774,
+      "mean": 0.732
+    },
+    "adjustable_support": {
+      "n": 11,
+      "p50": 0.437,
+      "p95": 0.455,
+      "max": 0.462,
+      "mean": 0.438
+    },
+    "u_bracket": {
+      "n": 10,
+      "p50": 0.3,
+      "p95": 0.317,
+      "max": 0.318,
+      "mean": 0.304
+    },
+    "spacer": {
+      "n": 11,
+      "p50": 0.474,
+      "p95": 0.478,
+      "max": 0.48,
+      "mean": 0.473
+    },
+    "cable_clip": {
+      "n": 11,
+      "p50": 0.428,
+      "p95": 0.439,
+      "max": 0.443,
+      "mean": 0.429
+    },
+    "ventilation_panel": {
+      "n": 11,
+      "p50": 1.637,
+      "p95": 1.648,
+      "max": 1.649,
+      "mean": 1.636
+    }
+  },
+  "worker_pids": [
+    4045563
+  ],
+  "worker_rss_mib_max": 616.4,
+  "worker_hwm_mib_max": 785.0,
+  "worker_threads_max": 10,
+  "worker_fds_max": 13,
+  "cpu_util_pct": 40.4,
+  "mem_available_mib_start": 6159,
+  "mem_available_mib_min": 5704,
+  "mem_available_mib_end": 6096,
+  "swap_used_mib_start": 3868,
+  "swap_used_mib_end": 3868,
+  "swap_in_pages": 17,
+  "swap_out_pages": 0,
+  "temp_c_min": 67.0,
+  "temp_c_max": 92.0,
+  "load1_max": 1.955078125,
+  "tmp_residue_before": 0,
+  "tmp_residue_after": 0,
+  "paused_events": 0,
+  "pause_reasons": [],
+  "rss_slope_mib_per_job": 0.5497,
+  "rss_first10_mean_mib": 553.5,
+  "rss_last10_mean_mib": 614.1
+}

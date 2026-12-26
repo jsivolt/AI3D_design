@@ -1,0 +1,15 @@
+........................................................................ [ 40%]
+........................................................................ [ 80%]
+....................................                                     [100%]
+============================= slowest 10 durations =============================
+19.09s call     tests/test_cli.py::test_calibration_cli
+14.94s setup    tests/test_calibration.py::test_all_valid_and_expected_solids
+9.97s call     tests/test_cli.py::test_generate_validate_info
+7.88s call     tests/test_cli.py::test_errors_give_nonzero_exit
+5.32s call     tests/test_cli.py::test_generate_with_override
+5.07s call     tests/test_calibration.py::test_cylinder_hole_diameters
+4.36s call     tests/test_calibration.py::test_screw_hole_diameters
+3.38s call     tests/test_b9_integration.py::test_config_to_validated_exports[enclosure]
+3.21s call     tests/test_b3_templates.py::test_template_generates_valid_models[electronic_enclosure]
+2.28s call     tests/test_b6_slicer.py::test_relative_output_dir_real_slice
+180 passed in 110.82s (0:01:50)

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "material": "TPU",
+  "brand": null,
+  "product": "generic (initial test profile)",
+  "printer_model": "Bambu Lab P1S",
+  "nozzle_diameter_mm": 0.4,
+  "layer_height_mm": 0.2,
+  "nozzle_temp_c": 230.0,
+  "bed_temp_c": 45.0,
+  "print_speed_mm_s": 40.0,
+  "tolerance": {
+    "sliding_fit_gap": 0.4,
+    "press_fit_gap": 0.1,
+    "screw_hole_compensation": 0.1,
+    "xy_deviation": null,
+    "z_deviation": null,
+    "min_wall_thickness": 1.2
+  },
+  "status": "ASSUMED",
+  "field_status": {
+    "xy_deviation": "ASSUMED",
+    "z_deviation": "ASSUMED"
+  },
+  "source": "ASSUMED generic starting value for software tests; not vendor data, not measured",
+  "calibration_date": null,
+  "measured": {},
+  "awaiting_calibration": true,
+  "notes": "xy/z deviation intentionally empty: no measurements exist yet. Awaiting manual calibration.",
+  "version": 1
+}

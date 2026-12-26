@@ -271,11 +271,12 @@ class Assembly:
             raise AssemblyError(f"assembly STEP export failed: {p}")
         return p
 
-    def exploded(self, distance: float = 20.0, mode: str = "radial", axis: Sequence[float] = (0, 0, 1)) -> dict[str, Geometry]:
+    def exploded(self, distance: float = 20.0, mode: str = "radial", axis: Sequence[float] = (0, 0, 1),
+                 order: Optional[Sequence[str]] = None) -> dict[str, Geometry]:
         """Exploded copy of the assembly geometry (assembly coordinates, instance placements untouched).
 
         radial: each instance moves away from the assembly centre by `distance` * unit vector;
-        axis:   instances are stacked along `axis`, ordered by their centre, `distance` apart.
+        axis:   instances are stacked along `axis`, `distance` apart, ordered by their centre (or by explicit `order`, first = not moved).
         """
         geoms = {n: i.geometry() for n, i in self.instances.items()}
         cen = {n: np.array([(a + b) / 2 for a, b in zip(*g.bbox())]) for n, g in geoms.items()}
@@ -290,7 +291,9 @@ class Assembly:
         elif mode == "axis":
             ax = np.array(axis, dtype=float)
             ax /= np.linalg.norm(ax)
-            order = sorted(geoms, key=lambda n: float(cen[n] @ ax))
+            if order is not None and set(order) != set(geoms):
+                raise AssemblyError(f"order must list every instance exactly once: {sorted(geoms)}")
+            order = list(order) if order is not None else sorted(geoms, key=lambda n: float(cen[n] @ ax))
             for k, n in enumerate(order):
                 out[n] = geoms[n].translate(*(ax * distance * k))
         else:

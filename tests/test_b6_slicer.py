@@ -185,3 +185,12 @@ def test_real_offline_slice(tmp_path):
     assert r.extra["build_volume"]["height"] == 250
     assert r.extra["effective_settings"]["printable_height"] is not None
     assert not (tmp_path / "base" / "_datadir").exists()
+
+
+@pytest.mark.skipif(not (HAVE_PROFILES and REAL_CLI and STL.is_file()), reason="Bambu Studio CLI/profiles/STL not available")
+def test_relative_output_dir_real_slice(tmp_path, monkeypatch):
+    """Regression: the slicer runs with cwd=output_dir, so relative paths used to break the real CLI."""
+    monkeypatch.chdir(tmp_path)
+    r = BambuSlicer().slice(STL.resolve(), PROFILES.printer, PROFILES.process, PROFILES.filament, "rel/out")
+    assert r.ok, r.errors
+    assert (tmp_path / "rel" / "out" / "plate_1.gcode").is_file()

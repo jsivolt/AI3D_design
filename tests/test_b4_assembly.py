@@ -131,3 +131,13 @@ def test_pcb_in_enclosure_assembly(tmp_path):
     mx = asm.interference_matrix()
     assert all(r["volume_mm3"] < 1e-3 for r in mx), mx
     assert any(c["status"] == "PASS" for c in asm.check_constraints()) or asm.constraints == []
+
+
+def test_exploded_explicit_order():
+    a = Assembly()
+    a.add(Part("a", box(10, 10, 10)), "a")
+    a.add(Part("b", box(8, 8, 2)), "b", translation=(0, 0, -5))
+    ex = a.exploded(20, "axis", order=["a", "b"])
+    assert ex["b"].center_of_mass[2] == pytest.approx(-4 + 20)
+    with pytest.raises(AssemblyError):
+        a.exploded(20, "axis", order=["a"])

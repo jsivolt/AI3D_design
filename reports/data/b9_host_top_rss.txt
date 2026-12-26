@@ -1,0 +1,9 @@
+    PID USER       RSS COMMAND
+   1361 sihot    3042092 gnome-shell
+   5319 sihot    2113636 ChatGPT
+   5488 sihot    1072520 ChatGPT
+3682004 sihot    658872 MainThread
+   5054 sihot    395136 ChatGPT
+1086058 sihot    380800 hermes
+4022127 sihot    321748 MainThread
+ 13:31:57 up 45 days, 52 min,  1 user,  load average: 2.53, 1.78, 1.15

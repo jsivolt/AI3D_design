@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "project": "example_enclosure",
+  "rev": "rev_002",
+  "parent": "rev_001",
+  "created": "2026-12-26T20:23:32+00:00",
+  "status": "ok",
+  "template": "electronic_enclosure",
+  "parameters": {
+    "enclosure": {
+      "width_mm": 64.0,
+      "length_mm": 80.0,
+      "height_mm": 30.0,
+      "wall_thickness_mm": 2.0,
+      "bottom_thickness_mm": 2.0,
+      "lid_thickness_mm": 2.0,
+      "corner_radius_mm": 3.0,
+      "assembly_clearance_mm": 0.3,
+      "lid_lip_height_mm": 3.0,
+      "lid_lip_thickness_mm": 1.5
+    },
+    "pcb": {
+      "width_mm": 50.0,
+      "length_mm": 70.0,
+      "thickness_mm": 1.6,
+      "hole_inset_mm": 3.5
+    },
+    "mounting": {
+      "screw_type": "M3",
+      "standoff_height_mm": 5.0,
+      "standoff_diameter_mm": 6.0,
+      "lid_boss_diameter_mm": 6.0
+    },
+    "features": {
+      "usb_opening": true,
+      "ventilation": true,
+      "screw_mount": true,
+      "usb_width_mm": 12.0,
+      "usb_height_mm": 6.0,
+      "usb_x_offset_mm": 0.0,
+      "vent_slot_width_mm": 2.0,
+      "vent_slot_length_mm": 16.0,
+      "vent_count": 5,
+      "vent_pitch_mm": 5.0
+    }
+  },
+  "environment": {
+    "python": "3.10.12",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "ai_cad": "0.1.0",
+    "ai-cad": "0.1.0",
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "trimesh": "5.2.6",
+    "numpy": "2.2.6",
+    "pydantic": "2.14.4",
+    "PyYAML": "6.0.5"
+  },
+  "validation": {
+    "overall": "WARNING",
+    "counts": {
+      "PASS": 77,
+      "WARNING": 1,
+      "FAIL": 0,
+      "REVIEW": 5,
+      "SKIPPED": 1
+    }
+  },
+  "slice": {
+    "ok": true,
+    "model": "projects/example_enclosure/revisions/rev_002/models/base.stl",
+    "time_s": 2668.829833984375,
+    "filament_g": 29.5020751953125,
+    "filament_mm": 9734.55,
+    "support_detected": false,
+    "slicer_version": "02.08.02.61",
+    "profiles": {
+      "printer": "/home/sihot/printerbot/profiles/generated/machine/Bambu_Lab_P1S_0.4_nozzle.json",
+      "process": "/home/sihot/printerbot/profiles/generated/process/0.20mm_Standard_@BBL_X1C.json",
+      "filament": "/home/sihot/printerbot/profiles/generated/filament/Bambu_PLA_Basic_@BBL_P1S_0.4_nozzle.json"
+    },
+    "errors": [],
+    "warnings": [],
+    "wall_seconds": 2.703,
+    "recorded": "2026-12-26T20:24:17+00:00"
+  },
+  "timings_s": {
+    "build_s": 0.581,
+    "export_s": 0.846,
+    "validate_s": 1.811,
+    "total_s": 3.238
+  },
+  "files": {
+    "design.yaml": {
+      "sha256": "1ab61785ea4d93a00cc94a3224d45cd965d681b1b69a396b52b94572cc2f5f65",
+      "bytes": 795
+    },
+    "models/assembly.step": {
+      "sha256": "d83bd0667308df436901ff7f1f3291f0f56a33cdf35cd45157c3fccdb5e781c3",
+      "bytes": 401321
+    },
+    "models/base.step": {
+      "sha256": "972160908f8f4d5a497c30e3615d1bea2672b7a50425f6d7fa61c89a14fffb6c",
+      "bytes": 136229
+    },
+    "models/base.stl": {
+      "sha256": "c8d762361340bb980c8edc2489279ed20a3bfa6213471508b00e1013ee1d2fad",
+      "bytes": 356084
+    },
+    "models/design_resolved.json": {
+      "sha256": "05d0514529511a6063493f22cc85f2e7937253261e6e8528a12db8aac34b2d0a",
+      "bytes": 1018
+    },
+    "models/enclosure_params.json": {
+      "sha256": "ca27761d5fb3efbd8356809f22d75ffd1d4dc76b3698fa7fc3b30a74940e1827",
+      "bytes": 846
+    },
+    "models/lid.step": {
+      "sha256": "613652d03b0c1e1dee15bf6e30869b11de63819728d63e231c72158547e76527",
+      "bytes": 219491
+    },
+    "models/lid.stl": {
+      "sha256": "b70f0399838b392aadf645e67580a20797cd47ec2338d16243011295fdbf7c06",
+      "bytes": 246484
+    },
+    "models/lid_assembly_pose.step": {
+      "sha256": "c98ab571d24d841105d2a2afaf0ad6063ae75ac0bb7d75b25f9ffbf8faf201ae",
+      "bytes": 223508
+    },
+    "models/pcb_mock.step": {
+      "sha256": "b5153649e4714d80cc735736be0f8eb77c6d4c9e6bd5bfbae07b051957666aa9",
+      "bytes": 34658
+    },
+    "models/pcb_mock.stl": {
+      "sha256": "4f22b6fd69acee98dc07abd09861aecc39be88fa9dce673c105dc792992a6c87",
+      "bytes": 102284
+    },
+    "previews/parts_iso.png": {
+      "sha256": "1e54b7d6f07e829af10602dbda907f5d77c3c6b86c79bd47bab3bea521061c23",
+      "bytes": 83801
+    },
+    "validation/validation.json": {
+      "sha256": "3da97074c1359862eea5810b8980fcdc68083b61668d7d369fbea9d364986dbf",
+      "bytes": 33354
+    },
+    "validation/validation.md": {
+      "sha256": "139d9bdd157965477c1a655b13f5d32413216676f5dc1b8e2cf679d8dadecb44",
+      "bytes": 9701
+    }
+  },
+  "metrics": {
+    "assembly.step": {
+      "volume_mm3": 41889.59526773106,
+      "bbox_mm": [
+        64.0,
+        80.0,
+        30.0
+      ],
+      "solids": 3
+    },
+    "base.step": {
+      "volume_mm3": 25386.87153376283,
+      "bbox_mm": [
+        64.0,
+        80.0,
+        28.0
+      ],
+      "solids": 1
+    },
+    "lid.step": {
+      "volume_mm3": 10954.195588005345,
+      "bbox_mm": [
+        64.0,
+        80.0,
+        5.000000000000015
+      ],
+      "solids": 1
+    },
+    "lid_assembly_pose.step": {
+      "volume_mm3": 10954.1955880054,
+      "bbox_mm": [
+        64.0,
+        80.0,
+        5.0
+      ],
+      "solids": 1
+    },
+    "pcb_mock.step": {
+      "volume_mm3": 5548.528145963582,
+      "bbox_mm": [
+        50.0,
+        70.0,
+        1.5999999999999996
+      ],
+      "solids": 1
+    }
+  },
+  "note": "STEP files carry timestamps; compare geometry (volume/bbox), not bytes."
+}

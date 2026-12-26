@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "project": "example_enclosure",
+  "rev": "rev_001",
+  "parent": null,
+  "created": "2026-12-26T20:23:24+00:00",
+  "status": "ok",
+  "template": "electronic_enclosure",
+  "parameters": {
+    "enclosure": {
+      "width_mm": 60.0,
+      "length_mm": 80.0,
+      "height_mm": 30.0,
+      "wall_thickness_mm": 2.0,
+      "bottom_thickness_mm": 2.0,
+      "lid_thickness_mm": 2.0,
+      "corner_radius_mm": 3.0,
+      "assembly_clearance_mm": 0.3,
+      "lid_lip_height_mm": 3.0,
+      "lid_lip_thickness_mm": 1.5
+    },
+    "pcb": {
+      "width_mm": 50.0,
+      "length_mm": 70.0,
+      "thickness_mm": 1.6,
+      "hole_inset_mm": 3.5
+    },
+    "mounting": {
+      "screw_type": "M3",
+      "standoff_height_mm": 5.0,
+      "standoff_diameter_mm": 6.0,
+      "lid_boss_diameter_mm": 6.0
+    },
+    "features": {
+      "usb_opening": true,
+      "ventilation": true,
+      "screw_mount": true,
+      "usb_width_mm": 12.0,
+      "usb_height_mm": 6.0,
+      "usb_x_offset_mm": 0.0,
+      "vent_slot_width_mm": 2.0,
+      "vent_slot_length_mm": 16.0,
+      "vent_count": 5,
+      "vent_pitch_mm": 5.0
+    }
+  },
+  "environment": {
+    "python": "3.10.12",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "ai_cad": "0.1.0",
+    "ai-cad": "0.1.0",
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "trimesh": "5.2.6",
+    "numpy": "2.2.6",
+    "pydantic": "2.14.4",
+    "PyYAML": "6.0.5"
+  },
+  "validation": {
+    "overall": "WARNING",
+    "counts": {
+      "PASS": 77,
+      "WARNING": 1,
+      "FAIL": 0,
+      "REVIEW": 5,
+      "SKIPPED": 1
+    }
+  },
+  "slice": null,
+  "timings_s": {
+    "build_s": 0.58,
+    "export_s": 0.847,
+    "validate_s": 1.966,
+    "total_s": 3.393
+  },
+  "files": {
+    "design.yaml": {
+      "sha256": "e8af2c9c45d9a68ad2d6a2dc2446bbd2b10cd9eeff2533bd4fd612474743b80e",
+      "bytes": 797
+    },
+    "models/assembly.step": {
+      "sha256": "5cd6df5471d565f27295ef7468408bae339f806e6b7bd9e14076c85b09da1aa0",
+      "bytes": 401289
+    },
+    "models/base.step": {
+      "sha256": "b945516ed15cafa7e34a179917799c332007513d2ecdea9863493bd7839d0019",
+      "bytes": 136197
+    },
+    "models/base.stl": {
+      "sha256": "ceff15df4ee824809f9bab6bb44d06036edc40a1de6ecdaf5986180792828f1b",
+      "bytes": 356084
+    },
+    "models/design_resolved.json": {
+      "sha256": "7d0feac1ac581ef891ad6f37ae07ba21b8084dec2cf13e22f3f8b1d46a9fe6b5",
+      "bytes": 1018
+    },
+    "models/enclosure_params.json": {
+      "sha256": "03e4d6802bdc71d003701fd0ffe2b482659e6b67b97c34215c6bdc7ea31096b6",
+      "bytes": 846
+    },
+    "models/lid.step": {
+      "sha256": "f10c2132e4d1170fe7ac97901bce94a142c72d9d43c405fc713fc3017be223e2",
+      "bytes": 219491
+    },
+    "models/lid.stl": {
+      "sha256": "c992f55ee9c6f997eee3866215597298d2e7d0a7ae7cd7ab1d143a8a01c8a2d9",
+      "bytes": 246484
+    },
+    "models/lid_assembly_pose.step": {
+      "sha256": "ab58626cd96652c4ebb7839cbffa5830c6d5f24b76101d43eb527cb7d65d8185",
+      "bytes": 223508
+    },
+    "models/pcb_mock.step": {
+      "sha256": "9e5e16d95d8c29f87c42c1a01407d30f13dac5a4c48faeeb5332a0a1a7058871",
+      "bytes": 34658
+    },
+    "models/pcb_mock.stl": {
+      "sha256": "4f22b6fd69acee98dc07abd09861aecc39be88fa9dce673c105dc792992a6c87",
+      "bytes": 102284
+    },
+    "previews/parts_iso.png": {
+      "sha256": "40ce705bee0895e7b8f985f53165a99c3dd627bdc6f00dfdf35536087b8dceb2",
+      "bytes": 90358
+    },
+    "validation/validation.json": {
+      "sha256": "396cf71393df783df90c0a4b2276e3322370ef6f400871d50fa0cacc069e9d25",
+      "bytes": 33358
+    },
+    "validation/validation.md": {
+      "sha256": "4d788a31cd5d1921b09d42a566616fca32c0796c9cdb3fa41a1b0f1c4d053bb9",
+      "bytes": 9701
+    }
+  },
+  "metrics": {
+    "assembly.step": {
+      "volume_mm3": 40157.595267731085,
+      "bbox_mm": [
+        60.0,
+        80.0,
+        30.0
+      ],
+      "solids": 3
+    },
+    "base.step": {
+      "volume_mm3": 24330.8715337628,
+      "bbox_mm": [
+        60.0,
+        80.0,
+        28.0
+      ],
+      "solids": 1
+    },
+    "lid.step": {
+      "volume_mm3": 10278.19558800537,
+      "bbox_mm": [
+        60.0,
+        80.0,
+        5.000000000000015
+      ],
+      "solids": 1
+    },
+    "lid_assembly_pose.step": {
+      "volume_mm3": 10278.195588005414,
+      "bbox_mm": [
+        60.0,
+        80.0,
+        5.0
+      ],
+      "solids": 1
+    },
+    "pcb_mock.step": {
+      "volume_mm3": 5548.528145963582,
+      "bbox_mm": [
+        50.0,
+        70.0,
+        1.5999999999999996
+      ],
+      "solids": 1
+    }
+  },
+  "note": "STEP files carry timestamps; compare geometry (volume/bbox), not bytes."
+}

@@ -1,0 +1,139 @@
+{
+  "cli": "/home/sihot/.local/bin/bambu-studio",
+  "version": "02.08.02.61",
+  "runs": [
+    {
+      "model": "mounting_plate",
+      "run": 0,
+      "ok": true,
+      "wall_s": 0.45,
+      "filament_g": 21.036998748779297,
+      "print_time_s": 1871.1199951171875,
+      "support": false,
+      "avail_mib_before": 5909,
+      "errors": []
+    },
+    {
+      "model": "mounting_plate",
+      "run": 1,
+      "ok": true,
+      "wall_s": 0.443,
+      "filament_g": 21.036998748779297,
+      "print_time_s": 1876.3375244140625,
+      "support": false,
+      "avail_mib_before": 5901,
+      "errors": []
+    },
+    {
+      "model": "mounting_plate",
+      "run": 2,
+      "ok": true,
+      "wall_s": 0.448,
+      "filament_g": 21.036998748779297,
+      "print_time_s": 1876.3375244140625,
+      "support": false,
+      "avail_mib_before": 5909,
+      "errors": []
+    },
+    {
+      "model": "mounting_plate",
+      "run": 3,
+      "ok": true,
+      "wall_s": 0.446,
+      "filament_g": 21.036998748779297,
+      "print_time_s": 1876.3375244140625,
+      "support": false,
+      "avail_mib_before": 5906,
+      "errors": []
+    },
+    {
+      "model": "mounting_plate",
+      "run": 4,
+      "ok": true,
+      "wall_s": 0.442,
+      "filament_g": 21.036998748779297,
+      "print_time_s": 1871.1199951171875,
+      "support": false,
+      "avail_mib_before": 5905,
+      "errors": []
+    },
+    {
+      "model": "enclosure_base",
+      "run": 0,
+      "ok": true,
+      "wall_s": 2.265,
+      "filament_g": 28.318349838256836,
+      "print_time_s": 2603.09375,
+      "support": false,
+      "avail_mib_before": 5898,
+      "errors": []
+    },
+    {
+      "model": "enclosure_base",
+      "run": 1,
+      "ok": true,
+      "wall_s": 2.268,
+      "filament_g": 28.318349838256836,
+      "print_time_s": 2603.09375,
+      "support": false,
+      "avail_mib_before": 5860,
+      "errors": []
+    },
+    {
+      "model": "enclosure_base",
+      "run": 2,
+      "ok": true,
+      "wall_s": 2.261,
+      "filament_g": 28.318349838256836,
+      "print_time_s": 2602.944580078125,
+      "support": false,
+      "avail_mib_before": 5872,
+      "errors": []
+    },
+    {
+      "model": "enclosure_base",
+      "run": 3,
+      "ok": true,
+      "wall_s": 2.367,
+      "filament_g": 28.318349838256836,
+      "print_time_s": 2602.944580078125,
+      "support": false,
+      "avail_mib_before": 5884,
+      "errors": []
+    },
+    {
+      "model": "enclosure_base",
+      "run": 4,
+      "ok": true,
+      "wall_s": 2.269,
+      "filament_g": 28.318349838256836,
+      "print_time_s": 2602.205810546875,
+      "support": false,
+      "avail_mib_before": 5924,
+      "errors": []
+    }
+  ],
+  "wall_s": {
+    "n": 10,
+    "p50": 1.356,
+    "p95": 2.323,
+    "max": 2.367,
+    "mean": 1.366
+  },
+  "wall_s_by_model": {
+    "mounting_plate": {
+      "n": 5,
+      "p50": 0.446,
+      "p95": 0.45,
+      "max": 0.45,
+      "mean": 0.446
+    },
+    "enclosure_base": {
+      "n": 5,
+      "p50": 2.268,
+      "p95": 2.347,
+      "max": 2.367,
+      "mean": 2.286
+    }
+  }
+}

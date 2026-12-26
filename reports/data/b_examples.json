@@ -1,0 +1,792 @@
+{
+  "geometry": {
+    "box": {
+      "volume_mm3": 6000.0,
+      "bbox_mm": [
+        20.0,
+        30.0,
+        10.0
+      ],
+      "solids": 1,
+      "valid": true,
+      "step_reload_volume_mm3": 6000.0,
+      "step_reload_valid": true,
+      "stl_watertight": true,
+      "stl_volume_mm3": 6000.0,
+      "stl_faces": 12,
+      "note": "",
+      "analytic_volume_mm3": 6000,
+      "analytic_error_rel": 0.0
+    },
+    "rounded_box": {
+      "volume_mm3": 11862.654825,
+      "bbox_mm": [
+        40.0,
+        30.0,
+        10.0
+      ],
+      "solids": 1,
+      "valid": true,
+      "step_reload_volume_mm3": 11862.654825,
+      "step_reload_valid": true,
+      "stl_watertight": true,
+      "stl_volume_mm3": 11862.453,
+      "stl_faces": 524,
+      "note": "",
+      "analytic_volume_mm3": 11862.654825,
+      "analytic_error_rel": 3.066749273995034e-16
+    },
+    "cylinder": {
+      "volume_mm3": 2412.743158,
+      "bbox_mm": [
+        16.0,
+        16.0,
+        12.0
+      ],
+      "solids": 1,
+      "valid": true,
+      "step_reload_volume_mm3": 2412.743158,
+      "step_reload_valid": true,
+      "stl_watertight": true,
+      "stl_volume_mm3": 2411.743,
+      "stl_faces": 500,
+      "note": "",
+      "analytic_volume_mm3": 2412.743158,
+      "analytic_error_rel": 1.884773144570973e-16
+    },
+    "cone": {
+      "volume_mm3": 2450.44227,
+      "bbox_mm": [
+        20.0,
+        20.0,
+        15.0
+      ],
+      "solids": 1,
+      "valid": true,
+      "step_reload_volume_mm3": 2450.44227,
+      "step_reload_valid": true,
+      "stl_watertight": true,
+      "stl_volume_mm3": 2447.015,
+      "stl_faces": 1256,
+      "note": "",
+      "analytic_volume_mm3": 2450.44227,
+      "analytic_error_rel": 1.8557766346544964e-16
+    },
+    "tube": {
+      "volume_mm3": 3015.928947,
+      "bbox_mm": [
+        20.0,
+        20.0,
+        15.0
+      ],
+      "solids": 1,
+      "valid": true,
+      "step_reload_volume_mm3": 3015.928947,
+      "step_reload_valid": true,
+      "stl_watertight": true,
+      "stl_volume_mm3": 3014.679,
+      "stl_faces": 1008,
+      "note": "",
+      "analytic_volume_mm3": 3015.928947,
+      "analytic_error_rel": 0.0
+    },
+    "sphere": {
+      "volume_mm3": 4188.790205,
+      "bbox_mm": [
+        20.0,
+        20.0,
+        20.0
+      ],
+      "solids": 1,
+      "valid": true,
+      "step_reload_volume_mm3": 4188.790205,
+      "step_reload_valid": true,
+      "stl_watertight": true,
+      "stl_volume_mm3": 4181.075,
+      "stl_faces": 8000,
+      "note": "",
+      "analytic_volume_mm3": 4188.790205,
+      "analytic_error_rel": 0.0
+    },
+    "extrusion_ellipse": {
+      "volume_mm3": 2111.150263,
+      "bbox_mm": [
+        24.0,
+        14.0,
+        8.0
+      ],
+      "solids": 1,
+      "valid": true,
+      "step_reload_volume_mm3": 2111.150263,
+      "step_reload_valid": true,
+      "stl_watertight": true,
+      "stl_volume_mm3": 2110.455,
+      "stl_faces": 652,
+      "note": "",
+      "analytic_volume_mm3": 2111.150263,
+      "analytic_error_rel": 0.0
+    },
+    "polygon_extrusion": {
+      "volume_mm3": 3000.0,
+      "bbox_mm": [
+        30.0,
+        30.0,
+        6.0
+      ],
+      "solids": 1,
+      "valid": true,
+      "step_reload_volume_mm3": 3000.0,
+      "step_reload_valid": true,
+      "stl_watertight": true,
+      "stl_volume_mm3": 3000.0,
+      "stl_faces": 20,
+      "note": "",
+      "analytic_volume_mm3": 3000,
+      "analytic_error_rel": 0.0
+    },
+    "revolution": {
+      "volume_mm3": 1332.035285,
+      "bbox_mm": [
+        16.0,
+        16.0,
+        10.0
+      ],
+      "solids": 1,
+      "valid": true,
+      "step_reload_volume_mm3": 1332.035285,
+      "step_reload_valid": true,
+      "stl_watertight": true,
+      "stl_volume_mm3": 1330.751,
+      "stl_faces": 1764,
+      "note": "profile revolved 360 deg about Z"
+    }
+  },
+  "features": {
+    "through_hole": {
+      "volume_mm3": 24717.256661,
+      "bbox_mm": [
+        50.0,
+        50.0,
+        10.0
+      ],
+      "solids": 1,
+      "valid": true,
+      "step_reload_volume_mm3": 24717.256661,
+      "step_reload_valid": true,
+      "stl_watertight": true,
+      "stl_volume_mm3": 24717.374,
+      "stl_faces": 520,
+      "note": "",
+      "analytic_volume_mm3": 24717.256661,
+      "analytic_error_rel": 0.0
+    },
+    "blind_hole": {
+      "volume_mm3": 24858.628331,
+      "bbox_mm": [
+        50.0,
+        50.0,
+        10.0
+      ],
+      "solids": 1,
+      "valid": true,
+      "step_reload_volume_mm3": 24858.628331,
+      "step_reload_valid": true,
+      "stl_watertight": true,
+      "stl_volume_mm3": 24858.687,
+      "stl_faces": 516,
+      "note": "",
+      "analytic_volume_mm3": 24858.628331,
+      "analytic_error_rel": 2.9269344701655907e-16
+    },
+    "counterbore": {
+      "volume_mm3": 24761.238958,
+      "bbox_mm": [
+        50.0,
+        50.0,
+        10.0
+      ],
+      "solids": 1,
+      "valid": true,
+      "step_reload_volume_mm3": 24761.238958,
+      "step_reload_valid": true,
+      "stl_watertight": true,
+      "stl_volume_mm3": 24761.338,
+      "stl_faces": 1024,
+      "note": "",
+      "analytic_volume_mm3": 24761.238958,
+      "analytic_error_rel": 1.469223253817946e-16
+    },
+    "countersink": {
+      "volume_mm3": 24840.825972,
+      "bbox_mm": [
+        50.0,
+        50.0,
+        10.0
+      ],
+      "solids": 1,
+      "valid": true,
+      "step_reload_volume_mm3": 24840.825972,
+      "step_reload_valid": true,
+      "stl_watertight": true,
+      "stl_volume_mm3": 24840.939,
+      "stl_faces": 1150,
+      "note": "cone volume checked in tests"
+    },
+    "slot": {
+      "volume_mm3": 24253.650459,
+      "bbox_mm": [
+        50.0,
+        50.0,
+        10.0
+      ],
+      "solids": 1,
+      "valid": true,
+      "step_reload_volume_mm3": 24253.650459,
+      "step_reload_valid": true,
+      "stl_watertight": true,
+      "stl_volume_mm3": 24253.732,
+      "stl_faces": 528,
+      "note": "",
+      "analytic_volume_mm3": 24253.650459,
+      "analytic_error_rel": 0.0
+    },
+    "fillet": {
+      "volume_mm3": 24922.743339,
+      "bbox_mm": [
+        50.0,
+        50.0,
+        10.0
+      ],
+      "solids": 1,
+      "valid": true,
+      "step_reload_volume_mm3": 24922.743339,
+      "step_reload_valid": true,
+      "stl_watertight": true,
+      "stl_volume_mm3": 24922.63,
+      "stl_faces": 524,
+      "note": "",
+      "analytic_volume_mm3": 24922.743339,
+      "analytic_error_rel": 2.919404784323802e-16
+    },
+    "chamfer": {
+      "volume_mm3": 24920.0,
+      "bbox_mm": [
+        50.0,
+        50.0,
+        10.0
+      ],
+      "solids": 1,
+      "valid": true,
+      "step_reload_volume_mm3": 24920.0,
+      "step_reload_valid": true,
+      "stl_watertight": true,
+      "stl_volume_mm3": 24920.0,
+      "stl_faces": 28,
+      "note": "",
+      "analytic_volume_mm3": 24920.0,
+      "analytic_error_rel": 1.4598630847077505e-16
+    },
+    "shell": {
+      "volume_mm3": 8072.0,
+      "bbox_mm": [
+        50.0,
+        50.0,
+        10.0
+      ],
+      "solids": 1,
+      "valid": true,
+      "step_reload_volume_mm3": 8072.0,
+      "step_reload_valid": true,
+      "stl_watertight": true,
+      "stl_volume_mm3": 8072.0,
+      "stl_faces": 28,
+      "note": "",
+      "analytic_volume_mm3": 8072.0,
+      "analytic_error_rel": 9.013822614201477e-16
+    },
+    "rib": {
+      "volume_mm3": 26080.0,
+      "bbox_mm": [
+        50.0,
+        50.0,
+        22.0
+      ],
+      "solids": 1,
+      "valid": true,
+      "step_reload_volume_mm3": 26080.0,
+      "step_reload_valid": true,
+      "stl_watertight": true,
+      "stl_volume_mm3": 26080.0,
+      "stl_faces": 28,
+      "note": "union with base overlaps by construction"
+    },
+    "boss": {
+      "volume_mm3": 25527.787566,
+      "bbox_mm": [
+        50.0,
+        50.0,
+        18.0
+      ],
+      "solids": 1,
+      "valid": true,
+      "step_reload_volume_mm3": 25527.787566,
+      "step_reload_valid": true,
+      "stl_watertight": true,
+      "stl_volume_mm3": 25527.569,
+      "stl_faces": 1020,
+      "note": "",
+      "analytic_volume_mm3": 25527.787566,
+      "analytic_error_rel": 1.425105406300519e-16
+    },
+    "standoff": {
+      "volume_mm3": 25188.495559,
+      "bbox_mm": [
+        50.0,
+        50.0,
+        16.0
+      ],
+      "solids": 1,
+      "valid": true,
+      "step_reload_volume_mm3": 25188.495559,
+      "step_reload_valid": true,
+      "stl_watertight": true,
+      "stl_volume_mm3": 25188.417,
+      "stl_faces": 1020,
+      "note": ""
+    },
+    "mounting_tab": {
+      "volume_mm3": 25347.762392,
+      "bbox_mm": [
+        62.0,
+        50.0,
+        11.5
+      ],
+      "solids": 1,
+      "valid": true,
+      "step_reload_volume_mm3": 25347.762392,
+      "step_reload_valid": true,
+      "stl_watertight": true,
+      "stl_volume_mm3": 25347.774,
+      "stl_faces": 544,
+      "note": ""
+    },
+    "ventilation_pattern": {
+      "volume_mm3": 23360.951377,
+      "bbox_mm": [
+        50.0,
+        50.0,
+        10.0
+      ],
+      "solids": 1,
+      "valid": true,
+      "step_reload_volume_mm3": 23360.951377,
+      "step_reload_valid": true,
+      "stl_watertight": true,
+      "stl_volume_mm3": 23361.195,
+      "stl_faces": 6204,
+      "note": "",
+      "analytic_volume_mm3": 23360.951377,
+      "analytic_error_rel": 0.0
+    },
+    "label_engraved": {
+      "volume_mm3": 24984.039374,
+      "bbox_mm": [
+        50.0,
+        50.0,
+        10.0
+      ],
+      "solids": 1,
+      "valid": true,
+      "step_reload_volume_mm3": 24984.039374,
+      "step_reload_valid": true,
+      "stl_watertight": true,
+      "stl_volume_mm3": 24984.044,
+      "stl_faces": 2260,
+      "note": ""
+    },
+    "label_embossed": {
+      "volume_mm3": 25015.960626,
+      "bbox_mm": [
+        50.0,
+        50.0,
+        10.6
+      ],
+      "solids": 1,
+      "valid": true,
+      "step_reload_volume_mm3": 25015.960626,
+      "step_reload_valid": true,
+      "stl_watertight": true,
+      "stl_volume_mm3": 25015.957,
+      "stl_faces": 2256,
+      "note": ""
+    },
+    "linear_pattern": {
+      "volume_mm3": 24497.345175,
+      "bbox_mm": [
+        50.0,
+        50.0,
+        10.0
+      ],
+      "solids": 1,
+      "valid": true,
+      "step_reload_volume_mm3": 24497.345175,
+      "step_reload_valid": true,
+      "stl_watertight": true,
+      "stl_volume_mm3": 24497.553,
+      "stl_faces": 2044,
+      "note": "",
+      "analytic_volume_mm3": 24497.345175,
+      "analytic_error_rel": 1.485050229337149e-16
+    },
+    "circular_pattern": {
+      "volume_mm3": 24246.017763,
+      "bbox_mm": [
+        50.0,
+        50.0,
+        10.0
+      ],
+      "solids": 1,
+      "valid": true,
+      "step_reload_volume_mm3": 24246.017763,
+      "step_reload_valid": true,
+      "stl_watertight": true,
+      "stl_volume_mm3": 24246.33,
+      "stl_faces": 3060,
+      "note": "",
+      "analytic_volume_mm3": 24246.017763,
+      "analytic_error_rel": 4.501331529117226e-16
+    },
+    "combined_part": {
+      "volume_mm3": 18538.015469,
+      "bbox_mm": [
+        60.0,
+        40.0,
+        14.0
+      ],
+      "solids": 1,
+      "valid": true,
+      "step_reload_volume_mm3": 18538.015469,
+      "step_reload_valid": true,
+      "stl_watertight": true,
+      "stl_volume_mm3": 18537.928,
+      "stl_faces": 4954,
+      "note": "rounded plate + counterbores + slot + boss + chamfer"
+    }
+  },
+  "hardware": {
+    "fastener_panel": {
+      "volume_mm3": 13602.847925,
+      "bbox_mm": [
+        60.0,
+        40.0,
+        6.0
+      ],
+      "solids": 1,
+      "valid": true,
+      "step_reload_volume_mm3": 13602.847925,
+      "step_reload_valid": true,
+      "stl_watertight": true,
+      "stl_volume_mm3": 13603.145,
+      "stl_faces": 4600,
+      "note": "M3 clearance, M4 counterbore, M3 heat-set hole (assumed dims), M3 nut trap, LED, button, mic"
+    },
+    "screw_posts": {
+      "volume_mm3": 3637.366318,
+      "bbox_mm": [
+        50.0,
+        20.0,
+        11.0
+      ],
+      "solids": 1,
+      "valid": true,
+      "step_reload_volume_mm3": 3637.366318,
+      "step_reload_valid": true,
+      "stl_watertight": true,
+      "stl_volume_mm3": 3637.102,
+      "stl_faces": 4044,
+      "note": "tap pilot holes (assumed)"
+    },
+    "speaker_panel": {
+      "volume_mm3": 16811.813883,
+      "bbox_mm": [
+        50.0,
+        50.0,
+        8.0
+      ],
+      "solids": 1,
+      "valid": true,
+      "step_reload_volume_mm3": 16811.813883,
+      "step_reload_valid": true,
+      "stl_watertight": true,
+      "stl_volume_mm3": 16813.135,
+      "stl_faces": 5088,
+      "note": "28 mm speaker pocket + grille (assumed dims)"
+    },
+    "connector_wall": {
+      "volume_mm3": 6065.7168,
+      "bbox_mm": [
+        80.0,
+        3.0,
+        30.0
+      ],
+      "solids": 1,
+      "valid": true,
+      "step_reload_volume_mm3": 6065.7168,
+      "step_reload_valid": true,
+      "stl_watertight": true,
+      "stl_volume_mm3": 6065.717,
+      "stl_faces": 72,
+      "note": "typical (unverified) connector cut-outs"
+    },
+    "usb_c_envelope_with_plug": {
+      "volume_mm3": 2077.538752,
+      "bbox_mm": [
+        12.4,
+        47.35,
+        6.5
+      ],
+      "solids": 1,
+      "valid": true,
+      "step_reload_volume_mm3": 2077.538752,
+      "step_reload_valid": true,
+      "stl_watertight": true,
+      "stl_volume_mm3": 2077.435,
+      "stl_faces": 532,
+      "note": "receptacle body + plug overmold + cable stub (assumed)"
+    },
+    "pcb_mock": {
+      "volume_mm3": 5563.356463,
+      "bbox_mm": [
+        50.0,
+        70.0,
+        1.6
+      ],
+      "solids": 1,
+      "valid": true,
+      "step_reload_volume_mm3": 5563.356463,
+      "step_reload_valid": true,
+      "stl_watertight": true,
+      "stl_volume_mm3": 5563.372,
+      "stl_faces": 2044,
+      "note": "MOCK PCB"
+    }
+  },
+  "assembly_cases": {
+    "pcb_in_enclosure": {
+      "interference": [],
+      "clearance_lt_0.5mm": [
+        {
+          "a": "base",
+          "b": "pcb_mock",
+          "distance_mm": 0.0,
+          "overlap_mm3": 0.0
+        },
+        {
+          "a": "base",
+          "b": "lid",
+          "distance_mm": 0.0,
+          "overlap_mm3": 0.0
+        }
+      ],
+      "constraints": [
+        {
+          "constraint": "no_interference",
+          "a": "base",
+          "b": "lid",
+          "status": "PASS",
+          "measured": 0.0,
+          "limit": 0.0,
+          "detail": "intersection volume 0.0000 mm3"
+        },
+        {
+          "constraint": "no_interference",
+          "a": "base",
+          "b": "pcb_mock",
+          "status": "PASS",
+          "measured": 0.0,
+          "limit": 0.0,
+          "detail": "intersection volume 0.0000 mm3"
+        },
+        {
+          "constraint": "no_interference",
+          "a": "lid",
+          "b": "pcb_mock",
+          "status": "PASS",
+          "measured": 0.0,
+          "limit": 0.0,
+          "detail": "intersection volume 0.0000 mm3"
+        }
+      ],
+      "bom": [
+        {
+          "part": "base",
+          "qty": 1,
+          "instances": [
+            "base"
+          ],
+          "material": "",
+          "volume_mm3": 24330.872,
+          "size_mm": [
+            60.0,
+            80.0,
+            28.0
+          ],
+          "kind": "part",
+          "note": ""
+        },
+        {
+          "part": "pcb_mock",
+          "qty": 1,
+          "instances": [
+            "pcb_mock"
+          ],
+          "material": "",
+          "volume_mm3": 5548.528,
+          "size_mm": [
+            50.0,
+            70.0,
+            1.6
+          ],
+          "kind": "mock",
+          "note": "mock PCB, software validation only"
+        },
+        {
+          "part": "lid",
+          "qty": 1,
+          "instances": [
+            "lid"
+          ],
+          "material": "",
+          "volume_mm3": 10278.196,
+          "size_mm": [
+            60.0,
+            80.0,
+            5.0
+          ],
+          "kind": "part",
+          "note": ""
+        }
+      ]
+    },
+    "stud_on_plate": {
+      "interference": [],
+      "distance_mm": 0.0,
+      "constraints": [
+        {
+          "constraint": "no_interference",
+          "a": "plate",
+          "b": "stud",
+          "status": "PASS",
+          "measured": 0.0,
+          "limit": 0.0,
+          "detail": "intersection volume 0.0000 mm3"
+        }
+      ]
+    },
+    "cylinder_in_hole": {
+      "interference": [],
+      "radial_gap_mm": 0.19999999999999965,
+      "constraints": [
+        {
+          "constraint": "no_interference",
+          "a": "block",
+          "b": "pin",
+          "status": "PASS",
+          "measured": 0.0,
+          "limit": 0.0,
+          "detail": "intersection volume 0.0000 mm3"
+        },
+        {
+          "constraint": "min_gap",
+          "a": "block",
+          "b": "pin",
+          "status": "PASS",
+          "measured": 0.19999999999999965,
+          "limit": 0.15,
+          "detail": "distance 0.2000 mm, required >= 0.15"
+        }
+      ]
+    },
+    "multi_part_bracket": {
+      "interference": [],
+      "constraints": [
+        {
+          "constraint": "no_interference",
+          "a": "base_plate",
+          "b": "slider",
+          "status": "PASS",
+          "measured": 0.0,
+          "limit": 0.0,
+          "detail": "intersection volume 0.0000 mm3"
+        }
+      ],
+      "bom": [
+        {
+          "part": "base_plate",
+          "qty": 1,
+          "instances": [
+            "base_plate"
+          ],
+          "material": "",
+          "volume_mm3": 10925.967,
+          "size_mm": [
+            100.0,
+            30.0,
+            4.0
+          ],
+          "kind": "part",
+          "note": ""
+        },
+        {
+          "part": "slider",
+          "qty": 1,
+          "instances": [
+            "slider"
+          ],
+          "material": "",
+          "volume_mm3": 7104.967,
+          "size_mm": [
+            20.0,
+            30.0,
+            44.0
+          ],
+          "kind": "part",
+          "note": ""
+        }
+      ]
+    },
+    "deliberate_interference": {
+      "measured_mm3": 151.26768627034846,
+      "analytic_mm3": 151.2676862703484,
+      "rel_error": 3.757803154284809e-16,
+      "constraints": [
+        {
+          "constraint": "no_interference",
+          "a": "block",
+          "b": "pin_big",
+          "status": "FAIL",
+          "measured": 151.26768627034846,
+          "limit": 0.0,
+          "detail": "intersection volume 151.2677 mm3"
+        }
+      ],
+      "detected": true
+    },
+    "print_pose_not_applied_to_assembly": {
+      "interference_before": 1963.4954084936207,
+      "interference_after_print_pose": 1963.4954084936207,
+      "assembly_size": [
+        10.0,
+        10.0,
+        25.0
+      ],
+      "print_size": [
+        25.0,
+        10.0,
+        10.000000000000004
+      ]
+    }
+  },
+  "elapsed_s": 13.38,
+  "problems": []
+}

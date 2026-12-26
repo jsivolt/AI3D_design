@@ -45,3 +45,8 @@ def test_full_flow_config_to_offline_slice_and_revision(tmp_path):
     assert p.verify(rev)["ok"]
     rev2 = p.revise({"thickness": 6}, previews=False)
     assert p.diff(rev, rev2)["metrics"]["mounting_plate.step"]["volume_delta"] > 0
+
+
+def test_release_memory_is_safe():
+    from ai_cad.utils.memory import release_memory
+    assert release_memory() in (True, False)

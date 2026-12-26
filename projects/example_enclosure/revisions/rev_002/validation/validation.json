@@ -1,0 +1,1177 @@
+{
+  "tool": "ai_cad 0.1.0",
+  "generated_utc": "2026-12-26T20:23:35+00:00",
+  "input": "projects/example_enclosure/revisions/.tmp_rev_002_4041180/models",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "printer_profile": {
+    "name": "Bambu Lab P1S (configured, not verified against the real printer)",
+    "build_volume_mm": [
+      256.0,
+      256.0,
+      256.0
+    ],
+    "nozzle_mm": 0.4,
+    "min_wall_mm": 0.8,
+    "overhang_angle_deg": 45.0
+  },
+  "status_definitions": {
+    "PASS": "check executed and criterion met",
+    "WARNING": "criterion marginal or heuristic hint of a problem",
+    "FAIL": "criterion violated (blocks use)",
+    "REVIEW": "cannot be decided automatically; human review required",
+    "SKIPPED": "not applicable / prerequisite missing"
+  },
+  "check_kinds": {
+    "exact": "B-rep or topological query",
+    "measured": "numeric measurement on tessellated mesh",
+    "heuristic": "rule of thumb, can be wrong",
+    "manual": "needs human judgement"
+  },
+  "overall": "WARNING",
+  "files": {
+    "assembly.step": {
+      "subject": "assembly.step",
+      "status": "PASS",
+      "counts": {
+        "PASS": 6,
+        "WARNING": 0,
+        "FAIL": 0,
+        "REVIEW": 0,
+        "SKIPPED": 0
+      },
+      "checks": [
+        {
+          "id": "step_import",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "STEP imported",
+          "value": null,
+          "target": ""
+        },
+        {
+          "id": "brep_valid",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "OCC BRepCheck_Analyzer valid",
+          "value": true,
+          "target": ""
+        },
+        {
+          "id": "solid_count",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "3 solid(s)",
+          "value": 3,
+          "target": ""
+        },
+        {
+          "id": "bbox",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "bbox 64.000 x 80.000 x 30.000 mm",
+          "value": {
+            "min": [
+              -32.0,
+              -40.0,
+              0.0
+            ],
+            "max": [
+              32.0,
+              40.0,
+              30.0
+            ],
+            "dims": [
+              64.0,
+              80.0,
+              30.0
+            ]
+          },
+          "target": ""
+        },
+        {
+          "id": "volume",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "volume 41889.595 mm^3",
+          "value": 41889.59526773106,
+          "target": ""
+        },
+        {
+          "id": "internal_voids",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "no enclosed internal voids",
+          "value": 0,
+          "target": ""
+        }
+      ]
+    },
+    "base.step": {
+      "subject": "base.step",
+      "status": "PASS",
+      "counts": {
+        "PASS": 6,
+        "WARNING": 0,
+        "FAIL": 0,
+        "REVIEW": 0,
+        "SKIPPED": 0
+      },
+      "checks": [
+        {
+          "id": "step_import",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "STEP imported",
+          "value": null,
+          "target": ""
+        },
+        {
+          "id": "brep_valid",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "OCC BRepCheck_Analyzer valid",
+          "value": true,
+          "target": ""
+        },
+        {
+          "id": "solid_count",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "1 solid(s)",
+          "value": 1,
+          "target": ""
+        },
+        {
+          "id": "bbox",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "bbox 64.000 x 80.000 x 28.000 mm",
+          "value": {
+            "min": [
+              -32.0,
+              -40.0,
+              0.0
+            ],
+            "max": [
+              32.0,
+              40.0,
+              28.0
+            ],
+            "dims": [
+              64.0,
+              80.0,
+              28.0
+            ]
+          },
+          "target": ""
+        },
+        {
+          "id": "volume",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "volume 25386.872 mm^3",
+          "value": 25386.87153376283,
+          "target": ""
+        },
+        {
+          "id": "internal_voids",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "no enclosed internal voids",
+          "value": 0,
+          "target": ""
+        }
+      ]
+    },
+    "lid.step": {
+      "subject": "lid.step",
+      "status": "PASS",
+      "counts": {
+        "PASS": 6,
+        "WARNING": 0,
+        "FAIL": 0,
+        "REVIEW": 0,
+        "SKIPPED": 0
+      },
+      "checks": [
+        {
+          "id": "step_import",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "STEP imported",
+          "value": null,
+          "target": ""
+        },
+        {
+          "id": "brep_valid",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "OCC BRepCheck_Analyzer valid",
+          "value": true,
+          "target": ""
+        },
+        {
+          "id": "solid_count",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "1 solid(s)",
+          "value": 1,
+          "target": ""
+        },
+        {
+          "id": "bbox",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "bbox 64.000 x 80.000 x 5.000 mm",
+          "value": {
+            "min": [
+              -32.0,
+              -40.0,
+              -5.877066674630899e-15
+            ],
+            "max": [
+              32.0,
+              40.0,
+              5.000000000000009
+            ],
+            "dims": [
+              64.0,
+              80.0,
+              5.000000000000015
+            ]
+          },
+          "target": ""
+        },
+        {
+          "id": "volume",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "volume 10954.196 mm^3",
+          "value": 10954.195588005345,
+          "target": ""
+        },
+        {
+          "id": "internal_voids",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "no enclosed internal voids",
+          "value": 0,
+          "target": ""
+        }
+      ]
+    },
+    "lid_assembly_pose.step": {
+      "subject": "lid_assembly_pose.step",
+      "status": "PASS",
+      "counts": {
+        "PASS": 6,
+        "WARNING": 0,
+        "FAIL": 0,
+        "REVIEW": 0,
+        "SKIPPED": 0
+      },
+      "checks": [
+        {
+          "id": "step_import",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "STEP imported",
+          "value": null,
+          "target": ""
+        },
+        {
+          "id": "brep_valid",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "OCC BRepCheck_Analyzer valid",
+          "value": true,
+          "target": ""
+        },
+        {
+          "id": "solid_count",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "1 solid(s)",
+          "value": 1,
+          "target": ""
+        },
+        {
+          "id": "bbox",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "bbox 64.000 x 80.000 x 5.000 mm",
+          "value": {
+            "min": [
+              -32.0,
+              -40.0,
+              25.0
+            ],
+            "max": [
+              32.0,
+              40.0,
+              30.0
+            ],
+            "dims": [
+              64.0,
+              80.0,
+              5.0
+            ]
+          },
+          "target": ""
+        },
+        {
+          "id": "volume",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "volume 10954.196 mm^3",
+          "value": 10954.1955880054,
+          "target": ""
+        },
+        {
+          "id": "internal_voids",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "no enclosed internal voids",
+          "value": 0,
+          "target": ""
+        }
+      ]
+    },
+    "pcb_mock.step": {
+      "subject": "pcb_mock.step",
+      "status": "PASS",
+      "counts": {
+        "PASS": 6,
+        "WARNING": 0,
+        "FAIL": 0,
+        "REVIEW": 0,
+        "SKIPPED": 0
+      },
+      "checks": [
+        {
+          "id": "step_import",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "STEP imported",
+          "value": null,
+          "target": ""
+        },
+        {
+          "id": "brep_valid",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "OCC BRepCheck_Analyzer valid",
+          "value": true,
+          "target": ""
+        },
+        {
+          "id": "solid_count",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "1 solid(s)",
+          "value": 1,
+          "target": ""
+        },
+        {
+          "id": "bbox",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "bbox 50.000 x 70.000 x 1.600 mm",
+          "value": {
+            "min": [
+              -25.0,
+              -35.0,
+              7.0
+            ],
+            "max": [
+              25.0,
+              35.0,
+              8.6
+            ],
+            "dims": [
+              50.0,
+              70.0,
+              1.5999999999999996
+            ]
+          },
+          "target": ""
+        },
+        {
+          "id": "volume",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "volume 5548.528 mm^3",
+          "value": 5548.528145963582,
+          "target": ""
+        },
+        {
+          "id": "internal_voids",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "no enclosed internal voids",
+          "value": 0,
+          "target": ""
+        }
+      ]
+    },
+    "base.stl": {
+      "subject": "base.stl",
+      "status": "WARNING",
+      "counts": {
+        "PASS": 10,
+        "WARNING": 1,
+        "FAIL": 0,
+        "REVIEW": 2,
+        "SKIPPED": 0
+      },
+      "checks": [
+        {
+          "id": "mesh_size",
+          "category": "mesh",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "7120 faces, 3560 vertices",
+          "value": 7120,
+          "target": ""
+        },
+        {
+          "id": "watertight",
+          "category": "mesh",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "is_watertight=True; open (boundary) edges=0",
+          "value": 0,
+          "target": ""
+        },
+        {
+          "id": "edge_manifold",
+          "category": "mesh",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "edges shared by >2 faces: 0; by 1 face: 0",
+          "value": {
+            "nonmanifold": 0,
+            "boundary": 0
+          },
+          "target": ""
+        },
+        {
+          "id": "degenerate_faces",
+          "category": "mesh",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "0 zero-area faces",
+          "value": 0,
+          "target": ""
+        },
+        {
+          "id": "normal_consistency",
+          "category": "mesh",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "winding consistent=True; signed volume 25386.170 (outward normals)",
+          "value": true,
+          "target": ""
+        },
+        {
+          "id": "connected_components",
+          "category": "mesh",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "1 connected component(s)",
+          "value": 1,
+          "target": ""
+        },
+        {
+          "id": "mesh_bbox",
+          "category": "mesh",
+          "kind": "measured",
+          "status": "PASS",
+          "message": "mesh bbox 64.000 x 80.000 x 28.000 mm; max deviation from B-rep 0.0000 mm",
+          "value": [
+            64.0,
+            80.0,
+            28.0
+          ],
+          "target": ""
+        },
+        {
+          "id": "mesh_volume",
+          "category": "mesh",
+          "kind": "measured",
+          "status": "PASS",
+          "message": "mesh volume 25386.170 mm^3; tessellation error vs B-rep 0.0028 % (B-rep 25386.872)",
+          "value": 25386.17035301632,
+          "target": ""
+        },
+        {
+          "id": "build_volume",
+          "category": "print",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "extents 64.0x80.0x28.0 mm vs configured 256x256x256 mm (Bambu Lab P1S (configured, not verified against the real printer))",
+          "value": [
+            64.0,
+            80.0,
+            28.0
+          ],
+          "target": "<= [256.0, 256.0, 256.0]"
+        },
+        {
+          "id": "thin_walls",
+          "category": "print",
+          "kind": "heuristic",
+          "status": "PASS",
+          "message": "sampled local thickness (n=3000): min 0.34 mm, 1st percentile 0.87 mm; limit 0.8 mm (2 x assumed 0.4 mm nozzle). Random sampling can miss thin features; very small minima usually come from rays grazing edges, so the 1st percentile decides the status.",
+          "value": {
+            "min": 0.3353726626410596,
+            "p1": 0.8741497223133894,
+            "n": 3000
+          },
+          "target": ">= 0.8 mm"
+        },
+        {
+          "id": "overhangs",
+          "category": "print",
+          "kind": "heuristic",
+          "status": "WARNING",
+          "message": "24.0 mm^2 (0.1% of surface) steeper than 45 deg from vertical; 24.0 mm^2 near-horizontal (bridges)",
+          "value": {
+            "overhang_area": 24.0,
+            "bed_contact_area": 5112.262975027421,
+            "total_area": 25952.679815706204,
+            "overhang_faces": 2,
+            "near_horizontal_area": 24.0
+          },
+          "target": ""
+        },
+        {
+          "id": "support_need",
+          "category": "print",
+          "kind": "heuristic",
+          "status": "REVIEW",
+          "message": "supports MAY be needed; a face-normal heuristic cannot separate bridgeable spans from true overhangs; confirm in slicer preview",
+          "value": 24.0,
+          "target": ""
+        },
+        {
+          "id": "orientation",
+          "category": "print",
+          "kind": "manual",
+          "status": "REVIEW",
+          "message": "modelled orientation: overhang 24.0 mm^2, bed contact 5112.3 mm^2, height 28.0 mm; heuristic best of 6 axis orientations: +Z (overhang 24.0 mm^2). Strength and finish trade-offs need human judgement.",
+          "value": {
+            "best": "+Z",
+            "table": {
+              "+Z": {
+                "overhang_area": 24.0,
+                "bed_contact_area": 5112.262975027421,
+                "total_area": 25952.679815706204,
+                "overhang_faces": 2,
+                "near_horizontal_area": 24.0,
+                "height_mm": 28.0
+              },
+              "-Z": {
+                "overhang_area": 4575.363841298458,
+                "bed_contact_area": 560.8991337289626,
+                "total_area": 25952.679815706204,
+                "overhang_faces": 2644,
+                "near_horizontal_area": 4575.363841298458,
+                "height_mm": 28.0
+              },
+              "+X": {
+                "overhang_area": 2309.2861563374518,
+                "bed_contact_area": 2088.4917442567626,
+                "total_area": 25952.679815706204,
+                "overhang_faces": 892,
+                "near_horizontal_area": 1908.0917243136514,
+                "height_mm": 64.0
+              },
+              "-X": {
+                "overhang_area": 2309.286156337452,
+                "bed_contact_area": 2088.4917442567626,
+                "total_area": 25952.679815706204,
+                "overhang_faces": 892,
+                "near_horizontal_area": 1908.0917243136514,
+                "height_mm": 64.0
+              },
+              "+Y": {
+                "overhang_area": 1873.8072824807052,
+                "bed_contact_area": 1568.4917497507615,
+                "total_area": 25952.679815706204,
+                "overhang_faces": 866,
+                "near_horizontal_area": 1472.6124745202883,
+                "height_mm": 80.0
+              },
+              "-Y": {
+                "overhang_area": 1801.8072824807052,
+                "bed_contact_area": 1640.4917497507615,
+                "total_area": 25952.679815706204,
+                "overhang_faces": 872,
+                "near_horizontal_area": 1400.612474520288,
+                "height_mm": 80.0
+              }
+            }
+          },
+          "target": ""
+        }
+      ]
+    },
+    "lid.stl": {
+      "subject": "lid.stl",
+      "status": "REVIEW",
+      "counts": {
+        "PASS": 12,
+        "WARNING": 0,
+        "FAIL": 0,
+        "REVIEW": 1,
+        "SKIPPED": 0
+      },
+      "checks": [
+        {
+          "id": "mesh_size",
+          "category": "mesh",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "4928 faces, 2456 vertices",
+          "value": 4928,
+          "target": ""
+        },
+        {
+          "id": "watertight",
+          "category": "mesh",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "is_watertight=True; open (boundary) edges=0",
+          "value": 0,
+          "target": ""
+        },
+        {
+          "id": "edge_manifold",
+          "category": "mesh",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "edges shared by >2 faces: 0; by 1 face: 0",
+          "value": {
+            "nonmanifold": 0,
+            "boundary": 0
+          },
+          "target": ""
+        },
+        {
+          "id": "degenerate_faces",
+          "category": "mesh",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "0 zero-area faces",
+          "value": 0,
+          "target": ""
+        },
+        {
+          "id": "normal_consistency",
+          "category": "mesh",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "winding consistent=True; signed volume 10954.245 (outward normals)",
+          "value": true,
+          "target": ""
+        },
+        {
+          "id": "connected_components",
+          "category": "mesh",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "1 connected component(s)",
+          "value": 1,
+          "target": ""
+        },
+        {
+          "id": "mesh_bbox",
+          "category": "mesh",
+          "kind": "measured",
+          "status": "PASS",
+          "message": "mesh bbox 64.000 x 80.000 x 5.000 mm; max deviation from B-rep 0.0000 mm",
+          "value": [
+            64.0,
+            80.0,
+            5.0000000000000036
+          ],
+          "target": ""
+        },
+        {
+          "id": "mesh_volume",
+          "category": "mesh",
+          "kind": "measured",
+          "status": "PASS",
+          "message": "mesh volume 10954.245 mm^3; tessellation error vs B-rep 0.0004 % (B-rep 10954.196)",
+          "value": 10954.24466997388,
+          "target": ""
+        },
+        {
+          "id": "build_volume",
+          "category": "print",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "extents 64.0x80.0x5.0 mm vs configured 256x256x256 mm (Bambu Lab P1S (configured, not verified against the real printer))",
+          "value": [
+            64.0,
+            80.0,
+            5.0000000000000036
+          ],
+          "target": "<= [256.0, 256.0, 256.0]"
+        },
+        {
+          "id": "thin_walls",
+          "category": "print",
+          "kind": "heuristic",
+          "status": "PASS",
+          "message": "sampled local thickness (n=3000): min 0.14 mm, 1st percentile 1.50 mm; limit 0.8 mm (2 x assumed 0.4 mm nozzle). Random sampling can miss thin features; very small minima usually come from rays grazing edges, so the 1st percentile decides the status.",
+          "value": {
+            "min": 0.13688927989359156,
+            "p1": 1.4998999999999967,
+            "n": 3000
+          },
+          "target": ">= 0.8 mm"
+        },
+        {
+          "id": "overhangs",
+          "category": "print",
+          "kind": "heuristic",
+          "status": "PASS",
+          "message": "no down-facing faces beyond the limit in the modelled orientation",
+          "value": {
+            "overhang_area": 0.0,
+            "bed_contact_area": 4920.814249319672,
+            "total_area": 12331.649279811449,
+            "overhang_faces": 0,
+            "near_horizontal_area": 0.0
+          },
+          "target": ""
+        },
+        {
+          "id": "support_need",
+          "category": "print",
+          "kind": "heuristic",
+          "status": "PASS",
+          "message": "supports not indicated for the modelled orientation (face-normal heuristic)",
+          "value": 0.0,
+          "target": ""
+        },
+        {
+          "id": "orientation",
+          "category": "print",
+          "kind": "manual",
+          "status": "REVIEW",
+          "message": "modelled orientation: overhang 0.0 mm^2, bed contact 4920.8 mm^2, height 5.0 mm; heuristic best of 6 axis orientations: +Z (overhang 0.0 mm^2). Strength and finish trade-offs need human judgement.",
+          "value": {
+            "best": "+Z",
+            "table": {
+              "+Z": {
+                "overhang_area": 0.0,
+                "bed_contact_area": 4920.814249319672,
+                "total_area": 12331.649279811449,
+                "overhang_faces": 0,
+                "near_horizontal_area": 0.0,
+                "height_mm": 5.0000000000000036
+              },
+              "-Z": {
+                "overhang_area": 4549.942192208159,
+                "bed_contact_area": 370.8720571115118,
+                "total_area": 12331.649279811449,
+                "overhang_faces": 1244,
+                "near_horizontal_area": 4549.942192208159,
+                "height_mm": 5.0000000000000036
+              },
+              "+X": {
+                "overhang_area": 607.5861117902816,
+                "bed_contact_area": 149.16838675095175,
+                "total_area": 12331.649279811449,
+                "overhang_faces": 614,
+                "near_horizontal_area": 568.297840732521,
+                "height_mm": 64.0
+              },
+              "-X": {
+                "overhang_area": 607.5861117902816,
+                "bed_contact_area": 149.16838675095175,
+                "total_area": 12331.649279811449,
+                "overhang_faces": 614,
+                "near_horizontal_area": 568.297840732521,
+                "height_mm": 64.0
+              },
+              "+Y": {
+                "overhang_area": 371.0874971100147,
+                "bed_contact_area": 117.16839493480522,
+                "total_area": 12331.649279811449,
+                "overhang_faces": 594,
+                "near_horizontal_area": 331.7992026865489,
+                "height_mm": 80.0
+              },
+              "-Y": {
+                "overhang_area": 371.08749711001474,
+                "bed_contact_area": 117.16839493480563,
+                "total_area": 12331.649279811449,
+                "overhang_faces": 594,
+                "near_horizontal_area": 331.7992026865489,
+                "height_mm": 80.0
+              }
+            }
+          },
+          "target": ""
+        }
+      ]
+    },
+    "pcb_mock.stl": {
+      "subject": "pcb_mock.stl",
+      "status": "PASS",
+      "counts": {
+        "PASS": 8,
+        "WARNING": 0,
+        "FAIL": 0,
+        "REVIEW": 0,
+        "SKIPPED": 1
+      },
+      "checks": [
+        {
+          "id": "mesh_size",
+          "category": "mesh",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "2044 faces, 1016 vertices",
+          "value": 2044,
+          "target": ""
+        },
+        {
+          "id": "watertight",
+          "category": "mesh",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "is_watertight=True; open (boundary) edges=0",
+          "value": 0,
+          "target": ""
+        },
+        {
+          "id": "edge_manifold",
+          "category": "mesh",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "edges shared by >2 faces: 0; by 1 face: 0",
+          "value": {
+            "nonmanifold": 0,
+            "boundary": 0
+          },
+          "target": ""
+        },
+        {
+          "id": "degenerate_faces",
+          "category": "mesh",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "0 zero-area faces",
+          "value": 0,
+          "target": ""
+        },
+        {
+          "id": "normal_consistency",
+          "category": "mesh",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "winding consistent=True; signed volume 5548.551 (outward normals)",
+          "value": true,
+          "target": ""
+        },
+        {
+          "id": "connected_components",
+          "category": "mesh",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "1 connected component(s)",
+          "value": 1,
+          "target": ""
+        },
+        {
+          "id": "mesh_bbox",
+          "category": "mesh",
+          "kind": "measured",
+          "status": "PASS",
+          "message": "mesh bbox 50.000 x 70.000 x 1.600 mm; max deviation from B-rep 0.0000 mm",
+          "value": [
+            50.0,
+            70.0,
+            1.6000003814697266
+          ],
+          "target": ""
+        },
+        {
+          "id": "mesh_volume",
+          "category": "mesh",
+          "kind": "measured",
+          "status": "PASS",
+          "message": "mesh volume 5548.551 mm^3; tessellation error vs B-rep 0.0004 % (B-rep 5548.528)",
+          "value": 5548.5508081190455,
+          "target": ""
+        },
+        {
+          "id": "printability",
+          "category": "print",
+          "kind": "exact",
+          "status": "SKIPPED",
+          "message": "mock part is not printed",
+          "value": null,
+          "target": ""
+        }
+      ]
+    },
+    "enclosure_assembly": {
+      "subject": "enclosure_assembly",
+      "status": "REVIEW",
+      "counts": {
+        "PASS": 17,
+        "WARNING": 0,
+        "FAIL": 0,
+        "REVIEW": 2,
+        "SKIPPED": 0
+      },
+      "checks": [
+        {
+          "id": "interference_base_lid",
+          "category": "assembly",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "no interference (intersection volume 0)",
+          "value": 0.0,
+          "target": ""
+        },
+        {
+          "id": "interference_base_pcb",
+          "category": "assembly",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "no interference (intersection volume 0)",
+          "value": 0.0,
+          "target": ""
+        },
+        {
+          "id": "interference_lid_pcb",
+          "category": "assembly",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "no interference (intersection volume 0)",
+          "value": 0.0,
+          "target": ""
+        },
+        {
+          "id": "pcb_lateral_clearance",
+          "category": "assembly",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "min PCB-to-wall/boss distance in PCB plane: 2.831 mm (threshold 0.3)",
+          "value": 2.830951894845299,
+          "target": ">= 0.3 mm"
+        },
+        {
+          "id": "pcb_lid_clearance",
+          "category": "assembly",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "min PCB-to-lid distance: 16.444 mm",
+          "value": 16.443843832875572,
+          "target": ">= 0.3 mm"
+        },
+        {
+          "id": "pcb_standoff_seating",
+          "category": "assembly",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "PCB underside z=7.000, standoff top z=7.000",
+          "value": 7.0,
+          "target": ""
+        },
+        {
+          "id": "lid_lip_clearance",
+          "category": "assembly",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "measured lid-lip to base gap 0.300 mm (configured assembly_clearance 0.300)",
+          "value": 0.29999999999999516,
+          "target": "0.3 mm"
+        },
+        {
+          "id": "pcb_mount_hole_alignment",
+          "category": "assembly",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "4 PCB holes coaxial with M3 pilot holes in standoffs (point-probe test)",
+          "value": true,
+          "target": ""
+        },
+        {
+          "id": "mount_hole_vs_real_pcb",
+          "category": "assembly",
+          "kind": "manual",
+          "status": "REVIEW",
+          "message": "PCB is a mock; hole pattern must be re-checked against the real board before printing",
+          "value": null,
+          "target": ""
+        },
+        {
+          "id": "lid_screw_alignment",
+          "category": "assembly",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "lid clearance holes coaxial with base boss pilot holes",
+          "value": true,
+          "target": ""
+        },
+        {
+          "id": "usb_opening_present",
+          "category": "features",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "front-wall opening present at configured position",
+          "value": true,
+          "target": ""
+        },
+        {
+          "id": "usb_opening_vs_real_connector",
+          "category": "features",
+          "kind": "manual",
+          "status": "REVIEW",
+          "message": "opening size/position is a placeholder; check against the real connector and PCB",
+          "value": null,
+          "target": ""
+        },
+        {
+          "id": "vent_slots_present",
+          "category": "features",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "5 vent slots open through the lid",
+          "value": true,
+          "target": ""
+        },
+        {
+          "id": "thickness_wall_left(-X)",
+          "category": "walls",
+          "kind": "measured",
+          "status": "PASS",
+          "message": "ray-measured 2.000 mm vs configured 2.000 mm",
+          "value": 2.0,
+          "target": "2.0 mm +-0.05"
+        },
+        {
+          "id": "thickness_wall_right(+X)",
+          "category": "walls",
+          "kind": "measured",
+          "status": "PASS",
+          "message": "ray-measured 2.000 mm vs configured 2.000 mm",
+          "value": 2.0,
+          "target": "2.0 mm +-0.05"
+        },
+        {
+          "id": "thickness_wall_front(-Y)",
+          "category": "walls",
+          "kind": "measured",
+          "status": "PASS",
+          "message": "ray-measured 2.000 mm vs configured 2.000 mm",
+          "value": 2.0,
+          "target": "2.0 mm +-0.05"
+        },
+        {
+          "id": "thickness_wall_back(+Y)",
+          "category": "walls",
+          "kind": "measured",
+          "status": "PASS",
+          "message": "ray-measured 2.000 mm vs configured 2.000 mm",
+          "value": 2.0,
+          "target": "2.0 mm +-0.05"
+        },
+        {
+          "id": "thickness_floor",
+          "category": "walls",
+          "kind": "measured",
+          "status": "PASS",
+          "message": "ray-measured 2.000 mm vs configured 2.000 mm",
+          "value": 2.0,
+          "target": "2.0 mm +-0.05"
+        },
+        {
+          "id": "thickness_lid_plate",
+          "category": "walls",
+          "kind": "measured",
+          "status": "PASS",
+          "message": "ray-measured 2.000 mm vs configured 2.000 mm",
+          "value": 2.0000000000000013,
+          "target": "2.0 mm +-0.05"
+        }
+      ]
+    }
+  },
+  "elapsed_s": 1.636,
+  "assembly_checks": [
+    {
+      "constraint": "no_interference",
+      "a": "base",
+      "b": "lid",
+      "status": "PASS",
+      "measured": 0.0,
+      "limit": 0.0,
+      "detail": "intersection volume 0.0000 mm3"
+    },
+    {
+      "constraint": "no_interference",
+      "a": "base",
+      "b": "pcb_mock",
+      "status": "PASS",
+      "measured": 0.0,
+      "limit": 0.0,
+      "detail": "intersection volume 0.0000 mm3"
+    },
+    {
+      "constraint": "no_interference",
+      "a": "lid",
+      "b": "pcb_mock",
+      "status": "PASS",
+      "measured": 0.0,
+      "limit": 0.0,
+      "detail": "intersection volume 0.0000 mm3"
+    },
+    {
+      "constraint": "interference",
+      "a": "*",
+      "b": "*",
+      "measured": 0.0,
+      "status": "PASS",
+      "detail": "no overlapping instance pairs"
+    }
+  ]
+}

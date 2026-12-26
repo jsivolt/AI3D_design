@@ -43,12 +43,21 @@ def export_step(obj, path: str | Path) -> Path:
     return path
 
 
-def export_stl(obj, path: str | Path, tolerance: float = STL_TOLERANCE, angular: float = STL_ANGULAR_TOLERANCE) -> Path:
+def export_stl(obj, path: str | Path, tolerance: float = STL_TOLERANCE, angular: float = STL_ANGULAR_TOLERANCE, drop_degenerate: bool = False) -> Path:
+    """`drop_degenerate` removes zero-area triangles (OCC emits them at sphere/cone poles, which makes the mesh non-watertight)."""
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
     cq.exporters.export(normalize(obj), str(path), exportType="STL", tolerance=tolerance, angularTolerance=angular)
     if not path.is_file() or path.stat().st_size == 0:
         raise GeometryError(f"STL export produced no file: {path}")
+    if drop_degenerate:
+        import trimesh
+        m = trimesh.load(str(path), force="mesh")
+        keep = m.area_faces > 1e-9
+        if not keep.all():
+            m.update_faces(keep)
+            m.remove_unreferenced_vertices()
+            m.export(str(path))
     log.info("wrote %s", path)
     return path
 

@@ -1,0 +1,77 @@
+{
+ "label": "w2_trim",
+ "workers": 2,
+ "release_memory_after_job": true,
+ "jobs_planned": 100,
+ "jobs_run": 100,
+ "wall_s": 62.14,
+ "throughput_jobs_per_min": 96.56,
+ "valid_jobs": 99,
+ "valid_success": 99,
+ "valid_success_rate": 1.0,
+ "overall_warning_or_pass": 99,
+ "injected_failures": 1,
+ "injected_failed_as_expected": 1,
+ "jobs_after_injection": 49,
+ "jobs_after_injection_ok": 49,
+ "latency_total_s": {
+  "n": 99,
+  "p50": 0.584,
+  "p95": 3.932,
+  "max": 4.019,
+  "mean": 1.1
+ },
+ "latency_wall_s": {
+  "n": 99,
+  "p50": 0.606,
+  "p95": 3.934,
+  "max": 4.374,
+  "mean": 1.109
+ },
+ "build_s": {
+  "n": 99,
+  "p50": 0.089,
+  "p95": 0.974,
+  "max": 1.121,
+  "mean": 0.263
+ },
+ "export_s": {
+  "n": 99,
+  "p50": 0.045,
+  "p95": 1.009,
+  "max": 1.053,
+  "mean": 0.193
+ },
+ "validate_s": {
+  "n": 99,
+  "p50": 0.464,
+  "p95": 2.234,
+  "max": 2.28,
+  "mean": 0.644
+ },
+ "latency_first_half_mean_s": 1.101,
+ "latency_second_half_mean_s": 1.117,
+ "worker_pids": [
+  4046648,
+  4046649
+ ],
+ "worker_rss_mib_max": 601.7,
+ "worker_hwm_mib_max": 767.6,
+ "worker_threads_max": 10,
+ "worker_fds_max": 15,
+ "cpu_util_pct": 67.1,
+ "mem_available_mib_start": 6097,
+ "mem_available_mib_min": 5411,
+ "mem_available_mib_end": 6122,
+ "swap_used_mib_start": 3868,
+ "swap_used_mib_end": 3868,
+ "swap_in_pages": 7,
+ "swap_out_pages": 156,
+ "temp_c_min": 75.0,
+ "temp_c_max": 89.0,
+ "load1_max": 3.25537109375,
+ "tmp_residue_before": 0,
+ "tmp_residue_after": 0,
+ "paused_events": 0,
+ "pause_reasons": []
+}

@@ -1,0 +1,33 @@
+[
+  {
+    "rev": "rev_001",
+    "parent": null,
+    "action": "create",
+    "note": "initial revision",
+    "created": "2026-12-26T20:23:24+00:00",
+    "param_changes": {},
+    "status": "ok",
+    "validation": "WARNING",
+    "duration_s": 5.809
+  },
+  {
+    "rev": "rev_002",
+    "parent": "rev_001",
+    "action": "revise",
+    "note": "widen enclosure",
+    "created": "2026-12-26T20:23:32+00:00",
+    "param_changes": {
+      "changed": {
+        "enclosure.width_mm": {
+          "from": 60.0,
+          "to": 64
+        }
+      },
+      "added": {},
+      "removed": {}
+    },
+    "status": "ok",
+    "validation": "WARNING",
+    "duration_s": 5.598
+  }
+]

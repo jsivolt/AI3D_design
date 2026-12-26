@@ -117,7 +117,7 @@ class BambuSlicer:
         (the original profile file is not touched)."""
         t0 = time.perf_counter()
         model = Path(model_path)
-        out = Path(output_dir)
+        out = Path(output_dir).resolve()  # the slicer runs with cwd=out, so every path handed to it must be absolute
         res = SliceResult(ok=False, model=str(model))
 
         def fail(kind: str, msg: str) -> SliceResult:
@@ -177,7 +177,7 @@ class BambuSlicer:
                 res.extra["support_override"] = support
             threemf = f"{model.stem}.3mf"
             cmd = [self.executable, "--debug", str(self.config.debug_level), "--datadir", str(datadir), "--slice", "0", "--outputdir", str(work),
-                   "--export-3mf", threemf, "--load-settings", f"{printer_profile.path};{process_path}", "--load-filaments", str(filament_profile.path),
+                   "--export-3mf", threemf, "--load-settings", f"{printer_profile.path.resolve()};{process_path.resolve()}", "--load-filaments", str(filament_profile.path.resolve()),
                    str(model.resolve())]
             res.extra["command"] = cmd
             try:

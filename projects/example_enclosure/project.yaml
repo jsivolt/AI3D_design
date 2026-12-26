@@ -1,0 +1,6 @@
+schema_version: 1
+name: example_enclosure
+template: electronic_enclosure
+description: ''
+created: '2026-12-26T20:23:24+00:00'
+units: mm
