@@ -42,6 +42,20 @@ Python: `from ai_cad.geometry import box, rounded_box, ...`, `from ai_cad.featur
 `from ai_cad.templates import generate_design`, `from ai_cad.slicer import BambuSlicer`, `from ai_cad.projects import ProjectStore`.
 Hardware dimensions are nominal/unverified placeholders and the material profiles are `ASSUMED` (no calibration data yet). The slicer SDK never contacts a printer.
 
+## Phase C: engineering validation and printability
+
+```bash
+.venv/bin/python -m ai_cad engine --input outputs/ --mode full              # unified validation (quick|full) -> engineering_validation.json/.md
+.venv/bin/python -m ai_cad thickness --input outputs/base.stl --png t.png   # wall-thickness map
+.venv/bin/python -m ai_cad printability --input outputs/base.stl            # layer-based FDM analysis (heuristic)
+.venv/bin/python -m ai_cad orient --input outputs/base.stl --slice-top 3    # orientation ranking (+ real offline slices)
+.venv/bin/python -m ai_cad toolpath --gcode f.gcode --mesh m.stl            # slicer feedback
+.venv/bin/python -m ai_cad review example_enclosure status --rev rev_001    # manufacturing readiness
+.venv/bin/python -m ai_cad suggest example_enclosure --rev rev_001          # correction suggestions (no changes)
+.venv/bin/python -m ai_cad queue submit pipeline --params '{"config": "configs/spacer.yaml"}' && .venv/bin/python -m ai_cad queue run
+```
+The effective P1S build volume comes from the real slicing profile (256x256x250 mm plus plate exclusion zone); without a profile the nominal profile is used and flagged. All printability results are CAD predictions (HEURISTIC); physical calibration is PENDING and no printer is ever contacted.
+
 ## Layout
 
 ```
@@ -50,6 +64,8 @@ src/ai_cad/models/                  primitives, enclosure, calibration geometry
 src/ai_cad/exporters/               STEP/STL I/O, enclosure + calibration export
 src/ai_cad/validation/              B-rep, mesh, printability checks, runner/report
 src/ai_cad/{core,geometry,features,assembly,hardware,templates,schemas,slicer,materials,projects}/   Phase B SDK
+src/ai_cad/{worker,readiness,correction}/   Phase C queue/resource guard, review workflow, correction patches
+src/ai_cad/cli_c.py                 Phase C CLI commands
 src/ai_cad/utils/                   headless preview renderer, memory helper
 configs/*.yaml                      sample parameters (enclosure.yaml = legacy Phase A; others = template configs)
 examples/sdk_quickstart.py          SDK example
@@ -64,6 +80,8 @@ tests/  reports/  docs/  outputs/   tests, phase reports, docs, generated models
 [installation](docs/installation.md) - [architecture](docs/architecture.md) - [parameter reference](docs/parameter_reference.md) - [modeling guide](docs/modeling_guide.md) - [troubleshooting](docs/troubleshooting.md) - [Phase A summary](reports/phase_a_summary.md)
 
 Phase B: [SDK architecture](docs/sdk_architecture.md) - [SDK reference](docs/python_sdk_reference.md) - [geometry & features](docs/geometry_feature_library.md) - [template development](docs/template_development.md) - [assembly](docs/assembly_guide.md) - [hardware library](docs/hardware_library.md) - [slicer SDK](docs/slicer_sdk.md) - [material profiles](docs/material_profiles.md) - [projects & revisions](docs/project_revision_guide.md) - [benchmark](docs/benchmark.md) - [Phase B summary](reports/phase_b_summary.md)
+
+Phase C: [validation architecture](docs/validation_architecture.md) - [wall thickness](docs/wall_thickness_analysis.md) - [assembly clearance](docs/assembly_clearance.md) - [printability](docs/printability_analysis.md) - [orientation](docs/orientation_optimizer.md) - [slicer feedback](docs/slicer_feedback.md) - [material validation](docs/material_validation.md) - [manufacturing readiness](docs/manufacturing_readiness.md) - [design correction](docs/design_correction.md) - [worker management](docs/worker_management.md) - [benchmark](docs/phase_c_benchmark.md) - [Phase C summary](reports/phase_c_summary.md)
 
 ## Validation status vocabulary
 

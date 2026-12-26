@@ -1,0 +1,6 @@
+schema_version: 1
+name: clip_demo
+template: cable_clip
+description: ''
+created: '2026-12-26T23:06:46+00:00'
+units: mm

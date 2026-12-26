@@ -1,0 +1,33 @@
+[
+  {
+    "rev": "rev_001",
+    "parent": null,
+    "action": "create",
+    "note": "initial revision",
+    "created": "2026-12-26T23:07:10+00:00",
+    "param_changes": {},
+    "status": "ok",
+    "validation": "REVIEW",
+    "duration_s": 0.305
+  },
+  {
+    "rev": "rev_002",
+    "parent": "rev_001",
+    "action": "revise",
+    "note": "patch by demo-user: wall.min@mounting_plate, wall.thin_region@mounting_plate, wall.brep_exact@mounting_plate",
+    "created": "2026-12-26T23:07:11+00:00",
+    "param_changes": {
+      "changed": {
+        "thickness": {
+          "from": 1.0,
+          "to": 1.68
+        }
+      },
+      "added": {},
+      "removed": {}
+    },
+    "status": "ok",
+    "validation": "REVIEW",
+    "duration_s": 0.273
+  }
+]

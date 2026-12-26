@@ -1,0 +1,343 @@
+{
+  "tool": "ai_cad 0.1.0",
+  "generated_utc": "2026-12-26T23:06:47+00:00",
+  "input": "outputs/phase_c/projects/clip_demo/revisions/.tmp_rev_001_4165851/models",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "printer_profile": {
+    "name": "Bambu Lab P1S (configured, not verified against the real printer)",
+    "build_volume_mm": [
+      256.0,
+      256.0,
+      256.0
+    ],
+    "nozzle_mm": 0.4,
+    "min_wall_mm": 0.8,
+    "overhang_angle_deg": 45.0
+  },
+  "profile_basis": "caller supplied legacy PrinterProfile",
+  "status_definitions": {
+    "PASS": "check executed and criterion met",
+    "WARNING": "criterion marginal or heuristic hint of a problem",
+    "FAIL": "criterion violated (blocks use)",
+    "REVIEW": "cannot be decided automatically; human review required",
+    "SKIPPED": "not applicable / prerequisite missing"
+  },
+  "check_kinds": {
+    "exact": "B-rep or topological query",
+    "measured": "numeric measurement on tessellated mesh",
+    "heuristic": "rule of thumb, can be wrong",
+    "manual": "needs human judgement"
+  },
+  "overall": "WARNING",
+  "files": {
+    "cable_clip.step": {
+      "subject": "cable_clip.step",
+      "status": "PASS",
+      "counts": {
+        "PASS": 6,
+        "WARNING": 0,
+        "FAIL": 0,
+        "REVIEW": 0,
+        "SKIPPED": 0
+      },
+      "checks": [
+        {
+          "id": "step_import",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "STEP imported",
+          "value": null,
+          "target": ""
+        },
+        {
+          "id": "brep_valid",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "OCC BRepCheck_Analyzer valid",
+          "value": true,
+          "target": ""
+        },
+        {
+          "id": "solid_count",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "1 solid(s)",
+          "value": 1,
+          "target": ""
+        },
+        {
+          "id": "bbox",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "bbox 30.000 x 8.000 x 11.033 mm",
+          "value": {
+            "min": [
+              -15.0,
+              -4.0,
+              0.0
+            ],
+            "max": [
+              15.0,
+              4.0,
+              11.033300132670295
+            ],
+            "dims": [
+              30.0,
+              8.0,
+              11.033300132670295
+            ]
+          },
+          "target": ""
+        },
+        {
+          "id": "volume",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "volume 802.537 mm^3",
+          "value": 802.5365022698445,
+          "target": ""
+        },
+        {
+          "id": "internal_voids",
+          "category": "brep",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "no enclosed internal voids",
+          "value": 0,
+          "target": ""
+        }
+      ]
+    },
+    "cable_clip.stl": {
+      "subject": "cable_clip.stl",
+      "status": "WARNING",
+      "counts": {
+        "PASS": 9,
+        "WARNING": 2,
+        "FAIL": 0,
+        "REVIEW": 2,
+        "SKIPPED": 0
+      },
+      "checks": [
+        {
+          "id": "mesh_size",
+          "category": "mesh",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "1776 faces, 886 vertices",
+          "value": 1776,
+          "target": ""
+        },
+        {
+          "id": "watertight",
+          "category": "mesh",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "is_watertight=True; open (boundary) edges=0",
+          "value": 0,
+          "target": ""
+        },
+        {
+          "id": "edge_manifold",
+          "category": "mesh",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "edges shared by >2 faces: 0; by 1 face: 0",
+          "value": {
+            "nonmanifold": 0,
+            "boundary": 0
+          },
+          "target": ""
+        },
+        {
+          "id": "degenerate_faces",
+          "category": "mesh",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "0 zero-area faces",
+          "value": 0,
+          "target": ""
+        },
+        {
+          "id": "normal_consistency",
+          "category": "mesh",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "winding consistent=True; signed volume 802.467 (outward normals)",
+          "value": true,
+          "target": ""
+        },
+        {
+          "id": "connected_components",
+          "category": "mesh",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "1 connected component(s)",
+          "value": 1,
+          "target": ""
+        },
+        {
+          "id": "mesh_bbox",
+          "category": "mesh",
+          "kind": "measured",
+          "status": "PASS",
+          "message": "mesh bbox 30.000 x 8.000 x 11.033 mm; max deviation from B-rep 0.0000 mm",
+          "value": [
+            30.0,
+            8.0,
+            11.033300399780273
+          ],
+          "target": ""
+        },
+        {
+          "id": "mesh_volume",
+          "category": "mesh",
+          "kind": "measured",
+          "status": "PASS",
+          "message": "mesh volume 802.467 mm^3; tessellation error vs B-rep 0.0087 % (B-rep 802.537)",
+          "value": 802.4668389249115,
+          "target": ""
+        },
+        {
+          "id": "build_volume",
+          "category": "print",
+          "kind": "exact",
+          "status": "PASS",
+          "message": "extents 30.0x8.0x11.0 mm vs configured 256x256x256 mm (Bambu Lab P1S (configured, not verified against the real printer))",
+          "value": [
+            30.0,
+            8.0,
+            11.033300399780273
+          ],
+          "target": "<= [256.0, 256.0, 256.0]"
+        },
+        {
+          "id": "thin_walls",
+          "category": "print",
+          "kind": "heuristic",
+          "status": "WARNING",
+          "message": "sampled local thickness (n=3000): min 0.01 mm, 1st percentile 0.53 mm; limit 0.8 mm (2 x assumed 0.4 mm nozzle). Random sampling can miss thin features; very small minima usually come from rays grazing edges, so the 1st percentile decides the status.",
+          "value": {
+            "min": 0.013649330041772156,
+            "p1": 0.5348113277645944,
+            "n": 3000
+          },
+          "target": ">= 0.8 mm"
+        },
+        {
+          "id": "overhangs",
+          "category": "print",
+          "kind": "heuristic",
+          "status": "WARNING",
+          "message": "26.4 mm^2 (2.5% of surface) steeper than 45 deg from vertical; 0.0 mm^2 near-horizontal (bridges)",
+          "value": {
+            "overhang_area": 26.417539923998145,
+            "bed_contact_area": 221.8491193177136,
+            "total_area": 1038.2475424190773,
+            "overhang_faces": 28,
+            "near_horizontal_area": 0.0
+          },
+          "target": ""
+        },
+        {
+          "id": "support_need",
+          "category": "print",
+          "kind": "heuristic",
+          "status": "REVIEW",
+          "message": "supports MAY be needed; a face-normal heuristic cannot separate bridgeable spans from true overhangs; confirm in slicer preview",
+          "value": 26.417539923998145,
+          "target": ""
+        },
+        {
+          "id": "orientation",
+          "category": "print",
+          "kind": "manual",
+          "status": "REVIEW",
+          "message": "modelled orientation: overhang 26.4 mm^2, bed contact 221.8 mm^2, height 11.0 mm; heuristic best of 6 axis orientations: +Z (overhang 26.4 mm^2). Strength and finish trade-offs need human judgement.",
+          "value": {
+            "best": "+Z",
+            "table": {
+              "+Z": {
+                "overhang_area": 26.417539923998145,
+                "bed_contact_area": 221.8491193177136,
+                "total_area": 1038.2475424190773,
+                "overhang_faces": 28,
+                "near_horizontal_area": 0.0,
+                "height_mm": 11.033300399780273
+              },
+              "-Z": {
+                "overhang_area": 254.21368745852274,
+                "bed_contact_area": 0.0,
+                "total_area": 1038.2475424190773,
+                "overhang_faces": 348,
+                "near_horizontal_area": 198.8693802179351,
+                "height_mm": 11.033300399780273
+              },
+              "+X": {
+                "overhang_area": 128.76462114773778,
+                "bed_contact_area": 20.0,
+                "total_area": 1038.2475424190773,
+                "overhang_faces": 256,
+                "near_horizontal_area": 35.98340741369975,
+                "height_mm": 30.0
+              },
+              "-X": {
+                "overhang_area": 128.76462114773778,
+                "bed_contact_area": 20.0,
+                "total_area": 1038.2475424190773,
+                "overhang_faces": 256,
+                "near_horizontal_area": 35.98340741369976,
+                "height_mm": 30.0
+              },
+              "+Y": {
+                "overhang_area": 13.138471632855119,
+                "bed_contact_area": 105.98050507882843,
+                "total_area": 1038.2475424190773,
+                "overhang_faces": 124,
+                "near_horizontal_area": 2.119113483178857,
+                "height_mm": 8.0
+              },
+              "-Y": {
+                "overhang_area": 13.138471632855119,
+                "bed_contact_area": 105.98050507882843,
+                "total_area": 1038.2475424190773,
+                "overhang_faces": 124,
+                "near_horizontal_area": 2.119113483178857,
+                "height_mm": 8.0
+              }
+            }
+          },
+          "target": ""
+        }
+      ]
+    },
+    "enclosure_assembly": {
+      "subject": "enclosure_assembly",
+      "status": "SKIPPED",
+      "counts": {
+        "PASS": 0,
+        "WARNING": 0,
+        "FAIL": 0,
+        "REVIEW": 0,
+        "SKIPPED": 1
+      },
+      "checks": [
+        {
+          "id": "enclosure_checks",
+          "category": "assembly",
+          "kind": "exact",
+          "status": "SKIPPED",
+          "message": "enclosure_params.json or base/lid/pcb STEP files not present in outputs/phase_c/projects/clip_demo/revisions/.tmp_rev_001_4165851/models",
+          "value": null,
+          "target": ""
+        }
+      ]
+    }
+  },
+  "elapsed_s": 0.327
+}

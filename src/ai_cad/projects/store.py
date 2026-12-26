@@ -21,6 +21,7 @@ import yaml
 
 from ..errors import AiCadError, ConfigError, ProjectError
 from ..schemas.params import apply_overrides, load_raw
+from .lock import project_lock
 
 NAME_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$")
 REV_RE = re.compile(r"^rev_(\d{3,})$")
@@ -90,7 +91,7 @@ class Project:
         return json.loads(p.read_text()) if p.exists() else []
 
     def _write_history(self, h: list[dict[str, Any]]) -> None:
-        tmp = self.root / "history.json.tmp"
+        tmp = self.root / f"history.json.tmp.{os.getpid()}"
         tmp.write_text(json.dumps(h, indent=2))
         os.replace(tmp, self.root / "history.json")
 
@@ -123,8 +124,16 @@ class Project:
         ok = [e["rev"] for e in self._history() if e.get("status") == "ok" and e["rev"] in self.revisions()]
         return ok[-1] if ok else None
 
+    def lock(self, timeout_s: float = 600.0):
+        """Cross-process write lock; every mutating operation takes it."""
+        return project_lock(self.root, timeout_s)
+
     # --- building a revision --------------------------------------------------------------------
     def _build_revision(self, design: dict[str, Any], action: str, note: str, parent: Optional[str], changes: dict[str, Any], previews: bool) -> str:
+        with self.lock():
+            return self._build_revision_locked(design, action, note, parent, changes, previews)
+
+    def _build_revision_locked(self, design: dict[str, Any], action: str, note: str, parent: Optional[str], changes: dict[str, Any], previews: bool) -> str:
         from ..templates.base import generate_design
         n = self._next_number()
         rev = f"rev_{n:03d}"
@@ -240,6 +249,10 @@ class Project:
 
     def record_slice(self, rev: str, slice_result: dict[str, Any]) -> None:
         """Attach a slice result to the revision. The manifest is updated by atomic replace; slice outputs go to slice/ (new files only)."""
+        with self.lock():
+            self._record_slice_locked(rev, slice_result)
+
+    def _record_slice_locked(self, rev: str, slice_result: dict[str, Any]) -> None:
         p = self._check_rev(rev)
         m = self.manifest(rev)
         if m.get("slice"):
@@ -281,12 +294,15 @@ class ProjectStore:
         if overrides:
             design = apply_overrides(design, overrides)
         self.root.mkdir(parents=True, exist_ok=True)
-        p.mkdir()
+        try:
+            p.mkdir()
+        except FileExistsError:
+            raise ProjectError(f"project {name!r} already exists; not overwriting") from None
+        pr = Project(p)
         try:
             (p / "project.yaml").write_text(yaml.safe_dump({"schema_version": 1, "name": name, "template": design.get("template"), "description": description,
                                                             "created": _now(), "units": "mm"}, sort_keys=False))
             (p / "history.json").write_text("[]")
-            pr = Project(p)
             pr._build_revision(design, "create", "initial revision", None, {}, previews)
         except BaseException:
             if not pr.revisions():  # nothing was published: drop the half-made project directory (only the one we just created)

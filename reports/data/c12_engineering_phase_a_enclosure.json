@@ -1,0 +1,3719 @@
+{
+  "schema": "ai_cad.validation/2",
+  "tool": "ai_cad 0.1.0",
+  "generated_utc": "2026-12-26T23:28:11+00:00",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "subject": "/home/sihot/AI3D_design/outputs",
+  "mode": "full",
+  "overall": "FAIL",
+  "counts": {
+    "PASS": 76,
+    "WARNING": 4,
+    "FAIL": 16,
+    "REVIEW": 10,
+    "SKIPPED": 1
+  },
+  "by_method": {
+    "EXACT": {
+      "PASS": 59,
+      "SKIPPED": 1
+    },
+    "MANUAL": {
+      "WARNING": 1,
+      "REVIEW": 6
+    },
+    "MEASURED": {
+      "PASS": 8,
+      "FAIL": 16,
+      "REVIEW": 2,
+      "WARNING": 1
+    },
+    "HEURISTIC": {
+      "PASS": 9,
+      "REVIEW": 2,
+      "WARNING": 2
+    }
+  },
+  "context": {
+    "printer": "Bambu Lab P1S 0.4 nozzle",
+    "nominal": false,
+    "build_volume": {
+      "x": [
+        0.0,
+        256.0
+      ],
+      "y": [
+        0.0,
+        256.0
+      ],
+      "height": 250.0,
+      "exclude": [
+        [
+          0.0,
+          0.0,
+          18.0,
+          28.0
+        ]
+      ],
+      "size": [
+        256.0,
+        256.0,
+        250.0
+      ],
+      "nominal_mm": [
+        256.0,
+        256.0,
+        256.0
+      ],
+      "differs_from_nominal": true
+    },
+    "process": "0.20mm Standard @BBL X1C",
+    "profile_paths": {
+      "printer": "/home/sihot/printerbot/profiles/generated/machine/Bambu_Lab_P1S_0.4_nozzle.json",
+      "process": "/home/sihot/printerbot/profiles/generated/process/0.20mm_Standard_@BBL_X1C.json",
+      "filament": "/home/sihot/printerbot/profiles/generated/filament/Bambu_PLA_Basic_@BBL_P1S_0.4_nozzle.json"
+    },
+    "rules": {
+      "material": "GENERIC",
+      "calibrated": false,
+      "physical_calibration": "PENDING",
+      "weakest_status": "ASSUMED",
+      "max_conclusion": "advisory only (ASSUMED parameters, not calibrated)",
+      "values": {
+        "nozzle_mm": {
+          "value": 0.4,
+          "status": "ASSUMED",
+          "source": "assumed 0.4 mm default"
+        },
+        "layer_height_mm": {
+          "value": 0.2,
+          "status": "ASSUMED",
+          "source": "process profile / assumption"
+        },
+        "line_width_mm": {
+          "value": 0.42,
+          "status": "ASSUMED",
+          "source": "slicer process profile line_width"
+        },
+        "min_wall_mm": {
+          "value": 0.84,
+          "status": "ASSUMED",
+          "source": "assumed: two perimeters"
+        },
+        "min_feature_mm": {
+          "value": 0.84,
+          "status": "ASSUMED",
+          "source": "assumed: two line widths"
+        },
+        "sliding_gap_mm": {
+          "value": 0.3,
+          "status": "ASSUMED",
+          "source": "assumed generic sliding fit"
+        },
+        "press_gap_mm": {
+          "value": 0.15,
+          "status": "ASSUMED",
+          "source": "assumed generic press fit"
+        },
+        "screw_hole_comp_mm": {
+          "value": 0.2,
+          "status": "ASSUMED",
+          "source": "assumed generic clearance addition"
+        },
+        "xy_dev_mm": {
+          "value": 0.2,
+          "status": "ASSUMED",
+          "source": "built-in generic FDM rule of thumb (software test, not calibrated)"
+        },
+        "z_dev_mm": {
+          "value": 0.2,
+          "status": "ASSUMED",
+          "source": "assumed: one layer height"
+        },
+        "bridge_max_mm": {
+          "value": 20.0,
+          "status": "ASSUMED",
+          "source": "built-in generic FDM rule of thumb (software test, not calibrated)"
+        },
+        "overhang_deg": {
+          "value": 45.0,
+          "status": "ASSUMED",
+          "source": "built-in generic FDM rule of thumb (software test, not calibrated)"
+        }
+      }
+    },
+    "note": "effective volume from slicer machine profile"
+  },
+  "timings_s": {
+    "brep": 0.1919,
+    "mesh": 0.0782,
+    "thickness": 5.6762,
+    "printability": 2.7608,
+    "assembly": 0.4824,
+    "total": 9.5978
+  },
+  "status_definitions": {
+    "PASS": "check executed, criterion met (never granted to MANUAL rules)",
+    "WARNING": "criterion marginal, or a heuristic indicates a probable problem",
+    "FAIL": "criterion violated (blocks use)",
+    "REVIEW": "cannot be decided automatically; human review required",
+    "SKIPPED": "not applicable / prerequisite missing"
+  },
+  "method_definitions": {
+    "EXACT": "B-rep / topology / arithmetic - exact up to kernel tolerance",
+    "MEASURED": "sampled numeric measurement on a tessellation or on layer outlines (resolution-limited)",
+    "SLICER_DERIVED": "taken from real offline slicer output (G-code/3MF/log)",
+    "HEURISTIC": "prediction by rule of thumb; may over- or under-report; confidence capped at 0.7",
+    "MANUAL": "cannot be decided automatically; never PASS"
+  },
+  "artifacts": {},
+  "extra": {},
+  "findings": [
+    {
+      "rule_id": "ctx.printer_profile",
+      "category": "Printability",
+      "status": "PASS",
+      "message": "effective build volume from slicer machine profile 'Bambu Lab P1S 0.4 nozzle': (256.0, 256.0, 250.0) mm, exclusion zones [(0.0, 0.0, 18.0, 28.0)]",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "",
+      "location": null,
+      "expected_value": null,
+      "actual_value": [
+        256.0,
+        256.0,
+        250.0
+      ],
+      "unit": "mm",
+      "confidence": 1.0,
+      "evidence": {
+        "printer": "Bambu Lab P1S 0.4 nozzle",
+        "nominal": false,
+        "build_volume": {
+          "x": [
+            0.0,
+            256.0
+          ],
+          "y": [
+            0.0,
+            256.0
+          ],
+          "height": 250.0,
+          "exclude": [
+            [
+              0.0,
+              0.0,
+              18.0,
+              28.0
+            ]
+          ],
+          "size": [
+            256.0,
+            256.0,
+            250.0
+          ],
+          "nominal_mm": [
+            256.0,
+            256.0,
+            256.0
+          ],
+          "differs_from_nominal": true
+        },
+        "process": "0.20mm Standard @BBL X1C",
+        "profile_paths": {
+          "printer": "/home/sihot/printerbot/profiles/generated/machine/Bambu_Lab_P1S_0.4_nozzle.json",
+          "process": "/home/sihot/printerbot/profiles/generated/process/0.20mm_Standard_@BBL_X1C.json",
+          "filament": "/home/sihot/printerbot/profiles/generated/filament/Bambu_PLA_Basic_@BBL_P1S_0.4_nozzle.json"
+        },
+        "rules": {
+          "material": "GENERIC",
+          "calibrated": false,
+          "physical_calibration": "PENDING",
+          "weakest_status": "ASSUMED",
+          "max_conclusion": "advisory only (ASSUMED parameters, not calibrated)",
+          "values": {
+            "nozzle_mm": {
+              "value": 0.4,
+              "status": "ASSUMED",
+              "source": "assumed 0.4 mm default"
+            },
+            "layer_height_mm": {
+              "value": 0.2,
+              "status": "ASSUMED",
+              "source": "process profile / assumption"
+            },
+            "line_width_mm": {
+              "value": 0.42,
+              "status": "ASSUMED",
+              "source": "slicer process profile line_width"
+            },
+            "min_wall_mm": {
+              "value": 0.84,
+              "status": "ASSUMED",
+              "source": "assumed: two perimeters"
+            },
+            "min_feature_mm": {
+              "value": 0.84,
+              "status": "ASSUMED",
+              "source": "assumed: two line widths"
+            },
+            "sliding_gap_mm": {
+              "value": 0.3,
+              "status": "ASSUMED",
+              "source": "assumed generic sliding fit"
+            },
+            "press_gap_mm": {
+              "value": 0.15,
+              "status": "ASSUMED",
+              "source": "assumed generic press fit"
+            },
+            "screw_hole_comp_mm": {
+              "value": 0.2,
+              "status": "ASSUMED",
+              "source": "assumed generic clearance addition"
+            },
+            "xy_dev_mm": {
+              "value": 0.2,
+              "status": "ASSUMED",
+              "source": "built-in generic FDM rule of thumb (software test, not calibrated)"
+            },
+            "z_dev_mm": {
+              "value": 0.2,
+              "status": "ASSUMED",
+              "source": "assumed: one layer height"
+            },
+            "bridge_max_mm": {
+              "value": 20.0,
+              "status": "ASSUMED",
+              "source": "built-in generic FDM rule of thumb (software test, not calibrated)"
+            },
+            "overhang_deg": {
+              "value": 45.0,
+              "status": "ASSUMED",
+              "source": "built-in generic FDM rule of thumb (software test, not calibrated)"
+            }
+          }
+        },
+        "note": "effective volume from slicer machine profile"
+      },
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "ctx.material_rules",
+      "category": "Material",
+      "status": "WARNING",
+      "message": "material rules for GENERIC rest on ASSUMED data (advisory only (ASSUMED parameters, not calibrated)); 12/12 rules are ASSUMED or VENDOR_RECOMMENDED. Results are not VERIFIED manufacturing conclusions.",
+      "method": "MANUAL",
+      "severity": "major",
+      "part_id": "",
+      "location": null,
+      "expected_value": "VERIFIED",
+      "actual_value": "ASSUMED",
+      "unit": "",
+      "confidence": 0.0,
+      "evidence": {
+        "material": "GENERIC",
+        "calibrated": false,
+        "physical_calibration": "PENDING",
+        "weakest_status": "ASSUMED",
+        "max_conclusion": "advisory only (ASSUMED parameters, not calibrated)",
+        "values": {
+          "nozzle_mm": {
+            "value": 0.4,
+            "status": "ASSUMED",
+            "source": "assumed 0.4 mm default"
+          },
+          "layer_height_mm": {
+            "value": 0.2,
+            "status": "ASSUMED",
+            "source": "process profile / assumption"
+          },
+          "line_width_mm": {
+            "value": 0.42,
+            "status": "ASSUMED",
+            "source": "slicer process profile line_width"
+          },
+          "min_wall_mm": {
+            "value": 0.84,
+            "status": "ASSUMED",
+            "source": "assumed: two perimeters"
+          },
+          "min_feature_mm": {
+            "value": 0.84,
+            "status": "ASSUMED",
+            "source": "assumed: two line widths"
+          },
+          "sliding_gap_mm": {
+            "value": 0.3,
+            "status": "ASSUMED",
+            "source": "assumed generic sliding fit"
+          },
+          "press_gap_mm": {
+            "value": 0.15,
+            "status": "ASSUMED",
+            "source": "assumed generic press fit"
+          },
+          "screw_hole_comp_mm": {
+            "value": 0.2,
+            "status": "ASSUMED",
+            "source": "assumed generic clearance addition"
+          },
+          "xy_dev_mm": {
+            "value": 0.2,
+            "status": "ASSUMED",
+            "source": "built-in generic FDM rule of thumb (software test, not calibrated)"
+          },
+          "z_dev_mm": {
+            "value": 0.2,
+            "status": "ASSUMED",
+            "source": "assumed: one layer height"
+          },
+          "bridge_max_mm": {
+            "value": 20.0,
+            "status": "ASSUMED",
+            "source": "built-in generic FDM rule of thumb (software test, not calibrated)"
+          },
+          "overhang_deg": {
+            "value": 45.0,
+            "status": "ASSUMED",
+            "source": "built-in generic FDM rule of thumb (software test, not calibrated)"
+          }
+        },
+        "statement": {
+          "material": "GENERIC",
+          "weakest_status": "ASSUMED",
+          "max_conclusion": "advisory only (ASSUMED parameters, not calibrated)",
+          "physical_calibration": "PENDING",
+          "verified_conclusion_allowed": false
+        }
+      },
+      "suggested_fix": "print the calibration models, measure, and import the results (materials import)"
+    },
+    {
+      "rule_id": "material.physical_calibration",
+      "category": "Material",
+      "status": "REVIEW",
+      "message": "physical calibration for GENERIC is PENDING: no real print/measurement data imported; clearances, hole compensation and wall limits are software assumptions",
+      "method": "MANUAL",
+      "severity": "minor",
+      "part_id": "",
+      "location": null,
+      "expected_value": "DONE",
+      "actual_value": "PENDING",
+      "unit": "",
+      "confidence": 0.0,
+      "evidence": {
+        "material": "GENERIC",
+        "weakest_status": "ASSUMED",
+        "max_conclusion": "advisory only (ASSUMED parameters, not calibrated)",
+        "physical_calibration": "PENDING",
+        "verified_conclusion_allowed": false
+      },
+      "suggested_fix": "print the Phase A6 tolerance set, fill the record sheet, run `materials import`"
+    },
+    {
+      "rule_id": "brep_valid",
+      "category": "Geometry",
+      "status": "PASS",
+      "message": "OCC BRepCheck_Analyzer valid",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "assembly",
+      "location": null,
+      "expected_value": null,
+      "actual_value": true,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "solid_count",
+      "category": "Geometry",
+      "status": "PASS",
+      "message": "3 solid(s)",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "assembly",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 3,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "bbox",
+      "category": "Geometry",
+      "status": "PASS",
+      "message": "bbox 60.000 x 80.000 x 30.000 mm",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "assembly",
+      "location": null,
+      "expected_value": null,
+      "actual_value": null,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {
+        "legacy_value": {
+          "min": [
+            -30.0,
+            -40.0,
+            0.0
+          ],
+          "max": [
+            30.0,
+            40.0,
+            30.0
+          ],
+          "dims": [
+            60.0,
+            80.0,
+            30.0
+          ]
+        }
+      },
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "volume",
+      "category": "Geometry",
+      "status": "PASS",
+      "message": "volume 40157.595 mm^3",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "assembly",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 40157.595267731085,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "internal_voids",
+      "category": "Geometry",
+      "status": "PASS",
+      "message": "no enclosed internal voids",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "assembly",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 0,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "brep_valid",
+      "category": "Geometry",
+      "status": "PASS",
+      "message": "OCC BRepCheck_Analyzer valid",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "base",
+      "location": null,
+      "expected_value": null,
+      "actual_value": true,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "solid_count",
+      "category": "Geometry",
+      "status": "PASS",
+      "message": "1 solid(s)",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "base",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 1,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "bbox",
+      "category": "Geometry",
+      "status": "PASS",
+      "message": "bbox 60.000 x 80.000 x 28.000 mm",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "base",
+      "location": null,
+      "expected_value": null,
+      "actual_value": null,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {
+        "legacy_value": {
+          "min": [
+            -30.0,
+            -40.0,
+            0.0
+          ],
+          "max": [
+            30.0,
+            40.0,
+            28.0
+          ],
+          "dims": [
+            60.0,
+            80.0,
+            28.0
+          ]
+        }
+      },
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "volume",
+      "category": "Geometry",
+      "status": "PASS",
+      "message": "volume 24330.872 mm^3",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "base",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 24330.8715337628,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "internal_voids",
+      "category": "Geometry",
+      "status": "PASS",
+      "message": "no enclosed internal voids",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "base",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 0,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "mesh_size",
+      "category": "Mesh",
+      "status": "PASS",
+      "message": "7120 faces, 3560 vertices",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "base",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 7120,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "watertight",
+      "category": "Mesh",
+      "status": "PASS",
+      "message": "is_watertight=True; open (boundary) edges=0",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "base",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 0,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "edge_manifold",
+      "category": "Mesh",
+      "status": "PASS",
+      "message": "edges shared by >2 faces: 0; by 1 face: 0",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "base",
+      "location": null,
+      "expected_value": null,
+      "actual_value": null,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {
+        "legacy_value": {
+          "nonmanifold": 0,
+          "boundary": 0
+        }
+      },
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "degenerate_faces",
+      "category": "Mesh",
+      "status": "PASS",
+      "message": "0 zero-area faces",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "base",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 0,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "normal_consistency",
+      "category": "Mesh",
+      "status": "PASS",
+      "message": "winding consistent=True; signed volume 24330.170 (outward normals)",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "base",
+      "location": null,
+      "expected_value": null,
+      "actual_value": true,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "connected_components",
+      "category": "Mesh",
+      "status": "PASS",
+      "message": "1 connected component(s)",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "base",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 1,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "mesh_bbox",
+      "category": "Mesh",
+      "status": "PASS",
+      "message": "mesh bbox 60.000 x 80.000 x 28.000 mm; max deviation from B-rep 0.0000 mm",
+      "method": "MEASURED",
+      "severity": "info",
+      "part_id": "base",
+      "location": null,
+      "expected_value": null,
+      "actual_value": null,
+      "unit": "",
+      "confidence": 0.85,
+      "evidence": {
+        "legacy_value": [
+          60.0,
+          80.0,
+          28.0
+        ]
+      },
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "mesh_volume",
+      "category": "Mesh",
+      "status": "PASS",
+      "message": "mesh volume 24330.170 mm^3; tessellation error vs B-rep 0.0029 % (B-rep 24330.872)",
+      "method": "MEASURED",
+      "severity": "info",
+      "part_id": "base",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 24330.17035301632,
+      "unit": "",
+      "confidence": 0.85,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "wall.min",
+      "category": "WallThickness",
+      "status": "FAIL",
+      "message": "4 thin region(s); global minimum 0.335 mm; percentiles P01 0.38 / P05 1.75 / P50 2.00 mm - percentiles do not replace the region list",
+      "method": "MEASURED",
+      "severity": "critical",
+      "part_id": "base",
+      "location": null,
+      "expected_value": ">= 0.84",
+      "actual_value": 0.3354,
+      "unit": "mm",
+      "confidence": 0.85,
+      "evidence": {
+        "samples": 20000,
+        "spacing_mm": 1.366,
+        "limitations": [
+          "mesh sampling: 20000 points, ~1.37 mm spacing; every face centroid is sampled, random points fill the rest. A feature narrower than the spacing that lies inside one large triangle is not guaranteed to be hit.",
+          "thickness = first-hit distance along the inward surface normal; for sloped (wedge) walls this is longer than the perpendicular distance between the faces (over-estimate by 1/cos of the slope).",
+          "hits with surface alignment cos < 0.3 are treated as grazing and excluded (129 samples).",
+          "thin candidates within 0.12 mm of an edge sharper than 35 deg need confirmation by neighbours; unconfirmed ones are reported as REVIEW, not counted.",
+          "B-rep exact pairing covers parallel planar pairs and concentric cylinders only."
+        ],
+        "rule_source": {
+          "value": 0.84,
+          "status": "ASSUMED",
+          "source": "assumed: two perimeters"
+        },
+        "summary": {
+          "n_samples": 20000,
+          "n_valid": 19871,
+          "n_no_hit": 0,
+          "n_grazing": 129,
+          "n_edge_unconfirmed": 524,
+          "spacing_mm": 1.366,
+          "limit_mm": 0.84,
+          "min_mm": 0.3354476824325808,
+          "mean_mm": 5.745932469054336,
+          "p01_mm": 0.3848795443277724,
+          "p05_mm": 1.7494545497302765,
+          "p50_mm": 2.0,
+          "brep_min_mm": 1.0
+        }
+      },
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "wall.thin_region",
+      "category": "WallThickness",
+      "status": "FAIL",
+      "message": "thin hole or bore wall #1: min 0.335 mm (< 0.84 mm), ~328.4 mm^2 around (-28.7, -38.8, 21.5)",
+      "method": "MEASURED",
+      "severity": "critical",
+      "part_id": "base",
+      "location": {
+        "centroid": [
+          -28.694,
+          -38.795,
+          21.487
+        ],
+        "bbox_min": [
+          -29.974,
+          -39.98,
+          16.008
+        ],
+        "bbox_max": [
+          -27.343,
+          -37.391,
+          27.67
+        ],
+        "region_id": 1
+      },
+      "expected_value": ">= 0.84",
+      "actual_value": 0.3354,
+      "unit": "mm",
+      "confidence": 0.85,
+      "evidence": {
+        "kind": "hole_or_bore_wall",
+        "samples": 176,
+        "mean_mm": 0.5662
+      },
+      "suggested_fix": "increase local wall to >= 0.84 mm (preferably a multiple of the 0.42 mm line width)"
+    },
+    {
+      "rule_id": "wall.thin_region",
+      "category": "WallThickness",
+      "status": "FAIL",
+      "message": "thin hole or bore wall #2: min 0.335 mm (< 0.84 mm), ~337.8 mm^2 around (28.8, -38.7, 21.6)",
+      "method": "MEASURED",
+      "severity": "critical",
+      "part_id": "base",
+      "location": {
+        "centroid": [
+          28.79,
+          -38.684,
+          21.601
+        ],
+        "bbox_min": [
+          27.343,
+          -39.98,
+          16.233
+        ],
+        "bbox_max": [
+          29.981,
+          -37.328,
+          27.902
+        ],
+        "region_id": 2
+      },
+      "expected_value": ">= 0.84",
+      "actual_value": 0.3355,
+      "unit": "mm",
+      "confidence": 0.85,
+      "evidence": {
+        "kind": "hole_or_bore_wall",
+        "samples": 181,
+        "mean_mm": 0.5753
+      },
+      "suggested_fix": "increase local wall to >= 0.84 mm (preferably a multiple of the 0.42 mm line width)"
+    },
+    {
+      "rule_id": "wall.thin_region",
+      "category": "WallThickness",
+      "status": "FAIL",
+      "message": "thin hole or bore wall #3: min 0.335 mm (< 0.84 mm), ~330.3 mm^2 around (-28.7, 38.8, 21.3)",
+      "method": "MEASURED",
+      "severity": "critical",
+      "part_id": "base",
+      "location": {
+        "centroid": [
+          -28.718,
+          38.782,
+          21.332
+        ],
+        "bbox_min": [
+          -29.98,
+          37.343,
+          16.168
+        ],
+        "bbox_max": [
+          -27.343,
+          39.98,
+          27.609
+        ],
+        "region_id": 3
+      },
+      "expected_value": ">= 0.84",
+      "actual_value": 0.3355,
+      "unit": "mm",
+      "confidence": 0.85,
+      "evidence": {
+        "kind": "hole_or_bore_wall",
+        "samples": 177,
+        "mean_mm": 0.5597
+      },
+      "suggested_fix": "increase local wall to >= 0.84 mm (preferably a multiple of the 0.42 mm line width)"
+    },
+    {
+      "rule_id": "wall.thin_region",
+      "category": "WallThickness",
+      "status": "FAIL",
+      "message": "thin hole or bore wall #4: min 0.336 mm (< 0.84 mm), ~350.8 mm^2 around (28.8, 38.7, 21.4)",
+      "method": "MEASURED",
+      "severity": "critical",
+      "part_id": "base",
+      "location": {
+        "centroid": [
+          28.783,
+          38.714,
+          21.446
+        ],
+        "bbox_min": [
+          27.274,
+          37.257,
+          16.327
+        ],
+        "bbox_max": [
+          29.988,
+          39.987,
+          27.631
+        ],
+        "region_id": 4
+      },
+      "expected_value": ">= 0.84",
+      "actual_value": 0.3357,
+      "unit": "mm",
+      "confidence": 0.85,
+      "evidence": {
+        "kind": "hole_or_bore_wall",
+        "samples": 188,
+        "mean_mm": 0.5727
+      },
+      "suggested_fix": "increase local wall to >= 0.84 mm (preferably a multiple of the 0.42 mm line width)"
+    },
+    {
+      "rule_id": "wall.unconfirmed_samples",
+      "category": "WallThickness",
+      "status": "REVIEW",
+      "message": "524 thin sample(s) next to sharp edges were not confirmed by neighbouring samples (likely sampling artefacts); listed in evidence",
+      "method": "MEASURED",
+      "severity": "minor",
+      "part_id": "base",
+      "location": null,
+      "expected_value": null,
+      "actual_value": null,
+      "unit": "",
+      "confidence": 0.4,
+      "evidence": {
+        "samples": [
+          {
+            "location": [
+              -22.532,
+              -32.204,
+              1.0
+            ],
+            "thickness_mm": 1.0,
+            "dist_to_sharp_edge_mm": 0.001
+          },
+          {
+            "location": [
+              -22.124,
+              -32.582,
+              1.0
+            ],
+            "thickness_mm": 1.0,
+            "dist_to_sharp_edge_mm": 0.001
+          },
+          {
+            "location": [
+              -22.693,
+              -31.868,
+              1.0
+            ],
+            "thickness_mm": 1.0,
+            "dist_to_sharp_edge_mm": 0.001
+          },
+          {
+            "location": [
+              -21.916,
+              -32.674,
+              1.0
+            ],
+            "thickness_mm": 1.0,
+            "dist_to_sharp_edge_mm": 0.007
+          },
+          {
+            "location": [
+              -21.878,
+              -32.689,
+              1.0
+            ],
+            "thickness_mm": 1.0,
+            "dist_to_sharp_edge_mm": 0.006
+          },
+          {
+            "location": [
+              -21.838,
+              -32.702,
+              1.0
+            ],
+            "thickness_mm": 1.0,
+            "dist_to_sharp_edge_mm": 0.001
+          },
+          {
+            "location": [
+              -21.655,
+              -32.739,
+              1.0
+            ],
+            "thickness_mm": 1.0,
+            "dist_to_sharp_edge_mm": 0.001
+          },
+          {
+            "location": [
+              -22.743,
+              -31.624,
+              1.0
+            ],
+            "thickness_mm": 1.0,
+            "dist_to_sharp_edge_mm": 0.001
+          },
+          {
+            "location": [
+              -21.345,
+              -32.739,
+              1.0
+            ],
+            "thickness_mm": 1.0,
+            "dist_to_sharp_edge_mm": 0.001
+          },
+          {
+            "location": [
+              -21.304,
+              -32.732,
+              1.0
+            ],
+            "thickness_mm": 1.0,
+            "dist_to_sharp_edge_mm": 0.006
+          },
+          {
+            "location": [
+              -21.102,
+              -32.684,
+              1.0
+            ],
+            "thickness_mm": 1.0,
+            "dist_to_sharp_edge_mm": 0.001
+          },
+          {
+            "location": [
+              -21.142,
+              -32.695,
+              1.0
+            ],
+            "thickness_mm": 1.0,
+            "dist_to_sharp_edge_mm": 0.006
+          },
+          {
+            "location": [
+              -22.651,
+              -31.015,
+              1.0
+            ],
+            "thickness_mm": 1.0,
+            "dist_to_sharp_edge_mm": 0.001
+          },
+          {
+            "location": [
+              -22.665,
+              -31.054,
+              1.0
+            ],
+            "thickness_mm": 1.0,
+            "dist_to_sharp_edge_mm": 0.006
+          },
+          {
+            "location": [
+              -20.986,
+              -32.638,
+              1.0
+            ],
+            "thickness_mm": 1.0,
+            "dist_to_sharp_edge_mm": 0.001
+          },
+          {
+            "location": [
+              -20.949,
+              -32.619,
+              1.0
+            ],
+            "thickness_mm": 1.0,
+            "dist_to_sharp_edge_mm": 0.006
+          },
+          {
+            "location": [
+              -21.047,
+              -32.655,
+              1.0
+            ],
+            "thickness_mm": 1.0,
+            "dist_to_sharp_edge_mm": 0.009
+          },
+          {
+            "location": [
+              -20.973,
+              -32.617,
+              1.0
+            ],
+            "thickness_mm": 1.0,
+            "dist_to_sharp_edge_mm": 0.016
+          },
+          {
+            "location": [
+              -22.532,
+              -30.796,
+              1.0
+            ],
+            "thickness_mm": 1.0,
+            "dist_to_sharp_edge_mm": 0.001
+          },
+          {
+            "location": [
+              -22.579,
+              -30.913,
+              1.0
+            ],
+            "thickness_mm": 1.0,
+            "dist_to_sharp_edge_mm": 0.022
+          },
+          {
+            "location": [
+              -22.457,
+              -30.697,
+              1.0
+            ],
+            "thickness_mm": 1.0,
+            "dist_to_sharp_edge_mm": 0.001
+          },
+          {
+            "location": [
+              -22.527,
+              -30.8,
+              1.0
+            ],
+            "thickness_mm": 1.0,
+            "dist_to_sharp_edge_mm": 0.007
+          },
+          {
+            "location": [
+              -22.547,
+              -30.837,
+              1.0
+            ],
+            "thickness_mm": 1.0,
+            "dist_to_sharp_edge_mm": 0.011
+          },
+          {
+            "location": [
+              -22.607,
+              -30.991,
+              1.0
+            ],
+            "thickness_mm": 1.0,
+            "dist_to_sharp_edge_mm": 0.032
+          },
+          {
+            "location": [
+              -22.618,
+              -31.031,
+              1.0
+            ],
+            "thickness_mm": 1.0,
+            "dist_to_sharp_edge_mm": 0.038
+          }
+        ]
+      },
+      "suggested_fix": "inspect the listed locations in the slicer preview if the part has knife edges"
+    },
+    {
+      "rule_id": "wall.brep_exact",
+      "category": "WallThickness",
+      "status": "PASS",
+      "message": "exact B-rep wall pairs: 17 found, minimum 1.000 mm (planar)",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "base",
+      "location": {
+        "point": [
+          -0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "expected_value": ">= 0.84",
+      "actual_value": 1.0,
+      "unit": "mm",
+      "confidence": 1.0,
+      "evidence": {
+        "pairs": [
+          {
+            "kind": "planar",
+            "thickness_mm": 2.0,
+            "location": [
+              0.0,
+              -40.0,
+              14.12
+            ],
+            "area_mm2": 1228.0
+          },
+          {
+            "kind": "planar",
+            "thickness_mm": 2.0,
+            "location": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "area_mm2": 4114.628
+          },
+          {
+            "kind": "planar",
+            "thickness_mm": 1.0,
+            "location": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "area_mm2": 4.909
+          },
+          {
+            "kind": "planar",
+            "thickness_mm": 1.0,
+            "location": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "area_mm2": 4.909
+          },
+          {
+            "kind": "planar",
+            "thickness_mm": 1.0,
+            "location": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "area_mm2": 4.909
+          },
+          {
+            "kind": "planar",
+            "thickness_mm": 1.0,
+            "location": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "area_mm2": 4.909
+          },
+          {
+            "kind": "planar",
+            "thickness_mm": 2.0,
+            "location": [
+              -30.0,
+              -0.0,
+              14.0
+            ],
+            "area_mm2": 1820.0
+          },
+          {
+            "kind": "planar",
+            "thickness_mm": 2.0,
+            "location": [
+              30.0,
+              0.0,
+              14.0
+            ],
+            "area_mm2": 1820.0
+          },
+          {
+            "kind": "planar",
+            "thickness_mm": 2.0,
+            "location": [
+              -0.0,
+              40.0,
+              14.0
+            ],
+            "area_mm2": 1300.0
+          },
+          {
+            "kind": "cylindrical",
+            "thickness_mm": 1.75,
+            "r_outer": 3.0,
+            "r_inner": 1.25,
+            "location": [
+              26.09,
+              -36.09,
+              15.0
+            ],
+            "area_mm2": 94.248
+          },
+          {
+            "kind": "cylindrical",
+            "thickness_mm": 1.75,
+            "r_outer": 3.0,
+            "r_inner": 1.25,
+            "location": [
+              -26.09,
+              -36.09,
+              15.0
+            ],
+            "area_mm2": 94.248
+          },
+          {
+            "kind": "cylindrical",
+            "thickness_mm": 1.75,
+            "r_outer": 3.0,
+            "r_inner": 1.25,
+            "location": [
+              26.09,
+              36.09,
+              15.0
+            ],
+            "area_mm2": 94.248
+          },
+          {
+            "kind": "cylindrical",
+            "thickness_mm": 1.75,
+            "r_outer": 3.0,
+            "r_inner": 1.25,
+            "location": [
+              -26.09,
+              36.09,
+              15.0
+            ],
+            "area_mm2": 94.248
+          },
+          {
+            "kind": "cylindrical",
+            "thickness_mm": 1.75,
+            "r_outer": 3.0,
+            "r_inner": 1.25,
+            "location": [
+              -21.5,
+              -31.5,
+              4.5
+            ],
+            "area_mm2": 47.124
+          },
+          {
+            "kind": "cylindrical",
+            "thickness_mm": 1.75,
+            "r_outer": 3.0,
+            "r_inner": 1.25,
+            "location": [
+              21.5,
+              -31.5,
+              4.5
+            ],
+            "area_mm2": 47.124
+          },
+          {
+            "kind": "cylindrical",
+            "thickness_mm": 1.75,
+            "r_outer": 3.0,
+            "r_inner": 1.25,
+            "location": [
+              -21.5,
+              31.5,
+              4.5
+            ],
+            "area_mm2": 47.124
+          },
+          {
+            "kind": "cylindrical",
+            "thickness_mm": 1.75,
+            "r_outer": 3.0,
+            "r_inner": 1.25,
+            "location": [
+              21.5,
+              31.5,
+              4.5
+            ],
+            "area_mm2": 47.124
+          }
+        ],
+        "scope": "parallel planes and concentric cylinders only; absence of a pair does not mean absence of thin walls"
+      },
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "print.build_volume",
+      "category": "Printability",
+      "status": "PASS",
+      "message": "fits the effective print volume 256x256x250 mm (exclusion zones respected)",
+      "method": "EXACT",
+      "severity": "base",
+      "part_id": "",
+      "location": null,
+      "expected_value": [
+        256.0,
+        256.0,
+        250.0
+      ],
+      "actual_value": [
+        60.0,
+        80.0,
+        28.0
+      ],
+      "unit": "mm",
+      "confidence": 1.0,
+      "evidence": {
+        "extents_mm": [
+          60.0,
+          80.0,
+          28.0
+        ],
+        "effective_volume": {
+          "x": [
+            0.0,
+            256.0
+          ],
+          "y": [
+            0.0,
+            256.0
+          ],
+          "height": 250.0,
+          "exclude": [
+            [
+              0.0,
+              0.0,
+              18.0,
+              28.0
+            ]
+          ],
+          "size": [
+            256.0,
+            256.0,
+            250.0
+          ],
+          "nominal_mm": [
+            256.0,
+            256.0,
+            256.0
+          ],
+          "differs_from_nominal": true
+        },
+        "printer": "Bambu Lab P1S 0.4 nozzle",
+        "nominal_profile": false,
+        "notes": []
+      },
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "print.first_layer",
+      "category": "Printability",
+      "status": "PASS",
+      "message": "first-layer footprint 4792.3 mm^2 (100% of plan box)",
+      "method": "MEASURED",
+      "severity": "base",
+      "part_id": "",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 4792.26,
+      "unit": "mm^2",
+      "confidence": 0.85,
+      "evidence": {
+        "orientation": "as modelled"
+      },
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "print.unsupported_island",
+      "category": "Printability",
+      "status": "PASS",
+      "message": "no unsupported island found in layer outlines",
+      "method": "HEURISTIC",
+      "severity": "base",
+      "part_id": "",
+      "location": null,
+      "expected_value": null,
+      "actual_value": null,
+      "unit": "",
+      "confidence": 0.5,
+      "evidence": {
+        "layers": 140
+      },
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "print.bridge",
+      "category": "Printability",
+      "status": "REVIEW",
+      "message": "bridge span 11.6 mm at z=14.70 mm within the 20 mm rule (ASSUMED)",
+      "method": "HEURISTIC",
+      "severity": "base",
+      "part_id": "",
+      "location": {
+        "z_mm": 14.7,
+        "xy_mm": [
+          -0.0,
+          -39.0
+        ]
+      },
+      "expected_value": "<= 20",
+      "actual_value": 11.6,
+      "unit": "mm",
+      "confidence": 0.5,
+      "evidence": {
+        "span_mm": 11.6,
+        "length_mm": 11.6,
+        "exceeds_material_limit": false,
+        "layer": 73,
+        "rule": {
+          "value": 20.0,
+          "status": "ASSUMED",
+          "source": "built-in generic FDM rule of thumb (software test, not calibrated)"
+        },
+        "basis": "outline anchored on >=2 sides"
+      },
+      "suggested_fix": "shorten the span, add a support rib, or enable support; verify in the slicer preview"
+    },
+    {
+      "rule_id": "print.overhang",
+      "category": "Printability",
+      "status": "PASS",
+      "message": "no overhang beyond the 45 deg rule in this orientation (layer outlines)",
+      "method": "HEURISTIC",
+      "severity": "base",
+      "part_id": "",
+      "location": null,
+      "expected_value": null,
+      "actual_value": null,
+      "unit": "",
+      "confidence": 0.5,
+      "evidence": {
+        "layers": 140
+      },
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "print.support_risk",
+      "category": "Printability",
+      "status": "REVIEW",
+      "message": "support risk MEDIUM: estimated support volume 139 mm^3 (0.6% of part volume, vertical-projection upper bound)",
+      "method": "HEURISTIC",
+      "severity": "base",
+      "part_id": "",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 139.2,
+      "unit": "mm^3",
+      "confidence": 0.5,
+      "evidence": {
+        "rating": "MEDIUM",
+        "ratio": 0.0057,
+        "counts": {
+          "bridge": 1,
+          "thin_feature": 4
+        }
+      },
+      "suggested_fix": "compare orientations (optimize_orientation) and confirm with a real offline slice"
+    },
+    {
+      "rule_id": "print.thin_feature",
+      "category": "Printability",
+      "status": "WARNING",
+      "message": "4 thin feature region(s) in layer outlines (first at z=16.10 mm, (-28.9, -38.9)); limit 0.84 mm",
+      "method": "HEURISTIC",
+      "severity": "base",
+      "part_id": "",
+      "location": {
+        "z_mm": 16.1,
+        "xy_mm": [
+          -28.87,
+          -38.87
+        ]
+      },
+      "expected_value": ">= 0.84",
+      "actual_value": null,
+      "unit": "mm",
+      "confidence": 0.5,
+      "evidence": {
+        "regions": [
+          {
+            "kind": "thin_feature",
+            "z_mm": 16.1,
+            "xy_mm": [
+              -28.87,
+              -38.87
+            ],
+            "area_mm2": 1.26,
+            "layer": 80,
+            "limit_mm": 0.84
+          },
+          {
+            "kind": "thin_feature",
+            "z_mm": 16.1,
+            "xy_mm": [
+              -28.87,
+              38.87
+            ],
+            "area_mm2": 1.26,
+            "layer": 80,
+            "limit_mm": 0.84
+          },
+          {
+            "kind": "thin_feature",
+            "z_mm": 16.1,
+            "xy_mm": [
+              28.87,
+              38.87
+            ],
+            "area_mm2": 1.26,
+            "layer": 80,
+            "limit_mm": 0.84
+          },
+          {
+            "kind": "thin_feature",
+            "z_mm": 16.1,
+            "xy_mm": [
+              28.87,
+              -38.87
+            ],
+            "area_mm2": 1.26,
+            "layer": 80,
+            "limit_mm": 0.84
+          }
+        ],
+        "rule": {
+          "value": 0.84,
+          "status": "ASSUMED",
+          "source": "assumed: two line widths"
+        },
+        "basis": "morphological opening/closing of layer outlines at sampled layers"
+      },
+      "suggested_fix": "thicken the feature to >= two line widths"
+    },
+    {
+      "rule_id": "print.narrow_gap",
+      "category": "Printability",
+      "status": "PASS",
+      "message": "no narrow gap detected in sampled layer outlines (sampled, not exhaustive)",
+      "method": "HEURISTIC",
+      "severity": "base",
+      "part_id": "",
+      "location": null,
+      "expected_value": null,
+      "actual_value": null,
+      "unit": "",
+      "confidence": 0.5,
+      "evidence": {
+        "limit_mm": 0.42
+      },
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "print.slender",
+      "category": "Printability",
+      "status": "PASS",
+      "message": "no tall slender column detected",
+      "method": "HEURISTIC",
+      "severity": "base",
+      "part_id": "",
+      "location": null,
+      "expected_value": null,
+      "actual_value": null,
+      "unit": "",
+      "confidence": 0.5,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "print.real_print_quality",
+      "category": "Printability",
+      "status": "REVIEW",
+      "message": "predicted from CAD geometry only; actual support, bridging, adhesion and quality require slicer preview or a physical test print",
+      "method": "MANUAL",
+      "severity": "base",
+      "part_id": "",
+      "location": null,
+      "expected_value": null,
+      "actual_value": null,
+      "unit": "",
+      "confidence": 0.0,
+      "evidence": {
+        "limitations": [
+          "layer-outline comparison is a prediction: the slicer's support, bridge and overhang algorithms (incl. tree support) are not reproduced",
+          "unsupported test: a layer may overhang the layer below by up to 0.20 mm (45 deg rule, ASSUMED); support volume = vertical projection (upper bound for linear support)",
+          "bridges are classified by outline contact on >= 2 sides; span is the largest distance between the anchored outline edges (short side of the minimum rotated rectangle when the anchors are adjacent)"
+        ]
+      },
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "brep_valid",
+      "category": "Geometry",
+      "status": "PASS",
+      "message": "OCC BRepCheck_Analyzer valid",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "lid",
+      "location": null,
+      "expected_value": null,
+      "actual_value": true,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "solid_count",
+      "category": "Geometry",
+      "status": "PASS",
+      "message": "1 solid(s)",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "lid",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 1,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "bbox",
+      "category": "Geometry",
+      "status": "PASS",
+      "message": "bbox 60.000 x 80.000 x 5.000 mm",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "lid",
+      "location": null,
+      "expected_value": null,
+      "actual_value": null,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {
+        "legacy_value": {
+          "min": [
+            -30.0,
+            -40.0,
+            -5.877066674630899e-15
+          ],
+          "max": [
+            30.0,
+            40.0,
+            5.000000000000009
+          ],
+          "dims": [
+            60.0,
+            80.0,
+            5.000000000000015
+          ]
+        }
+      },
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "volume",
+      "category": "Geometry",
+      "status": "PASS",
+      "message": "volume 10278.196 mm^3",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "lid",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 10278.19558800537,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "internal_voids",
+      "category": "Geometry",
+      "status": "PASS",
+      "message": "no enclosed internal voids",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "lid",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 0,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "mesh_size",
+      "category": "Mesh",
+      "status": "PASS",
+      "message": "4928 faces, 2456 vertices",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "lid",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 4928,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "watertight",
+      "category": "Mesh",
+      "status": "PASS",
+      "message": "is_watertight=True; open (boundary) edges=0",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "lid",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 0,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "edge_manifold",
+      "category": "Mesh",
+      "status": "PASS",
+      "message": "edges shared by >2 faces: 0; by 1 face: 0",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "lid",
+      "location": null,
+      "expected_value": null,
+      "actual_value": null,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {
+        "legacy_value": {
+          "nonmanifold": 0,
+          "boundary": 0
+        }
+      },
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "degenerate_faces",
+      "category": "Mesh",
+      "status": "PASS",
+      "message": "0 zero-area faces",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "lid",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 0,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "normal_consistency",
+      "category": "Mesh",
+      "status": "PASS",
+      "message": "winding consistent=True; signed volume 10278.245 (outward normals)",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "lid",
+      "location": null,
+      "expected_value": null,
+      "actual_value": true,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "connected_components",
+      "category": "Mesh",
+      "status": "PASS",
+      "message": "1 connected component(s)",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "lid",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 1,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "mesh_bbox",
+      "category": "Mesh",
+      "status": "PASS",
+      "message": "mesh bbox 60.000 x 80.000 x 5.000 mm; max deviation from B-rep 0.0000 mm",
+      "method": "MEASURED",
+      "severity": "info",
+      "part_id": "lid",
+      "location": null,
+      "expected_value": null,
+      "actual_value": null,
+      "unit": "",
+      "confidence": 0.85,
+      "evidence": {
+        "legacy_value": [
+          60.0,
+          80.0,
+          5.0000000000000036
+        ]
+      },
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "mesh_volume",
+      "category": "Mesh",
+      "status": "PASS",
+      "message": "mesh volume 10278.245 mm^3; tessellation error vs B-rep 0.0005 % (B-rep 10278.196)",
+      "method": "MEASURED",
+      "severity": "info",
+      "part_id": "lid",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 10278.24466997388,
+      "unit": "",
+      "confidence": 0.85,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "wall.min",
+      "category": "WallThickness",
+      "status": "FAIL",
+      "message": "11 thin region(s); global minimum 0.007 mm; percentiles P01 0.17 / P05 1.50 / P50 2.00 mm - percentiles do not replace the region list",
+      "method": "MEASURED",
+      "severity": "critical",
+      "part_id": "lid",
+      "location": null,
+      "expected_value": ">= 0.84",
+      "actual_value": 0.0072,
+      "unit": "mm",
+      "confidence": 0.85,
+      "evidence": {
+        "samples": 18261,
+        "spacing_mm": 0.934,
+        "limitations": [
+          "mesh sampling: 18261 points, ~0.93 mm spacing; every face centroid is sampled, random points fill the rest. A feature narrower than the spacing that lies inside one large triangle is not guaranteed to be hit.",
+          "thickness = first-hit distance along the inward surface normal; for sloped (wedge) walls this is longer than the perpendicular distance between the faces (over-estimate by 1/cos of the slope).",
+          "hits with surface alignment cos < 0.3 are treated as grazing and excluded (200 samples).",
+          "thin candidates within 0.12 mm of an edge sharper than 35 deg need confirmation by neighbours; unconfirmed ones are reported as REVIEW, not counted.",
+          "B-rep exact pairing covers parallel planar pairs and concentric cylinders only."
+        ],
+        "rule_source": {
+          "value": 0.84,
+          "status": "ASSUMED",
+          "source": "assumed: two perimeters"
+        },
+        "summary": {
+          "n_samples": 18261,
+          "n_valid": 18061,
+          "n_no_hit": 0,
+          "n_grazing": 200,
+          "n_edge_unconfirmed": 44,
+          "spacing_mm": 0.934,
+          "limit_mm": 0.84,
+          "min_mm": 0.007155943477029622,
+          "mean_mm": 6.976028292062109,
+          "p01_mm": 0.1656386072057896,
+          "p05_mm": 1.4999999999999967,
+          "p50_mm": 2.0,
+          "brep_min_mm": 1.5
+        }
+      },
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "wall.thin_region",
+      "category": "WallThickness",
+      "status": "FAIL",
+      "message": "thin hole or bore wall #1: min 0.007 mm (< 0.84 mm), ~116.0 mm^2 around (-28.7, 38.6, 1.0)",
+      "method": "MEASURED",
+      "severity": "critical",
+      "part_id": "lid",
+      "location": {
+        "centroid": [
+          -28.697,
+          38.611,
+          0.984
+        ],
+        "bbox_min": [
+          -30.0,
+          36.642,
+          0.26
+        ],
+        "bbox_max": [
+          -26.851,
+          39.999,
+          1.884
+        ],
+        "region_id": 1
+      },
+      "expected_value": ">= 0.84",
+      "actual_value": 0.0072,
+      "unit": "mm",
+      "confidence": 0.85,
+      "evidence": {
+        "kind": "hole_or_bore_wall",
+        "samples": 133,
+        "mean_mm": 0.349
+      },
+      "suggested_fix": "increase local wall to >= 0.84 mm (preferably a multiple of the 0.42 mm line width)"
+    },
+    {
+      "rule_id": "wall.thin_region",
+      "category": "WallThickness",
+      "status": "FAIL",
+      "message": "thin hole or bore wall #2: min 0.007 mm (< 0.84 mm), ~116.9 mm^2 around (28.6, 38.7, 1.0)",
+      "method": "MEASURED",
+      "severity": "critical",
+      "part_id": "lid",
+      "location": {
+        "centroid": [
+          28.622,
+          38.708,
+          0.993
+        ],
+        "bbox_min": [
+          26.851,
+          36.851,
+          0.019
+        ],
+        "bbox_max": [
+          30.0,
+          40.0,
+          1.826
+        ],
+        "region_id": 2
+      },
+      "expected_value": ">= 0.84",
+      "actual_value": 0.0072,
+      "unit": "mm",
+      "confidence": 0.85,
+      "evidence": {
+        "kind": "hole_or_bore_wall",
+        "samples": 134,
+        "mean_mm": 0.3409
+      },
+      "suggested_fix": "increase local wall to >= 0.84 mm (preferably a multiple of the 0.42 mm line width)"
+    },
+    {
+      "rule_id": "wall.thin_region",
+      "category": "WallThickness",
+      "status": "FAIL",
+      "message": "thin hole or bore wall #3: min 0.007 mm (< 0.84 mm), ~121.2 mm^2 around (-28.6, -38.7, 1.0)",
+      "method": "MEASURED",
+      "severity": "critical",
+      "part_id": "lid",
+      "location": {
+        "centroid": [
+          -28.597,
+          -38.725,
+          1.044
+        ],
+        "bbox_min": [
+          -29.999,
+          -40.0,
+          0.433
+        ],
+        "bbox_max": [
+          -26.843,
+          -36.851,
+          1.918
+        ],
+        "region_id": 3
+      },
+      "expected_value": ">= 0.84",
+      "actual_value": 0.0072,
+      "unit": "mm",
+      "confidence": 0.85,
+      "evidence": {
+        "kind": "hole_or_bore_wall",
+        "samples": 139,
+        "mean_mm": 0.3417
+      },
+      "suggested_fix": "increase local wall to >= 0.84 mm (preferably a multiple of the 0.42 mm line width)"
+    },
+    {
+      "rule_id": "wall.thin_region",
+      "category": "WallThickness",
+      "status": "FAIL",
+      "message": "thin hole or bore wall #4: min 0.007 mm (< 0.84 mm), ~118.6 mm^2 around (28.7, -38.6, 1.0)",
+      "method": "MEASURED",
+      "severity": "critical",
+      "part_id": "lid",
+      "location": {
+        "centroid": [
+          28.655,
+          -38.649,
+          1.019
+        ],
+        "bbox_min": [
+          26.851,
+          -39.999,
+          0.237
+        ],
+        "bbox_max": [
+          30.0,
+          -36.851,
+          1.93
+        ],
+        "region_id": 4
+      },
+      "expected_value": ">= 0.84",
+      "actual_value": 0.0072,
+      "unit": "mm",
+      "confidence": 0.85,
+      "evidence": {
+        "kind": "hole_or_bore_wall",
+        "samples": 136,
+        "mean_mm": 0.3506
+      },
+      "suggested_fix": "increase local wall to >= 0.84 mm (preferably a multiple of the 0.42 mm line width)"
+    },
+    {
+      "rule_id": "wall.thin_region",
+      "category": "WallThickness",
+      "status": "FAIL",
+      "message": "thin hole or bore wall #5: min 0.042 mm (< 0.84 mm), ~2.6 mm^2 around (25.6, -35.9, 3.1)",
+      "method": "MEASURED",
+      "severity": "critical",
+      "part_id": "lid",
+      "location": {
+        "centroid": [
+          25.557,
+          -35.876,
+          3.104
+        ],
+        "bbox_min": [
+          25.204,
+          -36.222,
+          2.155
+        ],
+        "bbox_max": [
+          26.245,
+          -35.206,
+          4.0
+        ],
+        "region_id": 5
+      },
+      "expected_value": ">= 0.84",
+      "actual_value": 0.0418,
+      "unit": "mm",
+      "confidence": 0.85,
+      "evidence": {
+        "kind": "hole_or_bore_wall",
+        "samples": 3,
+        "mean_mm": 0.0591
+      },
+      "suggested_fix": "increase local wall to >= 0.84 mm (preferably a multiple of the 0.42 mm line width)"
+    },
+    {
+      "rule_id": "wall.thin_region",
+      "category": "WallThickness",
+      "status": "FAIL",
+      "message": "thin hole or bore wall #6: min 0.087 mm (< 0.84 mm), ~11.3 mm^2 around (-25.6, 35.8, 3.7)",
+      "method": "MEASURED",
+      "severity": "critical",
+      "part_id": "lid",
+      "location": {
+        "centroid": [
+          -25.587,
+          35.838,
+          3.668
+        ],
+        "bbox_min": [
+          -26.43,
+          35.098,
+          2.878
+        ],
+        "bbox_max": [
+          -25.011,
+          36.43,
+          4.628
+        ],
+        "region_id": 6
+      },
+      "expected_value": ">= 0.84",
+      "actual_value": 0.0867,
+      "unit": "mm",
+      "confidence": 0.85,
+      "evidence": {
+        "kind": "hole_or_bore_wall",
+        "samples": 13,
+        "mean_mm": 0.3038
+      },
+      "suggested_fix": "increase local wall to >= 0.84 mm (preferably a multiple of the 0.42 mm line width)"
+    },
+    {
+      "rule_id": "wall.thin_region",
+      "category": "WallThickness",
+      "status": "FAIL",
+      "message": "thin hole or bore wall #7: min 0.087 mm (< 0.84 mm), ~0.9 mm^2 around (-25.2, -36.2, 4.0)",
+      "method": "MEASURED",
+      "severity": "critical",
+      "part_id": "lid",
+      "location": {
+        "centroid": [
+          -25.206,
+          -36.245,
+          4.0
+        ],
+        "bbox_min": [
+          -25.206,
+          -36.245,
+          4.0
+        ],
+        "bbox_max": [
+          -25.206,
+          -36.245,
+          4.0
+        ],
+        "region_id": 7
+      },
+      "expected_value": ">= 0.84",
+      "actual_value": 0.0867,
+      "unit": "mm",
+      "confidence": 0.85,
+      "evidence": {
+        "kind": "hole_or_bore_wall",
+        "samples": 1,
+        "mean_mm": 0.0867
+      },
+      "suggested_fix": "increase local wall to >= 0.84 mm (preferably a multiple of the 0.42 mm line width)"
+    },
+    {
+      "rule_id": "wall.thin_region",
+      "category": "WallThickness",
+      "status": "FAIL",
+      "message": "thin hole or bore wall #8: min 0.264 mm (< 0.84 mm), ~6.1 mm^2 around (-25.8, -35.6, 3.5)",
+      "method": "MEASURED",
+      "severity": "critical",
+      "part_id": "lid",
+      "location": {
+        "centroid": [
+          -25.804,
+          -35.637,
+          3.5
+        ],
+        "bbox_min": [
+          -26.43,
+          -36.43,
+          2.616
+        ],
+        "bbox_max": [
+          -25.045,
+          -35.08,
+          4.647
+        ],
+        "region_id": 8
+      },
+      "expected_value": ">= 0.84",
+      "actual_value": 0.2639,
+      "unit": "mm",
+      "confidence": 0.85,
+      "evidence": {
+        "kind": "hole_or_bore_wall",
+        "samples": 7,
+        "mean_mm": 0.3741
+      },
+      "suggested_fix": "increase local wall to >= 0.84 mm (preferably a multiple of the 0.42 mm line width)"
+    },
+    {
+      "rule_id": "wall.thin_region",
+      "category": "WallThickness",
+      "status": "FAIL",
+      "message": "thin hole or bore wall #9: min 0.283 mm (< 0.84 mm), ~6.1 mm^2 around (25.6, -35.8, 3.2)",
+      "method": "MEASURED",
+      "severity": "critical",
+      "part_id": "lid",
+      "location": {
+        "centroid": [
+          25.636,
+          -35.788,
+          3.211
+        ],
+        "bbox_min": [
+          25.07,
+          -36.43,
+          2.359
+        ],
+        "bbox_max": [
+          26.43,
+          -34.938,
+          4.0
+        ],
+        "region_id": 9
+      },
+      "expected_value": ">= 0.84",
+      "actual_value": 0.2826,
+      "unit": "mm",
+      "confidence": 0.85,
+      "evidence": {
+        "kind": "hole_or_bore_wall",
+        "samples": 7,
+        "mean_mm": 0.4093
+      },
+      "suggested_fix": "increase local wall to >= 0.84 mm (preferably a multiple of the 0.42 mm line width)"
+    },
+    {
+      "rule_id": "wall.thin_region",
+      "category": "WallThickness",
+      "status": "FAIL",
+      "message": "thin hole or bore wall #10: min 0.289 mm (< 0.84 mm), ~6.1 mm^2 around (25.8, 35.6, 3.8)",
+      "method": "MEASURED",
+      "severity": "critical",
+      "part_id": "lid",
+      "location": {
+        "centroid": [
+          25.798,
+          35.627,
+          3.829
+        ],
+        "bbox_min": [
+          25.098,
+          34.953,
+          3.0
+        ],
+        "bbox_max": [
+          26.43,
+          36.43,
+          4.73
+        ],
+        "region_id": 10
+      },
+      "expected_value": ">= 0.84",
+      "actual_value": 0.2889,
+      "unit": "mm",
+      "confidence": 0.85,
+      "evidence": {
+        "kind": "hole_or_bore_wall",
+        "samples": 7,
+        "mean_mm": 0.4055
+      },
+      "suggested_fix": "increase local wall to >= 0.84 mm (preferably a multiple of the 0.42 mm line width)"
+    },
+    {
+      "rule_id": "wall.thin_region",
+      "category": "WallThickness",
+      "status": "WARNING",
+      "message": "thin hole or bore wall #11: min 0.691 mm (< 0.84 mm), ~0.9 mm^2 around (-25.1, -36.5, 4.6)",
+      "method": "MEASURED",
+      "severity": "major",
+      "part_id": "lid",
+      "location": {
+        "centroid": [
+          -25.059,
+          -36.504,
+          4.6
+        ],
+        "bbox_min": [
+          -25.059,
+          -36.504,
+          4.6
+        ],
+        "bbox_max": [
+          -25.059,
+          -36.504,
+          4.6
+        ],
+        "region_id": 11
+      },
+      "expected_value": ">= 0.84",
+      "actual_value": 0.6911,
+      "unit": "mm",
+      "confidence": 0.85,
+      "evidence": {
+        "kind": "hole_or_bore_wall",
+        "samples": 1,
+        "mean_mm": 0.6911
+      },
+      "suggested_fix": "increase local wall to >= 0.84 mm (preferably a multiple of the 0.42 mm line width)"
+    },
+    {
+      "rule_id": "wall.unconfirmed_samples",
+      "category": "WallThickness",
+      "status": "REVIEW",
+      "message": "44 thin sample(s) next to sharp edges were not confirmed by neighbouring samples (likely sampling artefacts); listed in evidence",
+      "method": "MEASURED",
+      "severity": "minor",
+      "part_id": "lid",
+      "location": null,
+      "expected_value": null,
+      "actual_value": null,
+      "unit": "",
+      "confidence": 0.4,
+      "evidence": {
+        "samples": [
+          {
+            "location": [
+              -25.026,
+              36.573,
+              3.0
+            ],
+            "thickness_mm": 0.8476,
+            "dist_to_sharp_edge_mm": 0.427
+          },
+          {
+            "location": [
+              -25.049,
+              36.525,
+              4.0
+            ],
+            "thickness_mm": 0.7385,
+            "dist_to_sharp_edge_mm": 0.374
+          },
+          {
+            "location": [
+              -25.178,
+              36.291,
+              3.0
+            ],
+            "thickness_mm": 0.1733,
+            "dist_to_sharp_edge_mm": 0.107
+          },
+          {
+            "location": [
+              25.178,
+              36.291,
+              3.0
+            ],
+            "thickness_mm": 0.1733,
+            "dist_to_sharp_edge_mm": 0.107
+          },
+          {
+            "location": [
+              25.206,
+              36.245,
+              4.0
+            ],
+            "thickness_mm": 0.0867,
+            "dist_to_sharp_edge_mm": 0.053
+          },
+          {
+            "location": [
+              25.026,
+              36.573,
+              3.0
+            ],
+            "thickness_mm": 0.8476,
+            "dist_to_sharp_edge_mm": 0.427
+          },
+          {
+            "location": [
+              25.049,
+              36.525,
+              4.0
+            ],
+            "thickness_mm": 0.7385,
+            "dist_to_sharp_edge_mm": 0.374
+          },
+          {
+            "location": [
+              -26.245,
+              35.206,
+              3.0
+            ],
+            "thickness_mm": 0.0867,
+            "dist_to_sharp_edge_mm": 0.053
+          },
+          {
+            "location": [
+              -26.525,
+              35.049,
+              3.0
+            ],
+            "thickness_mm": 0.7385,
+            "dist_to_sharp_edge_mm": 0.374
+          },
+          {
+            "location": [
+              -26.573,
+              35.026,
+              4.0
+            ],
+            "thickness_mm": 0.8476,
+            "dist_to_sharp_edge_mm": 0.427
+          },
+          {
+            "location": [
+              -26.525,
+              -35.049,
+              3.0
+            ],
+            "thickness_mm": 0.7385,
+            "dist_to_sharp_edge_mm": 0.374
+          },
+          {
+            "location": [
+              -26.573,
+              -35.026,
+              4.0
+            ],
+            "thickness_mm": 0.8476,
+            "dist_to_sharp_edge_mm": 0.427
+          },
+          {
+            "location": [
+              -26.245,
+              -35.206,
+              3.0
+            ],
+            "thickness_mm": 0.0867,
+            "dist_to_sharp_edge_mm": 0.053
+          },
+          {
+            "location": [
+              -26.291,
+              -35.178,
+              4.0
+            ],
+            "thickness_mm": 0.1733,
+            "dist_to_sharp_edge_mm": 0.107
+          },
+          {
+            "location": [
+              -25.178,
+              -36.291,
+              3.0
+            ],
+            "thickness_mm": 0.1733,
+            "dist_to_sharp_edge_mm": 0.107
+          },
+          {
+            "location": [
+              -25.026,
+              -36.573,
+              3.0
+            ],
+            "thickness_mm": 0.8476,
+            "dist_to_sharp_edge_mm": 0.427
+          },
+          {
+            "location": [
+              -25.049,
+              -36.525,
+              4.0
+            ],
+            "thickness_mm": 0.7385,
+            "dist_to_sharp_edge_mm": 0.374
+          },
+          {
+            "location": [
+              25.026,
+              -36.573,
+              3.0
+            ],
+            "thickness_mm": 0.8476,
+            "dist_to_sharp_edge_mm": 0.427
+          },
+          {
+            "location": [
+              25.049,
+              -36.525,
+              4.0
+            ],
+            "thickness_mm": 0.7385,
+            "dist_to_sharp_edge_mm": 0.374
+          },
+          {
+            "location": [
+              25.178,
+              -36.291,
+              3.0
+            ],
+            "thickness_mm": 0.1733,
+            "dist_to_sharp_edge_mm": 0.107
+          },
+          {
+            "location": [
+              25.206,
+              -36.245,
+              4.0
+            ],
+            "thickness_mm": 0.0867,
+            "dist_to_sharp_edge_mm": 0.053
+          },
+          {
+            "location": [
+              26.291,
+              -35.178,
+              3.0
+            ],
+            "thickness_mm": 0.1733,
+            "dist_to_sharp_edge_mm": 0.107
+          },
+          {
+            "location": [
+              26.573,
+              -35.026,
+              3.0
+            ],
+            "thickness_mm": 0.8476,
+            "dist_to_sharp_edge_mm": 0.427
+          },
+          {
+            "location": [
+              26.525,
+              -35.049,
+              4.0
+            ],
+            "thickness_mm": 0.7385,
+            "dist_to_sharp_edge_mm": 0.374
+          },
+          {
+            "location": [
+              26.573,
+              35.026,
+              3.0
+            ],
+            "thickness_mm": 0.8476,
+            "dist_to_sharp_edge_mm": 0.427
+          }
+        ]
+      },
+      "suggested_fix": "inspect the listed locations in the slicer preview if the part has knife edges"
+    },
+    {
+      "rule_id": "wall.brep_exact",
+      "category": "WallThickness",
+      "status": "PASS",
+      "message": "exact B-rep wall pairs: 17 found, minimum 1.500 mm (planar)",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "lid",
+      "location": {
+        "point": [
+          0.0,
+          37.7,
+          3.5
+        ]
+      },
+      "expected_value": ">= 0.84",
+      "actual_value": 1.5,
+      "unit": "mm",
+      "confidence": 1.0,
+      "evidence": {
+        "pairs": [
+          {
+            "kind": "planar",
+            "thickness_mm": 3.8,
+            "location": [
+              0.0,
+              40.0,
+              1.0
+            ],
+            "area_mm2": 108.0
+          },
+          {
+            "kind": "planar",
+            "thickness_mm": 2.0,
+            "location": [
+              0.0,
+              -0.0,
+              2.0
+            ],
+            "area_mm2": 4241.938
+          },
+          {
+            "kind": "planar",
+            "thickness_mm": 5.0,
+            "location": [
+              0.0,
+              -0.0,
+              0.0
+            ],
+            "area_mm2": 74.716
+          },
+          {
+            "kind": "planar",
+            "thickness_mm": 5.0,
+            "location": [
+              0.0,
+              -0.0,
+              0.0
+            ],
+            "area_mm2": 104.716
+          },
+          {
+            "kind": "planar",
+            "thickness_mm": 5.0,
+            "location": [
+              0.0,
+              -0.0,
+              0.0
+            ],
+            "area_mm2": 74.716
+          },
+          {
+            "kind": "planar",
+            "thickness_mm": 5.0,
+            "location": [
+              0.0,
+              -0.0,
+              0.0
+            ],
+            "area_mm2": 104.716
+          },
+          {
+            "kind": "planar",
+            "thickness_mm": 3.8,
+            "location": [
+              -30.0,
+              0.0,
+              1.0
+            ],
+            "area_mm2": 148.0
+          },
+          {
+            "kind": "planar",
+            "thickness_mm": 3.8,
+            "location": [
+              30.0,
+              -0.0,
+              1.0
+            ],
+            "area_mm2": 148.0
+          },
+          {
+            "kind": "planar",
+            "thickness_mm": 3.8,
+            "location": [
+              -0.0,
+              -40.0,
+              1.0
+            ],
+            "area_mm2": 108.0
+          },
+          {
+            "kind": "planar",
+            "thickness_mm": 1.5,
+            "location": [
+              0.0,
+              37.7,
+              3.5
+            ],
+            "area_mm2": 148.282
+          },
+          {
+            "kind": "planar",
+            "thickness_mm": 1.5,
+            "location": [
+              -27.7,
+              0.0,
+              3.5
+            ],
+            "area_mm2": 208.282
+          },
+          {
+            "kind": "planar",
+            "thickness_mm": 3.0,
+            "location": [
+              -9.0,
+              0.0,
+              1.0
+            ],
+            "area_mm2": 28.0
+          },
+          {
+            "kind": "planar",
+            "thickness_mm": 3.0,
+            "location": [
+              -4.0,
+              0.0,
+              1.0
+            ],
+            "area_mm2": 28.0
+          },
+          {
+            "kind": "planar",
+            "thickness_mm": 3.0,
+            "location": [
+              1.0,
+              0.0,
+              1.0
+            ],
+            "area_mm2": 28.0
+          },
+          {
+            "kind": "planar",
+            "thickness_mm": 1.5,
+            "location": [
+              0.0,
+              -37.7,
+              3.5
+            ],
+            "area_mm2": 148.282
+          },
+          {
+            "kind": "planar",
+            "thickness_mm": 3.0,
+            "location": [
+              6.0,
+              0.0,
+              1.0
+            ],
+            "area_mm2": 28.0
+          },
+          {
+            "kind": "planar",
+            "thickness_mm": 1.5,
+            "location": [
+              26.2,
+              0.0,
+              3.5
+            ],
+            "area_mm2": 208.282
+          }
+        ],
+        "scope": "parallel planes and concentric cylinders only; absence of a pair does not mean absence of thin walls"
+      },
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "print.build_volume",
+      "category": "Printability",
+      "status": "PASS",
+      "message": "fits the effective print volume 256x256x250 mm (exclusion zones respected)",
+      "method": "EXACT",
+      "severity": "lid",
+      "part_id": "",
+      "location": null,
+      "expected_value": [
+        256.0,
+        256.0,
+        250.0
+      ],
+      "actual_value": [
+        60.0,
+        80.0,
+        5.0
+      ],
+      "unit": "mm",
+      "confidence": 1.0,
+      "evidence": {
+        "extents_mm": [
+          60.0,
+          80.0,
+          5.0
+        ],
+        "effective_volume": {
+          "x": [
+            0.0,
+            256.0
+          ],
+          "y": [
+            0.0,
+            256.0
+          ],
+          "height": 250.0,
+          "exclude": [
+            [
+              0.0,
+              0.0,
+              18.0,
+              28.0
+            ]
+          ],
+          "size": [
+            256.0,
+            256.0,
+            250.0
+          ],
+          "nominal_mm": [
+            256.0,
+            256.0,
+            256.0
+          ],
+          "differs_from_nominal": true
+        },
+        "printer": "Bambu Lab P1S 0.4 nozzle",
+        "nominal_profile": false,
+        "notes": []
+      },
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "print.first_layer",
+      "category": "Printability",
+      "status": "PASS",
+      "message": "first-layer footprint 4600.8 mm^2 (96% of plan box)",
+      "method": "MEASURED",
+      "severity": "lid",
+      "part_id": "",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 4600.81,
+      "unit": "mm^2",
+      "confidence": 0.85,
+      "evidence": {
+        "orientation": "as modelled"
+      },
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "print.unsupported_island",
+      "category": "Printability",
+      "status": "PASS",
+      "message": "no unsupported island found in layer outlines",
+      "method": "HEURISTIC",
+      "severity": "lid",
+      "part_id": "",
+      "location": null,
+      "expected_value": null,
+      "actual_value": null,
+      "unit": "",
+      "confidence": 0.5,
+      "evidence": {
+        "layers": 26
+      },
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "print.overhang",
+      "category": "Printability",
+      "status": "PASS",
+      "message": "no overhang beyond the 45 deg rule in this orientation (layer outlines)",
+      "method": "HEURISTIC",
+      "severity": "lid",
+      "part_id": "",
+      "location": null,
+      "expected_value": null,
+      "actual_value": null,
+      "unit": "",
+      "confidence": 0.5,
+      "evidence": {
+        "layers": 26
+      },
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "print.support_risk",
+      "category": "Printability",
+      "status": "PASS",
+      "message": "support risk NONE by layer-outline prediction (the slicer may still add support)",
+      "method": "HEURISTIC",
+      "severity": "lid",
+      "part_id": "",
+      "location": null,
+      "expected_value": null,
+      "actual_value": null,
+      "unit": "",
+      "confidence": 0.5,
+      "evidence": {
+        "rating": "NONE"
+      },
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "print.thin_feature",
+      "category": "Printability",
+      "status": "WARNING",
+      "message": "8 thin feature region(s) in layer outlines (first at z=0.10 mm, (-27.4, -39.8)); limit 0.84 mm",
+      "method": "HEURISTIC",
+      "severity": "lid",
+      "part_id": "",
+      "location": {
+        "z_mm": 0.1,
+        "xy_mm": [
+          -27.39,
+          -39.77
+        ]
+      },
+      "expected_value": ">= 0.84",
+      "actual_value": null,
+      "unit": "mm",
+      "confidence": 0.5,
+      "evidence": {
+        "regions": [
+          {
+            "kind": "thin_feature",
+            "z_mm": 0.1,
+            "xy_mm": [
+              -27.39,
+              -39.77
+            ],
+            "area_mm2": 0.402,
+            "layer": 0,
+            "limit_mm": 0.84
+          },
+          {
+            "kind": "thin_feature",
+            "z_mm": 0.1,
+            "xy_mm": [
+              -29.77,
+              -37.39
+            ],
+            "area_mm2": 0.402,
+            "layer": 0,
+            "limit_mm": 0.84
+          },
+          {
+            "kind": "thin_feature",
+            "z_mm": 0.1,
+            "xy_mm": [
+              -29.77,
+              37.39
+            ],
+            "area_mm2": 0.402,
+            "layer": 0,
+            "limit_mm": 0.84
+          },
+          {
+            "kind": "thin_feature",
+            "z_mm": 0.1,
+            "xy_mm": [
+              -27.39,
+              39.77
+            ],
+            "area_mm2": 0.402,
+            "layer": 0,
+            "limit_mm": 0.84
+          },
+          {
+            "kind": "thin_feature",
+            "z_mm": 0.1,
+            "xy_mm": [
+              27.39,
+              39.77
+            ],
+            "area_mm2": 0.402,
+            "layer": 0,
+            "limit_mm": 0.84
+          },
+          {
+            "kind": "thin_feature",
+            "z_mm": 0.1,
+            "xy_mm": [
+              29.77,
+              37.39
+            ],
+            "area_mm2": 0.402,
+            "layer": 0,
+            "limit_mm": 0.84
+          },
+          {
+            "kind": "thin_feature",
+            "z_mm": 0.1,
+            "xy_mm": [
+              29.77,
+              -37.39
+            ],
+            "area_mm2": 0.402,
+            "layer": 0,
+            "limit_mm": 0.84
+          },
+          {
+            "kind": "thin_feature",
+            "z_mm": 0.1,
+            "xy_mm": [
+              27.39,
+              -39.77
+            ],
+            "area_mm2": 0.402,
+            "layer": 0,
+            "limit_mm": 0.84
+          }
+        ],
+        "rule": {
+          "value": 0.84,
+          "status": "ASSUMED",
+          "source": "assumed: two line widths"
+        },
+        "basis": "morphological opening/closing of layer outlines at sampled layers"
+      },
+      "suggested_fix": "thicken the feature to >= two line widths"
+    },
+    {
+      "rule_id": "print.narrow_gap",
+      "category": "Printability",
+      "status": "PASS",
+      "message": "no narrow gap detected in sampled layer outlines (sampled, not exhaustive)",
+      "method": "HEURISTIC",
+      "severity": "lid",
+      "part_id": "",
+      "location": null,
+      "expected_value": null,
+      "actual_value": null,
+      "unit": "",
+      "confidence": 0.5,
+      "evidence": {
+        "limit_mm": 0.42
+      },
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "print.slender",
+      "category": "Printability",
+      "status": "PASS",
+      "message": "no tall slender column detected",
+      "method": "HEURISTIC",
+      "severity": "lid",
+      "part_id": "",
+      "location": null,
+      "expected_value": null,
+      "actual_value": null,
+      "unit": "",
+      "confidence": 0.5,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "print.real_print_quality",
+      "category": "Printability",
+      "status": "REVIEW",
+      "message": "predicted from CAD geometry only; actual support, bridging, adhesion and quality require slicer preview or a physical test print",
+      "method": "MANUAL",
+      "severity": "lid",
+      "part_id": "",
+      "location": null,
+      "expected_value": null,
+      "actual_value": null,
+      "unit": "",
+      "confidence": 0.0,
+      "evidence": {
+        "limitations": [
+          "layer-outline comparison is a prediction: the slicer's support, bridge and overhang algorithms (incl. tree support) are not reproduced",
+          "unsupported test: a layer may overhang the layer below by up to 0.20 mm (45 deg rule, ASSUMED); support volume = vertical projection (upper bound for linear support)",
+          "bridges are classified by outline contact on >= 2 sides; span is the largest distance between the anchored outline edges (short side of the minimum rotated rectangle when the anchors are adjacent)"
+        ]
+      },
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "brep_valid",
+      "category": "Geometry",
+      "status": "PASS",
+      "message": "OCC BRepCheck_Analyzer valid",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "lid_assembly_pose",
+      "location": null,
+      "expected_value": null,
+      "actual_value": true,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "solid_count",
+      "category": "Geometry",
+      "status": "PASS",
+      "message": "1 solid(s)",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "lid_assembly_pose",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 1,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "bbox",
+      "category": "Geometry",
+      "status": "PASS",
+      "message": "bbox 60.000 x 80.000 x 5.000 mm",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "lid_assembly_pose",
+      "location": null,
+      "expected_value": null,
+      "actual_value": null,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {
+        "legacy_value": {
+          "min": [
+            -30.0,
+            -40.0,
+            25.0
+          ],
+          "max": [
+            30.0,
+            40.0,
+            30.0
+          ],
+          "dims": [
+            60.0,
+            80.0,
+            5.0
+          ]
+        }
+      },
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "volume",
+      "category": "Geometry",
+      "status": "PASS",
+      "message": "volume 10278.196 mm^3",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "lid_assembly_pose",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 10278.195588005414,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "internal_voids",
+      "category": "Geometry",
+      "status": "PASS",
+      "message": "no enclosed internal voids",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "lid_assembly_pose",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 0,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "brep_valid",
+      "category": "Geometry",
+      "status": "PASS",
+      "message": "OCC BRepCheck_Analyzer valid",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "pcb_mock",
+      "location": null,
+      "expected_value": null,
+      "actual_value": true,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "solid_count",
+      "category": "Geometry",
+      "status": "PASS",
+      "message": "1 solid(s)",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "pcb_mock",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 1,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "bbox",
+      "category": "Geometry",
+      "status": "PASS",
+      "message": "bbox 50.000 x 70.000 x 1.600 mm",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "pcb_mock",
+      "location": null,
+      "expected_value": null,
+      "actual_value": null,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {
+        "legacy_value": {
+          "min": [
+            -25.0,
+            -35.0,
+            7.0
+          ],
+          "max": [
+            25.0,
+            35.0,
+            8.6
+          ],
+          "dims": [
+            50.0,
+            70.0,
+            1.5999999999999996
+          ]
+        }
+      },
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "volume",
+      "category": "Geometry",
+      "status": "PASS",
+      "message": "volume 5548.528 mm^3",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "pcb_mock",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 5548.528145963582,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "internal_voids",
+      "category": "Geometry",
+      "status": "PASS",
+      "message": "no enclosed internal voids",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "pcb_mock",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 0,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "mesh_size",
+      "category": "Mesh",
+      "status": "PASS",
+      "message": "2044 faces, 1016 vertices",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "pcb_mock",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 2044,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "watertight",
+      "category": "Mesh",
+      "status": "PASS",
+      "message": "is_watertight=True; open (boundary) edges=0",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "pcb_mock",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 0,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "edge_manifold",
+      "category": "Mesh",
+      "status": "PASS",
+      "message": "edges shared by >2 faces: 0; by 1 face: 0",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "pcb_mock",
+      "location": null,
+      "expected_value": null,
+      "actual_value": null,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {
+        "legacy_value": {
+          "nonmanifold": 0,
+          "boundary": 0
+        }
+      },
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "degenerate_faces",
+      "category": "Mesh",
+      "status": "PASS",
+      "message": "0 zero-area faces",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "pcb_mock",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 0,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "normal_consistency",
+      "category": "Mesh",
+      "status": "PASS",
+      "message": "winding consistent=True; signed volume 5548.551 (outward normals)",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "pcb_mock",
+      "location": null,
+      "expected_value": null,
+      "actual_value": true,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "connected_components",
+      "category": "Mesh",
+      "status": "PASS",
+      "message": "1 connected component(s)",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "pcb_mock",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 1,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "mesh_bbox",
+      "category": "Mesh",
+      "status": "PASS",
+      "message": "mesh bbox 50.000 x 70.000 x 1.600 mm; max deviation from B-rep 0.0000 mm",
+      "method": "MEASURED",
+      "severity": "info",
+      "part_id": "pcb_mock",
+      "location": null,
+      "expected_value": null,
+      "actual_value": null,
+      "unit": "",
+      "confidence": 0.85,
+      "evidence": {
+        "legacy_value": [
+          50.0,
+          70.0,
+          1.6000003814697266
+        ]
+      },
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "mesh_volume",
+      "category": "Mesh",
+      "status": "PASS",
+      "message": "mesh volume 5548.551 mm^3; tessellation error vs B-rep 0.0004 % (B-rep 5548.528)",
+      "method": "MEASURED",
+      "severity": "info",
+      "part_id": "pcb_mock",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 5548.5508081190455,
+      "unit": "",
+      "confidence": 0.85,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "print.skipped",
+      "category": "Printability",
+      "status": "SKIPPED",
+      "message": "part is not printed (mock / reference part)",
+      "method": "EXACT",
+      "severity": "pcb_mock",
+      "part_id": "",
+      "location": null,
+      "expected_value": null,
+      "actual_value": null,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "interference_base_lid",
+      "category": "Assembly",
+      "status": "PASS",
+      "message": "no interference (intersection volume 0)",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "enclosure_assembly",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 0.0,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "interference_base_pcb",
+      "category": "Assembly",
+      "status": "PASS",
+      "message": "no interference (intersection volume 0)",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "enclosure_assembly",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 0.0,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "interference_lid_pcb",
+      "category": "Assembly",
+      "status": "PASS",
+      "message": "no interference (intersection volume 0)",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "enclosure_assembly",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 0.0,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "pcb_lateral_clearance",
+      "category": "Assembly",
+      "status": "PASS",
+      "message": "min PCB-to-wall/boss distance in PCB plane: 1.243 mm (threshold 0.3)",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "enclosure_assembly",
+      "location": null,
+      "expected_value": ">= 0.3 mm",
+      "actual_value": 1.2426406871192837,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "pcb_lid_clearance",
+      "category": "Assembly",
+      "status": "PASS",
+      "message": "min PCB-to-lid distance: 16.444 mm",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "enclosure_assembly",
+      "location": null,
+      "expected_value": ">= 0.3 mm",
+      "actual_value": 16.443843832875572,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "pcb_standoff_seating",
+      "category": "Assembly",
+      "status": "PASS",
+      "message": "PCB underside z=7.000, standoff top z=7.000",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "enclosure_assembly",
+      "location": null,
+      "expected_value": null,
+      "actual_value": 7.0,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "lid_lip_clearance",
+      "category": "Assembly",
+      "status": "PASS",
+      "message": "measured lid-lip to base gap 0.300 mm (configured assembly_clearance 0.300)",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "enclosure_assembly",
+      "location": null,
+      "expected_value": "0.3 mm",
+      "actual_value": 0.29999999999999516,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "pcb_mount_hole_alignment",
+      "category": "Assembly",
+      "status": "PASS",
+      "message": "4 PCB holes coaxial with M3 pilot holes in standoffs (point-probe test)",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "enclosure_assembly",
+      "location": null,
+      "expected_value": null,
+      "actual_value": true,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "mount_hole_vs_real_pcb",
+      "category": "Assembly",
+      "status": "REVIEW",
+      "message": "PCB is a mock; hole pattern must be re-checked against the real board before printing",
+      "method": "MANUAL",
+      "severity": "minor",
+      "part_id": "enclosure_assembly",
+      "location": null,
+      "expected_value": null,
+      "actual_value": null,
+      "unit": "",
+      "confidence": 0.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "lid_screw_alignment",
+      "category": "Assembly",
+      "status": "PASS",
+      "message": "lid clearance holes coaxial with base boss pilot holes",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "enclosure_assembly",
+      "location": null,
+      "expected_value": null,
+      "actual_value": true,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "usb_opening_present",
+      "category": "Geometry",
+      "status": "PASS",
+      "message": "front-wall opening present at configured position",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "enclosure_assembly",
+      "location": null,
+      "expected_value": null,
+      "actual_value": true,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "usb_opening_vs_real_connector",
+      "category": "Geometry",
+      "status": "REVIEW",
+      "message": "opening size/position is a placeholder; check against the real connector and PCB",
+      "method": "MANUAL",
+      "severity": "minor",
+      "part_id": "enclosure_assembly",
+      "location": null,
+      "expected_value": null,
+      "actual_value": null,
+      "unit": "",
+      "confidence": 0.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "vent_slots_present",
+      "category": "Geometry",
+      "status": "PASS",
+      "message": "5 vent slots open through the lid",
+      "method": "EXACT",
+      "severity": "info",
+      "part_id": "enclosure_assembly",
+      "location": null,
+      "expected_value": null,
+      "actual_value": true,
+      "unit": "",
+      "confidence": 1.0,
+      "evidence": {},
+      "suggested_fix": ""
+    },
+    {
+      "rule_id": "review.physical_fit",
+      "category": "ManualReview",
+      "status": "REVIEW",
+      "message": "fit against real hardware, printer behaviour and material are not verified by this software",
+      "method": "MANUAL",
+      "severity": "minor",
+      "part_id": "",
+      "location": null,
+      "expected_value": null,
+      "actual_value": null,
+      "unit": "",
+      "confidence": 0.0,
+      "evidence": {},
+      "suggested_fix": ""
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "bridge": {
+    "rating": "HIGH",
+    "counts": {
+      "bridge": 1
+    },
+    "bridge_max_span": 19.598000000000003,
+    "overhang_area": 0.0,
+    "island_area": 0.0,
+    "build_ok": true,
+    "build_notes": [],
+    "findings": [
+      [
+        "print.bridge",
+        "REVIEW",
+        "HEURISTIC"
+      ],
+      [
+        "print.support_risk",
+        "WARNING",
+        "HEURISTIC"
+      ],
+      [
+        "print.real_print_quality",
+        "REVIEW",
+        "MANUAL"
+      ]
+    ]
+  },
+  "t_overhang": {
+    "rating": "HIGH",
+    "counts": {
+      "overhang": 1
+    },
+    "bridge_max_span": 0.0,
+    "overhang_area": 259.1,
+    "island_area": 0.0,
+    "build_ok": true,
+    "build_notes": [],
+    "findings": [
+      [
+        "print.overhang",
+        "WARNING",
+        "HEURISTIC"
+      ],
+      [
+        "print.support_risk",
+        "WARNING",
+        "HEURISTIC"
+      ],
+      [
+        "print.real_print_quality",
+        "REVIEW",
+        "MANUAL"
+      ]
+    ]
+  },
+  "hanging_pillar": {
+    "rating": "HIGH",
+    "counts": {
+      "island": 1
+    },
+    "bridge_max_span": 0.0,
+    "overhang_area": 0.0,
+    "island_area": 60.0,
+    "build_ok": true,
+    "build_notes": [],
+    "findings": [
+      [
+        "print.unsupported_island",
+        "FAIL",
+        "HEURISTIC"
+      ],
+      [
+        "print.support_risk",
+        "WARNING",
+        "HEURISTIC"
+      ],
+      [
+        "print.real_print_quality",
+        "REVIEW",
+        "MANUAL"
+      ]
+    ]
+  },
+  "slender_column": {
+    "rating": "NONE",
+    "counts": {
+      "slender": 1
+    },
+    "bridge_max_span": 0.0,
+    "overhang_area": 0.0,
+    "island_area": 0.0,
+    "build_ok": true,
+    "build_notes": [],
+    "findings": [
+      [
+        "print.slender",
+        "WARNING",
+        "HEURISTIC"
+      ],
+      [
+        "print.real_print_quality",
+        "REVIEW",
+        "MANUAL"
+      ]
+    ]
+  },
+  "oversize": {
+    "rating": "NONE",
+    "counts": {},
+    "bridge_max_span": 0.0,
+    "overhang_area": 0.0,
+    "island_area": 0.0,
+    "build_ok": false,
+    "build_notes": [
+      "footprint 256.00x240.00 cannot be placed inside the 256x256 bed clear of excluded zones [[0.0, 0.0, 18.0, 28.0]] (rotation about Z not tried)"
+    ],
+    "findings": [
+      [
+        "print.build_volume",
+        "FAIL",
+        "EXACT"
+      ],
+      [
+        "print.real_print_quality",
+        "REVIEW",
+        "MANUAL"
+      ]
+    ]
+  }
+}

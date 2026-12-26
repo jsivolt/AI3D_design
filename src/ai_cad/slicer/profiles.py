@@ -41,18 +41,33 @@ class BuildVolume:
     def size(self) -> tuple[float, float, float]:
         return (self.x_max - self.x_min, self.y_max - self.y_min, self.height)
 
-    def fits(self, size: tuple[float, float, float]) -> tuple[bool, list[str]]:
-        """Bounding-box fit test (conservative for excluded zones). Returns (fits, notes)."""
-        notes: list[str] = []
-        sx, sy, sz = self.size
-        ok = size[0] <= sx + 1e-6 and size[1] <= sy + 1e-6 and size[2] <= sz + 1e-6
-        if not ok:
-            notes.append(f"model {tuple(round(v, 2) for v in size)} exceeds effective volume {tuple(round(v, 2) for v in self.size)}")
+    def placements(self, w: float, d: float) -> list[tuple[float, float]]:
+        """Lower-left (x, y) positions where an axis-aligned w x d footprint lies inside the bed and clears every excluded rectangle.
+
+        Exact for axis-aligned rectangles: free space is the bed minus the exclusion rectangles, so a rectangle fits iff it fits in one of
+        the strips left/right/above/below an exclusion zone (candidate positions are the strip corners). Rotation about Z is not tried."""
+        xs, ys = [self.x_min, self.x_max - w], [self.y_min, self.y_max - d]
         for x0, y0, x1, y1 in self.exclude:
-            if size[0] > self.x_max - self.x_min - (x1 - x0) and size[1] > self.y_max - self.y_min - (y1 - y0):
-                ok = False
-                notes.append(f"footprint cannot avoid excluded zone ({x0},{y0})-({x1},{y1})")
-        return ok, notes
+            xs += [x1, x0 - w]
+            ys += [y1, y0 - d]
+        out = []
+        for x in xs:
+            for y in ys:
+                if x < self.x_min - 1e-9 or y < self.y_min - 1e-9 or x + w > self.x_max + 1e-9 or y + d > self.y_max + 1e-9:
+                    continue
+                if all(x + w <= ex0 + 1e-9 or x >= ex1 - 1e-9 or y + d <= ey0 + 1e-9 or y >= ey1 - 1e-9 for ex0, ey0, ex1, ey1 in self.exclude):
+                    out.append((x, y))
+        return out
+
+    def fits(self, size: tuple[float, float, float]) -> tuple[bool, list[str]]:
+        """Bounding-box fit test against the *effective* volume and exclusion zones. Returns (fits, notes)."""
+        notes: list[str] = []
+        if size[2] > self.height + 1e-6:
+            notes.append(f"model height {size[2]:.2f} exceeds effective height {self.height:g}")
+        if not self.placements(size[0], size[1]):
+            notes.append(f"footprint {size[0]:.2f}x{size[1]:.2f} cannot be placed inside the {self.x_max - self.x_min:g}x{self.y_max - self.y_min:g} bed "
+                         f"clear of excluded zones {[list(e) for e in self.exclude]} (rotation about Z not tried)")
+        return (not notes), notes
 
     def to_dict(self) -> dict[str, Any]:
         return {"x": [self.x_min, self.x_max], "y": [self.y_min, self.y_max], "height": self.height, "exclude": [list(e) for e in self.exclude],
@@ -102,6 +117,26 @@ class ProcessProfile(_Profile):
     def layer_height(self) -> Optional[float]:
         v = self.data.get("layer_height")
         return float(v) if v else None
+
+    def _f(self, key: str) -> Optional[float]:
+        v = self.data.get(key)
+        try:
+            return float(v[0] if isinstance(v, list) else v)
+        except (TypeError, ValueError):
+            return None
+
+    def line_width(self) -> Optional[float]:
+        return self._f("line_width")
+
+    def initial_layer_height(self) -> Optional[float]:
+        return self._f("initial_layer_print_height")
+
+    def support_threshold_angle(self) -> Optional[float]:
+        return self._f("support_threshold_angle")
+
+    def wall_loops(self) -> Optional[int]:
+        v = self._f("wall_loops")
+        return None if v is None else int(v)
 
     def supports_enabled(self) -> Optional[bool]:
         v = self.data.get("enable_support")

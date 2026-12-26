@@ -1,0 +1,1065 @@
+{
+ "schema": "ai_cad.readiness/1",
+ "rev": "rev_002",
+ "validation": {
+  "recorded": "2026-12-26T23:07:13+00:00",
+  "fingerprint": {
+   "template": "mounting_plate",
+   "parameters_sha256": "14f81ef1f78593a3ee363993b8942cd93325cf4ff8f47aa049091ed6bf229ac3",
+   "model_files": {
+    "design_resolved.json": "3ffe47b3e3c9a0ad1fd14201ddafe8fef320b5a116e75428f26efdbfcff412ba",
+    "mounting_plate.step": "3a5bd70027178dbf91947e877db9c04fe7644b37054875115dc3b65325ace9b1",
+    "mounting_plate.stl": "d6de52386d934cc6f710744719c0d69e4dceb019c22ac3b44f1a5d04d2af74db"
+   },
+   "print_config_sha256": "42f20c90f63d057e6d99c6fc0ae17c49bb0f3a816235649fdd65f7a79cfffb5c",
+   "print_config_basis": "nominal envelope used - not the slicer effective volume",
+   "material": null
+  },
+  "overall": "WARNING",
+  "report": {
+   "schema": "ai_cad.validation/2",
+   "tool": "ai_cad 0.1.0",
+   "generated_utc": "2026-12-26T23:07:13+00:00",
+   "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+   "subject": "/home/sihot/AI3D_design/outputs/phase_c/projects/plate_demo/revisions/rev_002/models",
+   "mode": "quick",
+   "overall": "WARNING",
+   "counts": {
+    "PASS": 14,
+    "WARNING": 5,
+    "FAIL": 0,
+    "REVIEW": 3,
+    "SKIPPED": 1
+   },
+   "by_method": {
+    "EXACT": {
+     "WARNING": 2,
+     "PASS": 12
+    },
+    "MANUAL": {
+     "WARNING": 1,
+     "REVIEW": 2
+    },
+    "MEASURED": {
+     "PASS": 2,
+     "WARNING": 2,
+     "REVIEW": 1
+    },
+    "HEURISTIC": {
+     "SKIPPED": 1
+    }
+   },
+   "context": {
+    "printer": "nominal Bambu Lab P1S envelope (no printer profile supplied)",
+    "nominal": true,
+    "build_volume": {
+     "x": [
+      0.0,
+      256.0
+     ],
+     "y": [
+      0.0,
+      256.0
+     ],
+     "height": 256.0,
+     "exclude": [],
+     "size": [
+      256.0,
+      256.0,
+      256.0
+     ],
+     "nominal_mm": [
+      256.0,
+      256.0,
+      256.0
+     ],
+     "differs_from_nominal": false
+    },
+    "process": "assumed 0.20 mm layers",
+    "profile_paths": {},
+    "rules": {
+     "material": "GENERIC",
+     "calibrated": false,
+     "physical_calibration": "PENDING",
+     "weakest_status": "ASSUMED",
+     "max_conclusion": "advisory only (ASSUMED parameters, not calibrated)",
+     "values": {
+      "nozzle_mm": {
+       "value": 0.4,
+       "status": "ASSUMED",
+       "source": "assumed 0.4 mm default"
+      },
+      "layer_height_mm": {
+       "value": 0.2,
+       "status": "ASSUMED",
+       "source": "process profile / assumption"
+      },
+      "line_width_mm": {
+       "value": 0.42,
+       "status": "ASSUMED",
+       "source": "assumed 1.05 x nozzle"
+      },
+      "min_wall_mm": {
+       "value": 1.5,
+       "status": "ASSUMED",
+       "source": "demo: stricter assumed wall rule"
+      },
+      "min_feature_mm": {
+       "value": 0.84,
+       "status": "ASSUMED",
+       "source": "assumed: two line widths"
+      },
+      "sliding_gap_mm": {
+       "value": 0.3,
+       "status": "ASSUMED",
+       "source": "assumed generic sliding fit"
+      },
+      "press_gap_mm": {
+       "value": 0.15,
+       "status": "ASSUMED",
+       "source": "assumed generic press fit"
+      },
+      "screw_hole_comp_mm": {
+       "value": 0.2,
+       "status": "ASSUMED",
+       "source": "assumed generic clearance addition"
+      },
+      "xy_dev_mm": {
+       "value": 0.2,
+       "status": "ASSUMED",
+       "source": "built-in generic FDM rule of thumb (software test, not calibrated)"
+      },
+      "z_dev_mm": {
+       "value": 0.2,
+       "status": "ASSUMED",
+       "source": "assumed: one layer height"
+      },
+      "bridge_max_mm": {
+       "value": 20.0,
+       "status": "ASSUMED",
+       "source": "built-in generic FDM rule of thumb (software test, not calibrated)"
+      },
+      "overhang_deg": {
+       "value": 45.0,
+       "status": "ASSUMED",
+       "source": "built-in generic FDM rule of thumb (software test, not calibrated)"
+      }
+     }
+    },
+    "note": "nominal envelope used - not the slicer effective volume"
+   },
+   "timings_s": {
+    "brep": 0.0105,
+    "mesh": 0.0136,
+    "thickness": 1.4266,
+    "printability": 0.0009,
+    "total": 1.4786
+   },
+   "status_definitions": {
+    "PASS": "check executed, criterion met (never granted to MANUAL rules)",
+    "WARNING": "criterion marginal, or a heuristic indicates a probable problem",
+    "FAIL": "criterion violated (blocks use)",
+    "REVIEW": "cannot be decided automatically; human review required",
+    "SKIPPED": "not applicable / prerequisite missing"
+   },
+   "method_definitions": {
+    "EXACT": "B-rep / topology / arithmetic - exact up to kernel tolerance",
+    "MEASURED": "sampled numeric measurement on a tessellation or on layer outlines (resolution-limited)",
+    "SLICER_DERIVED": "taken from real offline slicer output (G-code/3MF/log)",
+    "HEURISTIC": "prediction by rule of thumb; may over- or under-report; confidence capped at 0.7",
+    "MANUAL": "cannot be decided automatically; never PASS"
+   },
+   "artifacts": {},
+   "extra": {},
+   "findings": [
+    {
+     "rule_id": "ctx.printer_profile",
+     "category": "Printability",
+     "status": "WARNING",
+     "message": "no PrinterProfile supplied: the NOMINAL 256x256x256 mm envelope was used instead of the slicer's effective build volume and exclusion zones",
+     "method": "EXACT",
+     "severity": "major",
+     "part_id": "",
+     "location": null,
+     "expected_value": "PrinterProfile",
+     "actual_value": "nominal",
+     "unit": "",
+     "confidence": 1.0,
+     "evidence": {
+      "printer": "nominal Bambu Lab P1S envelope (no printer profile supplied)",
+      "nominal": true,
+      "build_volume": {
+       "x": [
+        0.0,
+        256.0
+       ],
+       "y": [
+        0.0,
+        256.0
+       ],
+       "height": 256.0,
+       "exclude": [],
+       "size": [
+        256.0,
+        256.0,
+        256.0
+       ],
+       "nominal_mm": [
+        256.0,
+        256.0,
+        256.0
+       ],
+       "differs_from_nominal": false
+      },
+      "process": "assumed 0.20 mm layers",
+      "profile_paths": {},
+      "rules": {
+       "material": "GENERIC",
+       "calibrated": false,
+       "physical_calibration": "PENDING",
+       "weakest_status": "ASSUMED",
+       "max_conclusion": "advisory only (ASSUMED parameters, not calibrated)",
+       "values": {
+        "nozzle_mm": {
+         "value": 0.4,
+         "status": "ASSUMED",
+         "source": "assumed 0.4 mm default"
+        },
+        "layer_height_mm": {
+         "value": 0.2,
+         "status": "ASSUMED",
+         "source": "process profile / assumption"
+        },
+        "line_width_mm": {
+         "value": 0.42,
+         "status": "ASSUMED",
+         "source": "assumed 1.05 x nozzle"
+        },
+        "min_wall_mm": {
+         "value": 1.5,
+         "status": "ASSUMED",
+         "source": "demo: stricter assumed wall rule"
+        },
+        "min_feature_mm": {
+         "value": 0.84,
+         "status": "ASSUMED",
+         "source": "assumed: two line widths"
+        },
+        "sliding_gap_mm": {
+         "value": 0.3,
+         "status": "ASSUMED",
+         "source": "assumed generic sliding fit"
+        },
+        "press_gap_mm": {
+         "value": 0.15,
+         "status": "ASSUMED",
+         "source": "assumed generic press fit"
+        },
+        "screw_hole_comp_mm": {
+         "value": 0.2,
+         "status": "ASSUMED",
+         "source": "assumed generic clearance addition"
+        },
+        "xy_dev_mm": {
+         "value": 0.2,
+         "status": "ASSUMED",
+         "source": "built-in generic FDM rule of thumb (software test, not calibrated)"
+        },
+        "z_dev_mm": {
+         "value": 0.2,
+         "status": "ASSUMED",
+         "source": "assumed: one layer height"
+        },
+        "bridge_max_mm": {
+         "value": 20.0,
+         "status": "ASSUMED",
+         "source": "built-in generic FDM rule of thumb (software test, not calibrated)"
+        },
+        "overhang_deg": {
+         "value": 45.0,
+         "status": "ASSUMED",
+         "source": "built-in generic FDM rule of thumb (software test, not calibrated)"
+        }
+       }
+      },
+      "note": "nominal envelope used - not the slicer effective volume"
+     },
+     "suggested_fix": "pass ValidationContext.from_printerbot() / from_profiles() to use the slicer profile"
+    },
+    {
+     "rule_id": "ctx.material_rules",
+     "category": "Material",
+     "status": "WARNING",
+     "message": "material rules for GENERIC rest on ASSUMED data (advisory only (ASSUMED parameters, not calibrated)); 12/12 rules are ASSUMED or VENDOR_RECOMMENDED. Results are not VERIFIED manufacturing conclusions.",
+     "method": "MANUAL",
+     "severity": "major",
+     "part_id": "",
+     "location": null,
+     "expected_value": "VERIFIED",
+     "actual_value": "ASSUMED",
+     "unit": "",
+     "confidence": 0.0,
+     "evidence": {
+      "material": "GENERIC",
+      "calibrated": false,
+      "physical_calibration": "PENDING",
+      "weakest_status": "ASSUMED",
+      "max_conclusion": "advisory only (ASSUMED parameters, not calibrated)",
+      "values": {
+       "nozzle_mm": {
+        "value": 0.4,
+        "status": "ASSUMED",
+        "source": "assumed 0.4 mm default"
+       },
+       "layer_height_mm": {
+        "value": 0.2,
+        "status": "ASSUMED",
+        "source": "process profile / assumption"
+       },
+       "line_width_mm": {
+        "value": 0.42,
+        "status": "ASSUMED",
+        "source": "assumed 1.05 x nozzle"
+       },
+       "min_wall_mm": {
+        "value": 1.5,
+        "status": "ASSUMED",
+        "source": "demo: stricter assumed wall rule"
+       },
+       "min_feature_mm": {
+        "value": 0.84,
+        "status": "ASSUMED",
+        "source": "assumed: two line widths"
+       },
+       "sliding_gap_mm": {
+        "value": 0.3,
+        "status": "ASSUMED",
+        "source": "assumed generic sliding fit"
+       },
+       "press_gap_mm": {
+        "value": 0.15,
+        "status": "ASSUMED",
+        "source": "assumed generic press fit"
+       },
+       "screw_hole_comp_mm": {
+        "value": 0.2,
+        "status": "ASSUMED",
+        "source": "assumed generic clearance addition"
+       },
+       "xy_dev_mm": {
+        "value": 0.2,
+        "status": "ASSUMED",
+        "source": "built-in generic FDM rule of thumb (software test, not calibrated)"
+       },
+       "z_dev_mm": {
+        "value": 0.2,
+        "status": "ASSUMED",
+        "source": "assumed: one layer height"
+       },
+       "bridge_max_mm": {
+        "value": 20.0,
+        "status": "ASSUMED",
+        "source": "built-in generic FDM rule of thumb (software test, not calibrated)"
+       },
+       "overhang_deg": {
+        "value": 45.0,
+        "status": "ASSUMED",
+        "source": "built-in generic FDM rule of thumb (software test, not calibrated)"
+       }
+      },
+      "statement": {
+       "material": "GENERIC",
+       "weakest_status": "ASSUMED",
+       "max_conclusion": "advisory only (ASSUMED parameters, not calibrated)",
+       "physical_calibration": "PENDING",
+       "verified_conclusion_allowed": false
+      }
+     },
+     "suggested_fix": "print the calibration models, measure, and import the results (materials import)"
+    },
+    {
+     "rule_id": "material.physical_calibration",
+     "category": "Material",
+     "status": "REVIEW",
+     "message": "physical calibration for GENERIC is PENDING: no real print/measurement data imported; clearances, hole compensation and wall limits are software assumptions",
+     "method": "MANUAL",
+     "severity": "minor",
+     "part_id": "",
+     "location": null,
+     "expected_value": "DONE",
+     "actual_value": "PENDING",
+     "unit": "",
+     "confidence": 0.0,
+     "evidence": {
+      "material": "GENERIC",
+      "weakest_status": "ASSUMED",
+      "max_conclusion": "advisory only (ASSUMED parameters, not calibrated)",
+      "physical_calibration": "PENDING",
+      "verified_conclusion_allowed": false
+     },
+     "suggested_fix": "print the Phase A6 tolerance set, fill the record sheet, run `materials import`"
+    },
+    {
+     "rule_id": "brep_valid",
+     "category": "Geometry",
+     "status": "PASS",
+     "message": "OCC BRepCheck_Analyzer valid",
+     "method": "EXACT",
+     "severity": "info",
+     "part_id": "mounting_plate",
+     "location": null,
+     "expected_value": null,
+     "actual_value": true,
+     "unit": "",
+     "confidence": 1.0,
+     "evidence": {},
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "solid_count",
+     "category": "Geometry",
+     "status": "PASS",
+     "message": "1 solid(s)",
+     "method": "EXACT",
+     "severity": "info",
+     "part_id": "mounting_plate",
+     "location": null,
+     "expected_value": null,
+     "actual_value": 1,
+     "unit": "",
+     "confidence": 1.0,
+     "evidence": {},
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "bbox",
+     "category": "Geometry",
+     "status": "PASS",
+     "message": "bbox 80.000 x 100.000 x 1.680 mm",
+     "method": "EXACT",
+     "severity": "info",
+     "part_id": "mounting_plate",
+     "location": null,
+     "expected_value": null,
+     "actual_value": null,
+     "unit": "",
+     "confidence": 1.0,
+     "evidence": {
+      "legacy_value": {
+       "min": [
+        -40.0,
+        -50.0,
+        0.0
+       ],
+       "max": [
+        40.0,
+        50.0,
+        1.68
+       ],
+       "dims": [
+        80.0,
+        100.0,
+        1.68
+       ]
+      }
+     },
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "volume",
+     "category": "Geometry",
+     "status": "PASS",
+     "message": "volume 13366.009 mm^3",
+     "method": "EXACT",
+     "severity": "info",
+     "part_id": "mounting_plate",
+     "location": null,
+     "expected_value": null,
+     "actual_value": 13366.008638315474,
+     "unit": "",
+     "confidence": 1.0,
+     "evidence": {},
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "internal_voids",
+     "category": "Geometry",
+     "status": "PASS",
+     "message": "no enclosed internal voids",
+     "method": "EXACT",
+     "severity": "info",
+     "part_id": "mounting_plate",
+     "location": null,
+     "expected_value": null,
+     "actual_value": 0,
+     "unit": "",
+     "confidence": 1.0,
+     "evidence": {},
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "mesh_size",
+     "category": "Mesh",
+     "status": "PASS",
+     "message": "2556 faces, 1272 vertices",
+     "method": "EXACT",
+     "severity": "info",
+     "part_id": "mounting_plate",
+     "location": null,
+     "expected_value": null,
+     "actual_value": 2556,
+     "unit": "",
+     "confidence": 1.0,
+     "evidence": {},
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "watertight",
+     "category": "Mesh",
+     "status": "PASS",
+     "message": "is_watertight=True; open (boundary) edges=0",
+     "method": "EXACT",
+     "severity": "info",
+     "part_id": "mounting_plate",
+     "location": null,
+     "expected_value": null,
+     "actual_value": 0,
+     "unit": "",
+     "confidence": 1.0,
+     "evidence": {},
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "edge_manifold",
+     "category": "Mesh",
+     "status": "PASS",
+     "message": "edges shared by >2 faces: 0; by 1 face: 0",
+     "method": "EXACT",
+     "severity": "info",
+     "part_id": "mounting_plate",
+     "location": null,
+     "expected_value": null,
+     "actual_value": null,
+     "unit": "",
+     "confidence": 1.0,
+     "evidence": {
+      "legacy_value": {
+       "nonmanifold": 0,
+       "boundary": 0
+      }
+     },
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "degenerate_faces",
+     "category": "Mesh",
+     "status": "PASS",
+     "message": "0 zero-area faces",
+     "method": "EXACT",
+     "severity": "info",
+     "part_id": "mounting_plate",
+     "location": null,
+     "expected_value": null,
+     "actual_value": 0,
+     "unit": "",
+     "confidence": 1.0,
+     "evidence": {},
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "normal_consistency",
+     "category": "Mesh",
+     "status": "PASS",
+     "message": "winding consistent=True; signed volume 13366.014 (outward normals)",
+     "method": "EXACT",
+     "severity": "info",
+     "part_id": "mounting_plate",
+     "location": null,
+     "expected_value": null,
+     "actual_value": true,
+     "unit": "",
+     "confidence": 1.0,
+     "evidence": {},
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "connected_components",
+     "category": "Mesh",
+     "status": "PASS",
+     "message": "1 connected component(s)",
+     "method": "EXACT",
+     "severity": "info",
+     "part_id": "mounting_plate",
+     "location": null,
+     "expected_value": null,
+     "actual_value": 1,
+     "unit": "",
+     "confidence": 1.0,
+     "evidence": {},
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "mesh_bbox",
+     "category": "Mesh",
+     "status": "PASS",
+     "message": "mesh bbox 80.000 x 100.000 x 1.680 mm; max deviation from B-rep 0.0000 mm",
+     "method": "MEASURED",
+     "severity": "info",
+     "part_id": "mounting_plate",
+     "location": null,
+     "expected_value": null,
+     "actual_value": null,
+     "unit": "",
+     "confidence": 0.85,
+     "evidence": {
+      "legacy_value": [
+       80.0,
+       100.0,
+       1.6799999475479126
+      ]
+     },
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "mesh_volume",
+     "category": "Mesh",
+     "status": "PASS",
+     "message": "mesh volume 13366.014 mm^3; tessellation error vs B-rep 0.0000 % (B-rep 13366.009)",
+     "method": "MEASURED",
+     "severity": "info",
+     "part_id": "mounting_plate",
+     "location": null,
+     "expected_value": null,
+     "actual_value": 13366.014417514392,
+     "unit": "",
+     "confidence": 0.85,
+     "evidence": {},
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "wall.min",
+     "category": "WallThickness",
+     "status": "WARNING",
+     "message": "1 thin region(s); global minimum 1.680 mm; percentiles P01 1.68 / P05 1.68 / P50 1.68 mm - percentiles do not replace the region list",
+     "method": "MEASURED",
+     "severity": "major",
+     "part_id": "mounting_plate",
+     "location": null,
+     "expected_value": ">= 1.50",
+     "actual_value": 1.68,
+     "unit": "mm",
+     "confidence": 0.85,
+     "evidence": {
+      "samples": 6000,
+      "spacing_mm": 2.036,
+      "limitations": [
+       "mesh sampling: 6000 points, ~2.04 mm spacing; every face centroid is sampled, random points fill the rest. A feature narrower than the spacing that lies inside one large triangle is not guaranteed to be hit.",
+       "thickness = first-hit distance along the inward surface normal; for sloped (wedge) walls this is longer than the perpendicular distance between the faces (over-estimate by 1/cos of the slope).",
+       "hits with surface alignment cos < 0.3 are treated as grazing and excluded (66 samples).",
+       "thin candidates within 0.12 mm of an edge sharper than 35 deg need confirmation by neighbours; unconfirmed ones are reported as REVIEW, not counted.",
+       "B-rep exact pairing covers parallel planar pairs and concentric cylinders only."
+      ],
+      "rule_source": {
+       "value": 1.5,
+       "status": "ASSUMED",
+       "source": "demo: stricter assumed wall rule"
+      },
+      "summary": {
+       "n_samples": 6000,
+       "n_valid": 5934,
+       "n_no_hit": 0,
+       "n_grazing": 66,
+       "n_edge_unconfirmed": 93,
+       "spacing_mm": 2.036,
+       "limit_mm": 1.5,
+       "min_mm": 1.6799999475479126,
+       "mean_mm": 12.214117710300577,
+       "p01_mm": 1.6799999475479126,
+       "p05_mm": 1.6799999475479126,
+       "p50_mm": 1.6799999475479126,
+       "brep_min_mm": 1.68
+      }
+     },
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "wall.thin_region",
+     "category": "WallThickness",
+     "status": "WARNING",
+     "message": "thin planar wall #1: min 1.680 mm (< 1.50 mm), ~18615.0 mm^2 around (0.1, -0.2, 0.9)",
+     "method": "MEASURED",
+     "severity": "major",
+     "part_id": "mounting_plate",
+     "location": {
+      "centroid": [
+       0.089,
+       -0.151,
+       0.854
+      ],
+      "bbox_min": [
+       -39.994,
+       -49.994,
+       0.0
+      ],
+      "bbox_max": [
+       39.992,
+       49.977,
+       1.68
+      ],
+      "region_id": 1
+     },
+     "expected_value": ">= 1.50",
+     "actual_value": 1.68,
+     "unit": "mm",
+     "confidence": 0.85,
+     "evidence": {
+      "kind": "planar_wall",
+      "samples": 4491,
+      "mean_mm": 1.68
+     },
+     "suggested_fix": "increase local wall to >= 1.50 mm (preferably a multiple of the 0.42 mm line width)"
+    },
+    {
+     "rule_id": "wall.unconfirmed_samples",
+     "category": "WallThickness",
+     "status": "REVIEW",
+     "message": "93 thin sample(s) next to sharp edges were not confirmed by neighbouring samples (likely sampling artefacts); listed in evidence",
+     "method": "MEASURED",
+     "severity": "minor",
+     "part_id": "mounting_plate",
+     "location": null,
+     "expected_value": null,
+     "actual_value": null,
+     "unit": "",
+     "confidence": 0.4,
+     "evidence": {
+      "samples": [
+       {
+        "location": [
+         -39.408,
+         -48.786,
+         1.68
+        ],
+        "thickness_mm": 1.68,
+        "dist_to_sharp_edge_mm": 0.002
+       },
+       {
+        "location": [
+         -39.137,
+         -49.07,
+         1.68
+        ],
+        "thickness_mm": 1.68,
+        "dist_to_sharp_edge_mm": 0.027
+       },
+       {
+        "location": [
+         -39.244,
+         -48.968,
+         1.68
+        ],
+        "thickness_mm": 1.68,
+        "dist_to_sharp_edge_mm": 0.019
+       },
+       {
+        "location": [
+         -38.665,
+         -49.492,
+         1.68
+        ],
+        "thickness_mm": 1.68,
+        "dist_to_sharp_edge_mm": 0.002
+       },
+       {
+        "location": [
+         -38.413,
+         -49.644,
+         1.68
+        ],
+        "thickness_mm": 1.68,
+        "dist_to_sharp_edge_mm": 0.002
+       },
+       {
+        "location": [
+         -39.835,
+         -47.963,
+         1.68
+        ],
+        "thickness_mm": 1.68,
+        "dist_to_sharp_edge_mm": 0.013
+       },
+       {
+        "location": [
+         -39.946,
+         -47.536,
+         1.68
+        ],
+        "thickness_mm": 1.68,
+        "dist_to_sharp_edge_mm": 0.013
+       },
+       {
+        "location": [
+         -37.245,
+         -49.984,
+         1.68
+        ],
+        "thickness_mm": 1.68,
+        "dist_to_sharp_edge_mm": 0.013
+       },
+       {
+        "location": [
+         -37.942,
+         -49.762,
+         1.68
+        ],
+        "thickness_mm": 1.68,
+        "dist_to_sharp_edge_mm": 0.082
+       },
+       {
+        "location": [
+         -37.764,
+         -49.846,
+         1.68
+        ],
+        "thickness_mm": 1.68,
+        "dist_to_sharp_edge_mm": 0.055
+       },
+       {
+        "location": [
+         -37.437,
+         -49.946,
+         1.68
+        ],
+        "thickness_mm": 1.68,
+        "dist_to_sharp_edge_mm": 0.022
+       },
+       {
+        "location": [
+         -39.83,
+         -47.605,
+         1.68
+        ],
+        "thickness_mm": 1.68,
+        "dist_to_sharp_edge_mm": 0.105
+       },
+       {
+        "location": [
+         37.147,
+         -49.994,
+         1.68
+        ],
+        "thickness_mm": 1.68,
+        "dist_to_sharp_edge_mm": 0.002
+       },
+       {
+        "location": [
+         37.245,
+         -49.984,
+         1.68
+        ],
+        "thickness_mm": 1.68,
+        "dist_to_sharp_edge_mm": 0.013
+       },
+       {
+        "location": [
+         37.728,
+         -49.908,
+         1.68
+        ],
+        "thickness_mm": 1.68,
+        "dist_to_sharp_edge_mm": 0.002
+       },
+       {
+        "location": [
+         37.774,
+         -49.888,
+         1.68
+        ],
+        "thickness_mm": 1.68,
+        "dist_to_sharp_edge_mm": 0.016
+       },
+       {
+        "location": [
+         37.529,
+         -49.913,
+         1.68
+        ],
+        "thickness_mm": 1.68,
+        "dist_to_sharp_edge_mm": 0.041
+       },
+       {
+        "location": [
+         38.541,
+         -49.571,
+         1.68
+        ],
+        "thickness_mm": 1.68,
+        "dist_to_sharp_edge_mm": 0.002
+       },
+       {
+        "location": [
+         38.455,
+         -49.617,
+         1.68
+        ],
+        "thickness_mm": 1.68,
+        "dist_to_sharp_edge_mm": 0.013
+       },
+       {
+        "location": [
+         38.823,
+         -49.376,
+         1.68
+        ],
+        "thickness_mm": 1.68,
+        "dist_to_sharp_edge_mm": 0.013
+       },
+       {
+        "location": [
+         38.655,
+         -49.476,
+         1.68
+        ],
+        "thickness_mm": 1.68,
+        "dist_to_sharp_edge_mm": 0.022
+       },
+       {
+        "location": [
+         39.71,
+         -48.282,
+         1.68
+        ],
+        "thickness_mm": 1.68,
+        "dist_to_sharp_edge_mm": 0.002
+       },
+       {
+        "location": [
+         39.965,
+         -47.44,
+         1.68
+        ],
+        "thickness_mm": 1.68,
+        "dist_to_sharp_edge_mm": 0.002
+       },
+       {
+        "location": [
+         39.946,
+         -47.536,
+         1.68
+        ],
+        "thickness_mm": 1.68,
+        "dist_to_sharp_edge_mm": 0.013
+       },
+       {
+        "location": [
+         39.951,
+         -47.437,
+         1.68
+        ],
+        "thickness_mm": 1.68,
+        "dist_to_sharp_edge_mm": 0.017
+       }
+      ]
+     },
+     "suggested_fix": "inspect the listed locations in the slicer preview if the part has knife edges"
+    },
+    {
+     "rule_id": "wall.brep_exact",
+     "category": "WallThickness",
+     "status": "PASS",
+     "message": "exact B-rep wall pairs: 1 found, minimum 1.680 mm (planar)",
+     "method": "EXACT",
+     "severity": "info",
+     "part_id": "mounting_plate",
+     "location": {
+      "point": [
+       -0.0,
+       0.0,
+       1.68
+      ]
+     },
+     "expected_value": ">= 1.50",
+     "actual_value": 1.68,
+     "unit": "mm",
+     "confidence": 1.0,
+     "evidence": {
+      "pairs": [
+       {
+        "kind": "planar",
+        "thickness_mm": 1.68,
+        "location": [
+         -0.0,
+         0.0,
+         1.68
+        ],
+        "area_mm2": 7955.958
+       }
+      ],
+      "scope": "parallel planes and concentric cylinders only; absence of a pair does not mean absence of thin walls"
+     },
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "print.build_volume",
+     "category": "Printability",
+     "status": "WARNING",
+     "message": "fits the nominal print volume (256.0, 256.0, 256.0)",
+     "method": "EXACT",
+     "severity": "mounting_plate",
+     "part_id": "",
+     "location": null,
+     "expected_value": [
+      256.0,
+      256.0,
+      256.0
+     ],
+     "actual_value": [
+      80.0,
+      100.0,
+      1.68
+     ],
+     "unit": "mm",
+     "confidence": 1.0,
+     "evidence": {
+      "nominal_profile": true,
+      "printer": "nominal Bambu Lab P1S envelope (no printer profile supplied)"
+     },
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "print.layers",
+     "category": "Printability",
+     "status": "SKIPPED",
+     "message": "layer-outline printability analysis is part of full validation (quick mode)",
+     "method": "HEURISTIC",
+     "severity": "mounting_plate",
+     "part_id": "",
+     "location": null,
+     "expected_value": null,
+     "actual_value": null,
+     "unit": "",
+     "confidence": 0.5,
+     "evidence": {},
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "review.physical_fit",
+     "category": "ManualReview",
+     "status": "REVIEW",
+     "message": "fit against real hardware, printer behaviour and material are not verified by this software",
+     "method": "MANUAL",
+     "severity": "minor",
+     "part_id": "",
+     "location": null,
+     "expected_value": null,
+     "actual_value": null,
+     "unit": "",
+     "confidence": 0.0,
+     "evidence": {},
+     "suggested_fix": ""
+    }
+   ]
+  }
+ },
+ "events": []
+}

@@ -1,0 +1,122 @@
+{
+  "ok": true,
+  "model": "/home/sihot/AI3D_design/outputs/phase_c/models/l_bracket/l_bracket.stl",
+  "return_code": 0,
+  "time_s": 1207.6634521484375,
+  "filament_g": 4.4145002365112305,
+  "filament_mm": 1456.62,
+  "support_detected": false,
+  "gcode": "/home/sihot/AI3D_design/outputs/phase_c/slices/l_bracket/plate_1.gcode",
+  "threemf": "/home/sihot/AI3D_design/outputs/phase_c/slices/l_bracket/l_bracket.3mf",
+  "result_json": "/home/sihot/AI3D_design/outputs/phase_c/slices/l_bracket/result.json",
+  "log": "/home/sihot/AI3D_design/outputs/phase_c/slices/l_bracket/slice.log",
+  "wall_seconds": 0.34,
+  "slicer_version": "02.08.02.61",
+  "profiles": {
+    "printer": "/home/sihot/printerbot/profiles/generated/machine/Bambu_Lab_P1S_0.4_nozzle.json",
+    "process": "/home/sihot/printerbot/profiles/generated/process/0.20mm_Standard_@BBL_X1C.json",
+    "filament": "/home/sihot/printerbot/profiles/generated/filament/Bambu_PLA_Basic_@BBL_P1S_0.4_nozzle.json"
+  },
+  "errors": [],
+  "warnings": [],
+  "extra": {
+    "build_volume": {
+      "x": [
+        0.0,
+        256.0
+      ],
+      "y": [
+        0.0,
+        256.0
+      ],
+      "height": 250.0,
+      "exclude": [
+        [
+          0.0,
+          0.0,
+          18.0,
+          28.0
+        ]
+      ],
+      "size": [
+        256.0,
+        256.0,
+        250.0
+      ],
+      "nominal_mm": [
+        256.0,
+        256.0,
+        256.0
+      ],
+      "differs_from_nominal": true
+    },
+    "model_size_mm": [
+      40.0,
+      25.0,
+      30.0
+    ],
+    "command": [
+      "/home/sihot/.local/bin/bambu-studio",
+      "--debug",
+      "2",
+      "--datadir",
+      "/home/sihot/AI3D_design/outputs/phase_c/slices/l_bracket/_datadir",
+      "--slice",
+      "0",
+      "--outputdir",
+      "/home/sihot/AI3D_design/outputs/phase_c/slices/l_bracket",
+      "--export-3mf",
+      "l_bracket.3mf",
+      "--load-settings",
+      "/home/sihot/printerbot/profiles/generated/machine/Bambu_Lab_P1S_0.4_nozzle.json;/home/sihot/printerbot/profiles/generated/process/0.20mm_Standard_@BBL_X1C.json",
+      "--load-filaments",
+      "/home/sihot/printerbot/profiles/generated/filament/Bambu_PLA_Basic_@BBL_P1S_0.4_nozzle.json",
+      "/home/sihot/AI3D_design/outputs/phase_c/models/l_bracket/l_bracket.stl"
+    ],
+    "slicer_return_code": 0,
+    "slicer_error_string": "Success.",
+    "layer_height": 0.20000000298023224,
+    "triangle_count_in_result": 1164,
+    "time_text": "20m 7s",
+    "gcode_features": {
+      "Custom": 2,
+      "Inner wall": 185,
+      "Outer wall": 189,
+      "Bottom surface": 1,
+      "Internal solid infill": 48,
+      "Sparse infill": 123,
+      "Floating vertical shell": 14,
+      "Bridge": 2,
+      "Top surface": 3,
+      "Gap infill": 1,
+      "Overhang wall": 6
+    },
+    "effective_settings": {
+      "enable_support": "0",
+      "layer_height": "0.2",
+      "printable_area": [
+        "0x0",
+        "256x0",
+        "256x256",
+        "0x256"
+      ],
+      "printable_height": "250",
+      "bed_exclude_area": [
+        "0x0",
+        "18x0",
+        "18x28",
+        "0x28"
+      ],
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "printer_settings_id": "Bambu Lab P1S 0.4 nozzle",
+      "print_settings_id": "0.20mm Standard @BBL X1C",
+      "filament_settings_id": [
+        "Bambu PLA Basic @BBL P1S 0.4 nozzle"
+      ],
+      "sparse_infill_density": "15%",
+      "wall_loops": "2"
+    }
+  }
+}

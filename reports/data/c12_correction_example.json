@@ -1,0 +1,66 @@
+{
+  "before_overall": "WARNING",
+  "suggestions": [
+    {
+      "issue_id": "wall.min@mounting_plate",
+      "affected_part": "mounting_plate",
+      "affected_feature": "wall thickness",
+      "current_parameter": {
+        "thickness": 1.0
+      },
+      "recommended_parameter": {
+        "thickness": 1.68
+      },
+      "reason": "measured thin region below the 1.5 mm minimum (ASSUMED rule); these parameters are below 1.68 mm",
+      "expected_effect": "raises the traced wall parameters to 1.68 mm = 4 x 0.42 mm line width; re-run validation to confirm",
+      "confidence": 0.7,
+      "requires_user_review": true,
+      "kind": "increase_wall_thickness",
+      "patch": {
+        "thickness": 1.68
+      },
+      "source": {
+        "rule_id": "wall.min",
+        "status": "WARNING",
+        "method": "MEASURED",
+        "message": "1 thin region(s); global minimum 1.000 mm; percentiles P01 1.00 / P05 1.00 / P50 1.00 mm - percentiles do not replace the region list"
+      }
+    }
+  ],
+  "patch": {
+    "template": "mounting_plate",
+    "base_rev": "rev_001",
+    "set": {
+      "thickness": 1.68
+    },
+    "issues": [
+      "wall.min@mounting_plate",
+      "wall.thin_region@mounting_plate",
+      "wall.brep_exact@mounting_plate"
+    ],
+    "schema": "ai_cad.patch/1",
+    "note": ""
+  },
+  "apply_result": {
+    "new_rev": "rev_002",
+    "base_rev": "rev_001",
+    "applied": {
+      "thickness": 1.68
+    },
+    "confirmed_by": "demo-user",
+    "overall": "WARNING",
+    "counts": {
+      "PASS": 14,
+      "WARNING": 5,
+      "FAIL": 0,
+      "REVIEW": 3,
+      "SKIPPED": 1
+    },
+    "readiness": "REVIEW_REQUIRED"
+  },
+  "revisions": [
+    "rev_001",
+    "rev_002"
+  ],
+  "rev_001_unchanged": true
+}

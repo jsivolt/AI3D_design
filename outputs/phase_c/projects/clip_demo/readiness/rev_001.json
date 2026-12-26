@@ -1,0 +1,1438 @@
+{
+ "schema": "ai_cad.readiness/1",
+ "rev": "rev_001",
+ "validation": {
+  "recorded": "2026-12-26T23:06:51+00:00",
+  "fingerprint": {
+   "template": "cable_clip",
+   "parameters_sha256": "a95797105b7911799831cfd1f7156cb0e1634fdd742582e4f9075fd146552cba",
+   "model_files": {
+    "cable_clip.step": "b8adddcf49af90c214f965726e571219a83a44a30ff7532f8c89afc7cecd55d6",
+    "cable_clip.stl": "abb01b9a114cab4f58d2f68273399d218643ba5b8f08361e139efd6e52d0eea9",
+    "design_resolved.json": "5413ecda4cf8757a3f8b1f109c5127d038398fb695332a779aa427ec269019ee"
+   },
+   "print_config_sha256": "1d600340b07b02b5975a2f2da5eafda269f743024ddd6d39ef56e3aa5b15e59d",
+   "print_config_basis": "effective volume from slicer machine profile",
+   "material": null
+  },
+  "overall": "FAIL",
+  "report": {
+   "schema": "ai_cad.validation/2",
+   "tool": "ai_cad 0.1.0",
+   "generated_utc": "2026-12-26T23:06:51+00:00",
+   "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+   "subject": "outputs/phase_c/projects/clip_demo/revisions/rev_001/models",
+   "mode": "full",
+   "overall": "FAIL",
+   "counts": {
+    "PASS": 22,
+    "WARNING": 3,
+    "FAIL": 4,
+    "REVIEW": 4,
+    "SKIPPED": 0
+   },
+   "by_method": {
+    "EXACT": {
+     "PASS": 14
+    },
+    "MANUAL": {
+     "WARNING": 1,
+     "REVIEW": 3
+    },
+    "MEASURED": {
+     "PASS": 3,
+     "FAIL": 4,
+     "WARNING": 1,
+     "REVIEW": 1
+    },
+    "HEURISTIC": {
+     "PASS": 5,
+     "WARNING": 1
+    }
+   },
+   "context": {
+    "printer": "Bambu Lab P1S 0.4 nozzle",
+    "nominal": false,
+    "build_volume": {
+     "x": [
+      0.0,
+      256.0
+     ],
+     "y": [
+      0.0,
+      256.0
+     ],
+     "height": 250.0,
+     "exclude": [
+      [
+       0.0,
+       0.0,
+       18.0,
+       28.0
+      ]
+     ],
+     "size": [
+      256.0,
+      256.0,
+      250.0
+     ],
+     "nominal_mm": [
+      256.0,
+      256.0,
+      256.0
+     ],
+     "differs_from_nominal": true
+    },
+    "process": "0.20mm Standard @BBL X1C",
+    "profile_paths": {
+     "printer": "/home/sihot/printerbot/profiles/generated/machine/Bambu_Lab_P1S_0.4_nozzle.json",
+     "process": "/home/sihot/printerbot/profiles/generated/process/0.20mm_Standard_@BBL_X1C.json",
+     "filament": "/home/sihot/printerbot/profiles/generated/filament/Bambu_PLA_Basic_@BBL_P1S_0.4_nozzle.json"
+    },
+    "rules": {
+     "material": "GENERIC",
+     "calibrated": false,
+     "physical_calibration": "PENDING",
+     "weakest_status": "ASSUMED",
+     "max_conclusion": "advisory only (ASSUMED parameters, not calibrated)",
+     "values": {
+      "nozzle_mm": {
+       "value": 0.4,
+       "status": "ASSUMED",
+       "source": "assumed 0.4 mm default"
+      },
+      "layer_height_mm": {
+       "value": 0.2,
+       "status": "ASSUMED",
+       "source": "process profile / assumption"
+      },
+      "line_width_mm": {
+       "value": 0.42,
+       "status": "ASSUMED",
+       "source": "slicer process profile line_width"
+      },
+      "min_wall_mm": {
+       "value": 0.84,
+       "status": "ASSUMED",
+       "source": "assumed: two perimeters"
+      },
+      "min_feature_mm": {
+       "value": 0.84,
+       "status": "ASSUMED",
+       "source": "assumed: two line widths"
+      },
+      "sliding_gap_mm": {
+       "value": 0.3,
+       "status": "ASSUMED",
+       "source": "assumed generic sliding fit"
+      },
+      "press_gap_mm": {
+       "value": 0.15,
+       "status": "ASSUMED",
+       "source": "assumed generic press fit"
+      },
+      "screw_hole_comp_mm": {
+       "value": 0.2,
+       "status": "ASSUMED",
+       "source": "assumed generic clearance addition"
+      },
+      "xy_dev_mm": {
+       "value": 0.2,
+       "status": "ASSUMED",
+       "source": "built-in generic FDM rule of thumb (software test, not calibrated)"
+      },
+      "z_dev_mm": {
+       "value": 0.2,
+       "status": "ASSUMED",
+       "source": "assumed: one layer height"
+      },
+      "bridge_max_mm": {
+       "value": 20.0,
+       "status": "ASSUMED",
+       "source": "built-in generic FDM rule of thumb (software test, not calibrated)"
+      },
+      "overhang_deg": {
+       "value": 45.0,
+       "status": "ASSUMED",
+       "source": "built-in generic FDM rule of thumb (software test, not calibrated)"
+      }
+     }
+    },
+    "note": "effective volume from slicer machine profile"
+   },
+   "timings_s": {
+    "brep": 0.0083,
+    "mesh": 0.0106,
+    "thickness": 2.1367,
+    "printability": 0.2453,
+    "total": 2.4279
+   },
+   "status_definitions": {
+    "PASS": "check executed, criterion met (never granted to MANUAL rules)",
+    "WARNING": "criterion marginal, or a heuristic indicates a probable problem",
+    "FAIL": "criterion violated (blocks use)",
+    "REVIEW": "cannot be decided automatically; human review required",
+    "SKIPPED": "not applicable / prerequisite missing"
+   },
+   "method_definitions": {
+    "EXACT": "B-rep / topology / arithmetic - exact up to kernel tolerance",
+    "MEASURED": "sampled numeric measurement on a tessellation or on layer outlines (resolution-limited)",
+    "SLICER_DERIVED": "taken from real offline slicer output (G-code/3MF/log)",
+    "HEURISTIC": "prediction by rule of thumb; may over- or under-report; confidence capped at 0.7",
+    "MANUAL": "cannot be decided automatically; never PASS"
+   },
+   "artifacts": {},
+   "extra": {},
+   "findings": [
+    {
+     "rule_id": "ctx.printer_profile",
+     "category": "Printability",
+     "status": "PASS",
+     "message": "effective build volume from slicer machine profile 'Bambu Lab P1S 0.4 nozzle': (256.0, 256.0, 250.0) mm, exclusion zones [(0.0, 0.0, 18.0, 28.0)]",
+     "method": "EXACT",
+     "severity": "info",
+     "part_id": "",
+     "location": null,
+     "expected_value": null,
+     "actual_value": [
+      256.0,
+      256.0,
+      250.0
+     ],
+     "unit": "mm",
+     "confidence": 1.0,
+     "evidence": {
+      "printer": "Bambu Lab P1S 0.4 nozzle",
+      "nominal": false,
+      "build_volume": {
+       "x": [
+        0.0,
+        256.0
+       ],
+       "y": [
+        0.0,
+        256.0
+       ],
+       "height": 250.0,
+       "exclude": [
+        [
+         0.0,
+         0.0,
+         18.0,
+         28.0
+        ]
+       ],
+       "size": [
+        256.0,
+        256.0,
+        250.0
+       ],
+       "nominal_mm": [
+        256.0,
+        256.0,
+        256.0
+       ],
+       "differs_from_nominal": true
+      },
+      "process": "0.20mm Standard @BBL X1C",
+      "profile_paths": {
+       "printer": "/home/sihot/printerbot/profiles/generated/machine/Bambu_Lab_P1S_0.4_nozzle.json",
+       "process": "/home/sihot/printerbot/profiles/generated/process/0.20mm_Standard_@BBL_X1C.json",
+       "filament": "/home/sihot/printerbot/profiles/generated/filament/Bambu_PLA_Basic_@BBL_P1S_0.4_nozzle.json"
+      },
+      "rules": {
+       "material": "GENERIC",
+       "calibrated": false,
+       "physical_calibration": "PENDING",
+       "weakest_status": "ASSUMED",
+       "max_conclusion": "advisory only (ASSUMED parameters, not calibrated)",
+       "values": {
+        "nozzle_mm": {
+         "value": 0.4,
+         "status": "ASSUMED",
+         "source": "assumed 0.4 mm default"
+        },
+        "layer_height_mm": {
+         "value": 0.2,
+         "status": "ASSUMED",
+         "source": "process profile / assumption"
+        },
+        "line_width_mm": {
+         "value": 0.42,
+         "status": "ASSUMED",
+         "source": "slicer process profile line_width"
+        },
+        "min_wall_mm": {
+         "value": 0.84,
+         "status": "ASSUMED",
+         "source": "assumed: two perimeters"
+        },
+        "min_feature_mm": {
+         "value": 0.84,
+         "status": "ASSUMED",
+         "source": "assumed: two line widths"
+        },
+        "sliding_gap_mm": {
+         "value": 0.3,
+         "status": "ASSUMED",
+         "source": "assumed generic sliding fit"
+        },
+        "press_gap_mm": {
+         "value": 0.15,
+         "status": "ASSUMED",
+         "source": "assumed generic press fit"
+        },
+        "screw_hole_comp_mm": {
+         "value": 0.2,
+         "status": "ASSUMED",
+         "source": "assumed generic clearance addition"
+        },
+        "xy_dev_mm": {
+         "value": 0.2,
+         "status": "ASSUMED",
+         "source": "built-in generic FDM rule of thumb (software test, not calibrated)"
+        },
+        "z_dev_mm": {
+         "value": 0.2,
+         "status": "ASSUMED",
+         "source": "assumed: one layer height"
+        },
+        "bridge_max_mm": {
+         "value": 20.0,
+         "status": "ASSUMED",
+         "source": "built-in generic FDM rule of thumb (software test, not calibrated)"
+        },
+        "overhang_deg": {
+         "value": 45.0,
+         "status": "ASSUMED",
+         "source": "built-in generic FDM rule of thumb (software test, not calibrated)"
+        }
+       }
+      },
+      "note": "effective volume from slicer machine profile"
+     },
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "ctx.material_rules",
+     "category": "Material",
+     "status": "WARNING",
+     "message": "material rules for GENERIC rest on ASSUMED data (advisory only (ASSUMED parameters, not calibrated)); 12/12 rules are ASSUMED or VENDOR_RECOMMENDED. Results are not VERIFIED manufacturing conclusions.",
+     "method": "MANUAL",
+     "severity": "major",
+     "part_id": "",
+     "location": null,
+     "expected_value": "VERIFIED",
+     "actual_value": "ASSUMED",
+     "unit": "",
+     "confidence": 0.0,
+     "evidence": {
+      "material": "GENERIC",
+      "calibrated": false,
+      "physical_calibration": "PENDING",
+      "weakest_status": "ASSUMED",
+      "max_conclusion": "advisory only (ASSUMED parameters, not calibrated)",
+      "values": {
+       "nozzle_mm": {
+        "value": 0.4,
+        "status": "ASSUMED",
+        "source": "assumed 0.4 mm default"
+       },
+       "layer_height_mm": {
+        "value": 0.2,
+        "status": "ASSUMED",
+        "source": "process profile / assumption"
+       },
+       "line_width_mm": {
+        "value": 0.42,
+        "status": "ASSUMED",
+        "source": "slicer process profile line_width"
+       },
+       "min_wall_mm": {
+        "value": 0.84,
+        "status": "ASSUMED",
+        "source": "assumed: two perimeters"
+       },
+       "min_feature_mm": {
+        "value": 0.84,
+        "status": "ASSUMED",
+        "source": "assumed: two line widths"
+       },
+       "sliding_gap_mm": {
+        "value": 0.3,
+        "status": "ASSUMED",
+        "source": "assumed generic sliding fit"
+       },
+       "press_gap_mm": {
+        "value": 0.15,
+        "status": "ASSUMED",
+        "source": "assumed generic press fit"
+       },
+       "screw_hole_comp_mm": {
+        "value": 0.2,
+        "status": "ASSUMED",
+        "source": "assumed generic clearance addition"
+       },
+       "xy_dev_mm": {
+        "value": 0.2,
+        "status": "ASSUMED",
+        "source": "built-in generic FDM rule of thumb (software test, not calibrated)"
+       },
+       "z_dev_mm": {
+        "value": 0.2,
+        "status": "ASSUMED",
+        "source": "assumed: one layer height"
+       },
+       "bridge_max_mm": {
+        "value": 20.0,
+        "status": "ASSUMED",
+        "source": "built-in generic FDM rule of thumb (software test, not calibrated)"
+       },
+       "overhang_deg": {
+        "value": 45.0,
+        "status": "ASSUMED",
+        "source": "built-in generic FDM rule of thumb (software test, not calibrated)"
+       }
+      },
+      "statement": {
+       "material": "GENERIC",
+       "weakest_status": "ASSUMED",
+       "max_conclusion": "advisory only (ASSUMED parameters, not calibrated)",
+       "physical_calibration": "PENDING",
+       "verified_conclusion_allowed": false
+      }
+     },
+     "suggested_fix": "print the calibration models, measure, and import the results (materials import)"
+    },
+    {
+     "rule_id": "material.physical_calibration",
+     "category": "Material",
+     "status": "REVIEW",
+     "message": "physical calibration for GENERIC is PENDING: no real print/measurement data imported; clearances, hole compensation and wall limits are software assumptions",
+     "method": "MANUAL",
+     "severity": "minor",
+     "part_id": "",
+     "location": null,
+     "expected_value": "DONE",
+     "actual_value": "PENDING",
+     "unit": "",
+     "confidence": 0.0,
+     "evidence": {
+      "material": "GENERIC",
+      "weakest_status": "ASSUMED",
+      "max_conclusion": "advisory only (ASSUMED parameters, not calibrated)",
+      "physical_calibration": "PENDING",
+      "verified_conclusion_allowed": false
+     },
+     "suggested_fix": "print the Phase A6 tolerance set, fill the record sheet, run `materials import`"
+    },
+    {
+     "rule_id": "brep_valid",
+     "category": "Geometry",
+     "status": "PASS",
+     "message": "OCC BRepCheck_Analyzer valid",
+     "method": "EXACT",
+     "severity": "info",
+     "part_id": "cable_clip",
+     "location": null,
+     "expected_value": null,
+     "actual_value": true,
+     "unit": "",
+     "confidence": 1.0,
+     "evidence": {},
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "solid_count",
+     "category": "Geometry",
+     "status": "PASS",
+     "message": "1 solid(s)",
+     "method": "EXACT",
+     "severity": "info",
+     "part_id": "cable_clip",
+     "location": null,
+     "expected_value": null,
+     "actual_value": 1,
+     "unit": "",
+     "confidence": 1.0,
+     "evidence": {},
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "bbox",
+     "category": "Geometry",
+     "status": "PASS",
+     "message": "bbox 30.000 x 8.000 x 11.033 mm",
+     "method": "EXACT",
+     "severity": "info",
+     "part_id": "cable_clip",
+     "location": null,
+     "expected_value": null,
+     "actual_value": null,
+     "unit": "",
+     "confidence": 1.0,
+     "evidence": {
+      "legacy_value": {
+       "min": [
+        -15.0,
+        -4.0,
+        0.0
+       ],
+       "max": [
+        15.0,
+        4.0,
+        11.033300132670295
+       ],
+       "dims": [
+        30.0,
+        8.0,
+        11.033300132670295
+       ]
+      }
+     },
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "volume",
+     "category": "Geometry",
+     "status": "PASS",
+     "message": "volume 802.537 mm^3",
+     "method": "EXACT",
+     "severity": "info",
+     "part_id": "cable_clip",
+     "location": null,
+     "expected_value": null,
+     "actual_value": 802.5365022698445,
+     "unit": "",
+     "confidence": 1.0,
+     "evidence": {},
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "internal_voids",
+     "category": "Geometry",
+     "status": "PASS",
+     "message": "no enclosed internal voids",
+     "method": "EXACT",
+     "severity": "info",
+     "part_id": "cable_clip",
+     "location": null,
+     "expected_value": null,
+     "actual_value": 0,
+     "unit": "",
+     "confidence": 1.0,
+     "evidence": {},
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "mesh_size",
+     "category": "Mesh",
+     "status": "PASS",
+     "message": "1776 faces, 886 vertices",
+     "method": "EXACT",
+     "severity": "info",
+     "part_id": "cable_clip",
+     "location": null,
+     "expected_value": null,
+     "actual_value": 1776,
+     "unit": "",
+     "confidence": 1.0,
+     "evidence": {},
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "watertight",
+     "category": "Mesh",
+     "status": "PASS",
+     "message": "is_watertight=True; open (boundary) edges=0",
+     "method": "EXACT",
+     "severity": "info",
+     "part_id": "cable_clip",
+     "location": null,
+     "expected_value": null,
+     "actual_value": 0,
+     "unit": "",
+     "confidence": 1.0,
+     "evidence": {},
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "edge_manifold",
+     "category": "Mesh",
+     "status": "PASS",
+     "message": "edges shared by >2 faces: 0; by 1 face: 0",
+     "method": "EXACT",
+     "severity": "info",
+     "part_id": "cable_clip",
+     "location": null,
+     "expected_value": null,
+     "actual_value": null,
+     "unit": "",
+     "confidence": 1.0,
+     "evidence": {
+      "legacy_value": {
+       "nonmanifold": 0,
+       "boundary": 0
+      }
+     },
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "degenerate_faces",
+     "category": "Mesh",
+     "status": "PASS",
+     "message": "0 zero-area faces",
+     "method": "EXACT",
+     "severity": "info",
+     "part_id": "cable_clip",
+     "location": null,
+     "expected_value": null,
+     "actual_value": 0,
+     "unit": "",
+     "confidence": 1.0,
+     "evidence": {},
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "normal_consistency",
+     "category": "Mesh",
+     "status": "PASS",
+     "message": "winding consistent=True; signed volume 802.467 (outward normals)",
+     "method": "EXACT",
+     "severity": "info",
+     "part_id": "cable_clip",
+     "location": null,
+     "expected_value": null,
+     "actual_value": true,
+     "unit": "",
+     "confidence": 1.0,
+     "evidence": {},
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "connected_components",
+     "category": "Mesh",
+     "status": "PASS",
+     "message": "1 connected component(s)",
+     "method": "EXACT",
+     "severity": "info",
+     "part_id": "cable_clip",
+     "location": null,
+     "expected_value": null,
+     "actual_value": 1,
+     "unit": "",
+     "confidence": 1.0,
+     "evidence": {},
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "mesh_bbox",
+     "category": "Mesh",
+     "status": "PASS",
+     "message": "mesh bbox 30.000 x 8.000 x 11.033 mm; max deviation from B-rep 0.0000 mm",
+     "method": "MEASURED",
+     "severity": "info",
+     "part_id": "cable_clip",
+     "location": null,
+     "expected_value": null,
+     "actual_value": null,
+     "unit": "",
+     "confidence": 0.85,
+     "evidence": {
+      "legacy_value": [
+       30.0,
+       8.0,
+       11.033300399780273
+      ]
+     },
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "mesh_volume",
+     "category": "Mesh",
+     "status": "PASS",
+     "message": "mesh volume 802.467 mm^3; tessellation error vs B-rep 0.0087 % (B-rep 802.537)",
+     "method": "MEASURED",
+     "severity": "info",
+     "part_id": "cable_clip",
+     "location": null,
+     "expected_value": null,
+     "actual_value": 802.4668389249115,
+     "unit": "",
+     "confidence": 0.85,
+     "evidence": {},
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "wall.min",
+     "category": "WallThickness",
+     "status": "FAIL",
+     "message": "4 thin region(s); global minimum 0.011 mm; percentiles P01 0.60 / P05 1.60 / P50 2.50 mm - percentiles do not replace the region list",
+     "method": "MEASURED",
+     "severity": "critical",
+     "part_id": "cable_clip",
+     "location": null,
+     "expected_value": ">= 0.84",
+     "actual_value": 0.0113,
+     "unit": "mm",
+     "confidence": 0.85,
+     "evidence": {
+      "samples": 8265,
+      "spacing_mm": 0.4,
+      "limitations": [
+       "mesh sampling: 8265 points, ~0.40 mm spacing; every face centroid is sampled, random points fill the rest. A feature narrower than the spacing that lies inside one large triangle is not guaranteed to be hit.",
+       "thickness = first-hit distance along the inward surface normal; for sloped (wedge) walls this is longer than the perpendicular distance between the faces (over-estimate by 1/cos of the slope).",
+       "hits with surface alignment cos < 0.3 are treated as grazing and excluded (60 samples).",
+       "thin candidates within 0.12 mm of an edge sharper than 35 deg need confirmation by neighbours; unconfirmed ones are reported as REVIEW, not counted.",
+       "B-rep exact pairing covers parallel planar pairs and concentric cylinders only."
+      ],
+      "rule_source": {
+       "value": 0.84,
+       "status": "ASSUMED",
+       "source": "assumed: two perimeters"
+      },
+      "summary": {
+       "n_samples": 8265,
+       "n_valid": 8205,
+       "n_no_hit": 0,
+       "n_grazing": 60,
+       "n_edge_unconfirmed": 36,
+       "spacing_mm": 0.4,
+       "limit_mm": 0.84,
+       "min_mm": 0.011337647779877235,
+       "mean_mm": 3.9194054057532113,
+       "p01_mm": 0.6021033975294856,
+       "p05_mm": 1.5990534339259097,
+       "p50_mm": 2.5,
+       "brep_min_mm": 1.6
+      }
+     },
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "wall.thin_region",
+     "category": "WallThickness",
+     "status": "FAIL",
+     "message": "thin sharp edge or knife edge #1: min 0.011 mm (< 0.84 mm), ~4.3 mm^2 around (-2.3, -0.5, 11.0)",
+     "method": "MEASURED",
+     "severity": "critical",
+     "part_id": "cable_clip",
+     "location": {
+      "centroid": [
+       -2.298,
+       -0.476,
+       10.96
+      ],
+      "bbox_min": [
+       -2.42,
+       -3.83,
+       10.835
+      ],
+      "bbox_max": [
+       -2.25,
+       3.965,
+       11.027
+      ],
+      "region_id": 1
+     },
+     "expected_value": ">= 0.84",
+     "actual_value": 0.0113,
+     "unit": "mm",
+     "confidence": 0.85,
+     "evidence": {
+      "kind": "sharp_edge_or_knife_edge",
+      "samples": 27,
+      "mean_mm": 0.1746
+     },
+     "suggested_fix": "increase local wall to >= 0.84 mm (preferably a multiple of the 0.42 mm line width)"
+    },
+    {
+     "rule_id": "wall.thin_region",
+     "category": "WallThickness",
+     "status": "FAIL",
+     "message": "thin sharp edge or knife edge #2: min 0.011 mm (< 0.84 mm), ~11.5 mm^2 around (2.4, -0.1, 10.8)",
+     "method": "MEASURED",
+     "severity": "critical",
+     "part_id": "cable_clip",
+     "location": {
+      "centroid": [
+       2.369,
+       -0.122,
+       10.779
+      ],
+      "bbox_min": [
+       2.25,
+       -3.79,
+       10.344
+      ],
+      "bbox_max": [
+       2.8,
+       3.844,
+       11.03
+      ],
+      "region_id": 2
+     },
+     "expected_value": ">= 0.84",
+     "actual_value": 0.0114,
+     "unit": "mm",
+     "confidence": 0.85,
+     "evidence": {
+      "kind": "sharp_edge_or_knife_edge",
+      "samples": 72,
+      "mean_mm": 0.4983
+     },
+     "suggested_fix": "increase local wall to >= 0.84 mm (preferably a multiple of the 0.42 mm line width)"
+    },
+    {
+     "rule_id": "wall.thin_region",
+     "category": "WallThickness",
+     "status": "FAIL",
+     "message": "thin planar wall #3: min 0.129 mm (< 0.84 mm), ~0.2 mm^2 around (2.2, 3.9, 11.0)",
+     "method": "MEASURED",
+     "severity": "critical",
+     "part_id": "cable_clip",
+     "location": {
+      "centroid": [
+       2.25,
+       3.94,
+       10.96
+      ],
+      "bbox_min": [
+       2.25,
+       3.94,
+       10.96
+      ],
+      "bbox_max": [
+       2.25,
+       3.94,
+       10.96
+      ],
+      "region_id": 3
+     },
+     "expected_value": ">= 0.84",
+     "actual_value": 0.1294,
+     "unit": "mm",
+     "confidence": 0.85,
+     "evidence": {
+      "kind": "planar_wall",
+      "samples": 1,
+      "mean_mm": 0.1294
+     },
+     "suggested_fix": "increase local wall to >= 0.84 mm (preferably a multiple of the 0.42 mm line width)"
+    },
+    {
+     "rule_id": "wall.thin_region",
+     "category": "WallThickness",
+     "status": "WARNING",
+     "message": "thin sharp edge or knife edge #4: min 0.447 mm (< 0.84 mm), ~5.3 mm^2 around (-2.5, 0.2, 10.8)",
+     "method": "MEASURED",
+     "severity": "major",
+     "part_id": "cable_clip",
+     "location": {
+      "centroid": [
+       -2.504,
+       0.233,
+       10.764
+      ],
+      "bbox_min": [
+       -2.802,
+       -3.825,
+       10.471
+      ],
+      "bbox_max": [
+       -2.25,
+       3.607,
+       10.894
+      ],
+      "region_id": 4
+     },
+     "expected_value": ">= 0.84",
+     "actual_value": 0.4468,
+     "unit": "mm",
+     "confidence": 0.85,
+     "evidence": {
+      "kind": "sharp_edge_or_knife_edge",
+      "samples": 33,
+      "mean_mm": 0.6399
+     },
+     "suggested_fix": "increase local wall to >= 0.84 mm (preferably a multiple of the 0.42 mm line width)"
+    },
+    {
+     "rule_id": "wall.unconfirmed_samples",
+     "category": "WallThickness",
+     "status": "REVIEW",
+     "message": "36 thin sample(s) next to sharp edges were not confirmed by neighbouring samples (likely sampling artefacts); listed in evidence",
+     "method": "MEASURED",
+     "severity": "minor",
+     "part_id": "cable_clip",
+     "location": null,
+     "expected_value": null,
+     "actual_value": null,
+     "unit": "",
+     "confidence": 0.4,
+     "evidence": {
+      "samples": [
+       {
+        "location": [
+         -2.782,
+         -1.333,
+         10.699
+        ],
+        "thickness_mm": 0.9185,
+        "dist_to_sharp_edge_mm": 0.65
+       },
+       {
+        "location": [
+         -2.25,
+         1.333,
+         10.374
+        ],
+        "thickness_mm": 0.9342,
+        "dist_to_sharp_edge_mm": 0.68
+       },
+       {
+        "location": [
+         2.782,
+         -1.333,
+         10.699
+        ],
+        "thickness_mm": 0.9185,
+        "dist_to_sharp_edge_mm": 0.65
+       },
+       {
+        "location": [
+         -2.25,
+         -1.645,
+         10.381
+        ],
+        "thickness_mm": 0.9261,
+        "dist_to_sharp_edge_mm": 0.668
+       },
+       {
+        "location": [
+         -2.776,
+         -1.05,
+         10.703
+        ],
+        "thickness_mm": 0.9086,
+        "dist_to_sharp_edge_mm": 0.623
+       },
+       {
+        "location": [
+         2.899,
+         1.146,
+         10.612
+        ],
+        "thickness_mm": 1.0481,
+        "dist_to_sharp_edge_mm": 0.787
+       },
+       {
+        "location": [
+         -2.511,
+         -3.972,
+         10.88
+        ],
+        "thickness_mm": 0.4859,
+        "dist_to_sharp_edge_mm": 0.03
+       },
+       {
+        "location": [
+         -2.872,
+         -2.411,
+         10.633
+        ],
+        "thickness_mm": 1.0048,
+        "dist_to_sharp_edge_mm": 0.745
+       },
+       {
+        "location": [
+         2.475,
+         -3.946,
+         10.904
+        ],
+        "thickness_mm": 0.4186,
+        "dist_to_sharp_edge_mm": 0.059
+       },
+       {
+        "location": [
+         2.25,
+         3.006,
+         10.392
+        ],
+        "thickness_mm": 0.9133,
+        "dist_to_sharp_edge_mm": 0.641
+       },
+       {
+        "location": [
+         -2.888,
+         -2.948,
+         10.62
+        ],
+        "thickness_mm": 1.031,
+        "dist_to_sharp_edge_mm": 0.762
+       },
+       {
+        "location": [
+         2.845,
+         -2.434,
+         10.654
+        ],
+        "thickness_mm": 1.0278,
+        "dist_to_sharp_edge_mm": 0.709
+       },
+       {
+        "location": [
+         -2.81,
+         0.425,
+         10.679
+        ],
+        "thickness_mm": 0.967,
+        "dist_to_sharp_edge_mm": 0.667
+       },
+       {
+        "location": [
+         2.81,
+         3.546,
+         10.679
+        ],
+        "thickness_mm": 0.9669,
+        "dist_to_sharp_edge_mm": 0.454
+       },
+       {
+        "location": [
+         2.897,
+         -3.276,
+         10.613
+        ],
+        "thickness_mm": 1.0449,
+        "dist_to_sharp_edge_mm": 0.724
+       },
+       {
+        "location": [
+         2.25,
+         1.778,
+         10.399
+        ],
+        "thickness_mm": 0.9056,
+        "dist_to_sharp_edge_mm": 0.672
+       },
+       {
+        "location": [
+         -2.756,
+         2.88,
+         10.717
+        ],
+        "thickness_mm": 0.8731,
+        "dist_to_sharp_edge_mm": 0.608
+       },
+       {
+        "location": [
+         -2.874,
+         -2.372,
+         10.631
+        ],
+        "thickness_mm": 1.0075,
+        "dist_to_sharp_edge_mm": 0.753
+       },
+       {
+        "location": [
+         2.25,
+         0.258,
+         10.274
+        ],
+        "thickness_mm": 1.0396,
+        "dist_to_sharp_edge_mm": 0.796
+       },
+       {
+        "location": [
+         2.25,
+         -3.397,
+         10.316
+        ],
+        "thickness_mm": 0.9969,
+        "dist_to_sharp_edge_mm": 0.606
+       },
+       {
+        "location": [
+         2.864,
+         -0.299,
+         10.639
+        ],
+        "thickness_mm": 0.9924,
+        "dist_to_sharp_edge_mm": 0.757
+       },
+       {
+        "location": [
+         2.831,
+         2.496,
+         10.664
+        ],
+        "thickness_mm": 1.003,
+        "dist_to_sharp_edge_mm": 0.688
+       },
+       {
+        "location": [
+         2.25,
+         1.77,
+         10.331
+        ],
+        "thickness_mm": 0.9809,
+        "dist_to_sharp_edge_mm": 0.739
+       },
+       {
+        "location": [
+         -2.25,
+         0.81,
+         10.303
+        ],
+        "thickness_mm": 1.01,
+        "dist_to_sharp_edge_mm": 0.755
+       },
+       {
+        "location": [
+         -2.25,
+         3.913,
+         10.594
+        ],
+        "thickness_mm": 0.6704,
+        "dist_to_sharp_edge_mm": 0.104
+       }
+      ]
+     },
+     "suggested_fix": "inspect the listed locations in the slicer preview if the part has knife edges"
+    },
+    {
+     "rule_id": "wall.brep_exact",
+     "category": "WallThickness",
+     "status": "PASS",
+     "message": "exact B-rep wall pairs: 4 found, minimum 1.600 mm (cylindrical)",
+     "method": "EXACT",
+     "severity": "info",
+     "part_id": "cable_clip",
+     "location": {
+      "point": [
+       -3.818,
+       -0.0,
+       6.697
+      ]
+     },
+     "expected_value": ">= 0.84",
+     "actual_value": 1.6,
+     "unit": "mm",
+     "confidence": 1.0,
+     "evidence": {
+      "pairs": [
+       {
+        "kind": "planar",
+        "thickness_mm": 2.5,
+        "location": [
+         -8.319,
+         0.0,
+         2.5
+        ],
+        "area_mm2": 95.658
+       },
+       {
+        "kind": "planar",
+        "thickness_mm": 2.5,
+        "location": [
+         0.0,
+         -0.0,
+         0.0
+        ],
+        "area_mm2": 95.658
+       },
+       {
+        "kind": "cylindrical",
+        "thickness_mm": 1.6,
+        "r_outer": 4.75,
+        "r_inner": 3.15,
+        "location": [
+         -3.818,
+         -0.0,
+         6.697
+        ],
+        "area_mm2": 84.922
+       },
+       {
+        "kind": "cylindrical",
+        "thickness_mm": 1.6,
+        "r_outer": 4.75,
+        "r_inner": 3.15,
+        "location": [
+         3.818,
+         0.0,
+         6.697
+        ],
+        "area_mm2": 84.922
+       }
+      ],
+      "scope": "parallel planes and concentric cylinders only; absence of a pair does not mean absence of thin walls"
+     },
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "print.build_volume",
+     "category": "Printability",
+     "status": "PASS",
+     "message": "fits the effective print volume 256x256x250 mm (exclusion zones respected)",
+     "method": "EXACT",
+     "severity": "cable_clip",
+     "part_id": "",
+     "location": null,
+     "expected_value": [
+      256.0,
+      256.0,
+      250.0
+     ],
+     "actual_value": [
+      30.0,
+      8.0,
+      11.03
+     ],
+     "unit": "mm",
+     "confidence": 1.0,
+     "evidence": {
+      "extents_mm": [
+       30.0,
+       8.0,
+       11.033
+      ],
+      "effective_volume": {
+       "x": [
+        0.0,
+        256.0
+       ],
+       "y": [
+        0.0,
+        256.0
+       ],
+       "height": 250.0,
+       "exclude": [
+        [
+         0.0,
+         0.0,
+         18.0,
+         28.0
+        ]
+       ],
+       "size": [
+        256.0,
+        256.0,
+        250.0
+       ],
+       "nominal_mm": [
+        256.0,
+        256.0,
+        256.0
+       ],
+       "differs_from_nominal": true
+      },
+      "printer": "Bambu Lab P1S 0.4 nozzle",
+      "nominal_profile": false,
+      "notes": []
+     },
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "print.first_layer",
+     "category": "Printability",
+     "status": "PASS",
+     "message": "first-layer footprint 221.8 mm^2 (92% of plan box)",
+     "method": "MEASURED",
+     "severity": "cable_clip",
+     "part_id": "",
+     "location": null,
+     "expected_value": null,
+     "actual_value": 221.85,
+     "unit": "mm^2",
+     "confidence": 0.85,
+     "evidence": {
+      "orientation": "as modelled"
+     },
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "print.unsupported_island",
+     "category": "Printability",
+     "status": "PASS",
+     "message": "no unsupported island found in layer outlines",
+     "method": "HEURISTIC",
+     "severity": "cable_clip",
+     "part_id": "",
+     "location": null,
+     "expected_value": null,
+     "actual_value": null,
+     "unit": "",
+     "confidence": 0.5,
+     "evidence": {
+      "layers": 56
+     },
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "print.overhang",
+     "category": "Printability",
+     "status": "PASS",
+     "message": "no overhang beyond the 45 deg rule in this orientation (layer outlines)",
+     "method": "HEURISTIC",
+     "severity": "cable_clip",
+     "part_id": "",
+     "location": null,
+     "expected_value": null,
+     "actual_value": null,
+     "unit": "",
+     "confidence": 0.5,
+     "evidence": {
+      "layers": 56
+     },
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "print.support_risk",
+     "category": "Printability",
+     "status": "PASS",
+     "message": "support risk NONE by layer-outline prediction (the slicer may still add support)",
+     "method": "HEURISTIC",
+     "severity": "cable_clip",
+     "part_id": "",
+     "location": null,
+     "expected_value": null,
+     "actual_value": null,
+     "unit": "",
+     "confidence": 0.5,
+     "evidence": {
+      "rating": "NONE"
+     },
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "print.thin_feature",
+     "category": "Printability",
+     "status": "WARNING",
+     "message": "2 thin feature region(s) in layer outlines (first at z=10.50 mm, (-2.6, -0.0)); limit 0.84 mm",
+     "method": "HEURISTIC",
+     "severity": "cable_clip",
+     "part_id": "",
+     "location": {
+      "z_mm": 10.5,
+      "xy_mm": [
+       -2.64,
+       -0.0
+      ]
+     },
+     "expected_value": ">= 0.84",
+     "actual_value": null,
+     "unit": "mm",
+     "confidence": 0.5,
+     "evidence": {
+      "regions": [
+       {
+        "kind": "thin_feature",
+        "z_mm": 10.5,
+        "xy_mm": [
+         -2.64,
+         -0.0
+        ],
+        "area_mm2": 6.315,
+        "layer": 52,
+        "limit_mm": 0.84
+       },
+       {
+        "kind": "thin_feature",
+        "z_mm": 10.5,
+        "xy_mm": [
+         2.64,
+         0.0
+        ],
+        "area_mm2": 6.315,
+        "layer": 52,
+        "limit_mm": 0.84
+       }
+      ],
+      "rule": {
+       "value": 0.84,
+       "status": "ASSUMED",
+       "source": "assumed: two line widths"
+      },
+      "basis": "morphological opening/closing of layer outlines at sampled layers"
+     },
+     "suggested_fix": "thicken the feature to >= two line widths"
+    },
+    {
+     "rule_id": "print.narrow_gap",
+     "category": "Printability",
+     "status": "PASS",
+     "message": "no narrow gap detected in sampled layer outlines (sampled, not exhaustive)",
+     "method": "HEURISTIC",
+     "severity": "cable_clip",
+     "part_id": "",
+     "location": null,
+     "expected_value": null,
+     "actual_value": null,
+     "unit": "",
+     "confidence": 0.5,
+     "evidence": {
+      "limit_mm": 0.42
+     },
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "print.slender",
+     "category": "Printability",
+     "status": "PASS",
+     "message": "no tall slender column detected",
+     "method": "HEURISTIC",
+     "severity": "cable_clip",
+     "part_id": "",
+     "location": null,
+     "expected_value": null,
+     "actual_value": null,
+     "unit": "",
+     "confidence": 0.5,
+     "evidence": {},
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "print.real_print_quality",
+     "category": "Printability",
+     "status": "REVIEW",
+     "message": "predicted from CAD geometry only; actual support, bridging, adhesion and quality require slicer preview or a physical test print",
+     "method": "MANUAL",
+     "severity": "cable_clip",
+     "part_id": "",
+     "location": null,
+     "expected_value": null,
+     "actual_value": null,
+     "unit": "",
+     "confidence": 0.0,
+     "evidence": {
+      "limitations": [
+       "layer-outline comparison is a prediction: the slicer's support, bridge and overhang algorithms (incl. tree support) are not reproduced",
+       "unsupported test: a layer may overhang the layer below by up to 0.20 mm (45 deg rule, ASSUMED); support volume = vertical projection (upper bound for linear support)",
+       "bridges are classified by outline contact on >= 2 sides; span is the largest distance between the anchored outline edges (short side of the minimum rotated rectangle when the anchors are adjacent)"
+      ]
+     },
+     "suggested_fix": ""
+    },
+    {
+     "rule_id": "review.physical_fit",
+     "category": "ManualReview",
+     "status": "REVIEW",
+     "message": "fit against real hardware, printer behaviour and material are not verified by this software",
+     "method": "MANUAL",
+     "severity": "minor",
+     "part_id": "",
+     "location": null,
+     "expected_value": null,
+     "actual_value": null,
+     "unit": "",
+     "confidence": 0.0,
+     "evidence": {},
+     "suggested_fix": ""
+    }
+   ]
+  }
+ },
+ "events": []
+}

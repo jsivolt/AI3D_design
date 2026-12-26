@@ -1,0 +1,3 @@
+run=1 rc=0 wall_s=212.515249878 max_rss_kib=1323484 summary=310 passed in 210.18s (0:03:30)
+run=2 rc=0 wall_s=210.383273434 max_rss_kib=1331376 summary=310 passed in 208.04s (0:03:28)
+run=3 rc=0 wall_s=218.513390847 max_rss_kib=1331660 summary=310 passed in 216.19s (0:03:36)

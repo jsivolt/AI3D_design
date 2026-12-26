@@ -1,0 +1,17 @@
+........................................................................ [ 23%]
+........................................................................ [ 46%]
+........................................................................ [ 69%]
+........................................................................ [ 92%]
+......................                                                   [100%]
+============================= slowest 10 durations =============================
+18.98s call     tests/test_cli.py::test_calibration_cli
+14.82s setup    tests/test_calibration.py::test_all_valid_and_expected_solids
+11.60s call     tests/test_c11_integration.py::test_enclosure_local_thin_wall_found_and_located
+10.39s call     tests/test_c10_worker.py::test_concurrent_revisions_get_unique_numbers_and_history_is_intact
+8.36s call     tests/test_cli.py::test_generate_validate_info
+7.43s call     tests/test_cli.py::test_errors_give_nonzero_exit
+5.22s call     tests/test_c11_integration.py::test_template_quick_engine_roundtrip[electronic_enclosure]
+4.54s call     tests/test_cli.py::test_generate_with_override
+4.44s call     tests/test_calibration.py::test_cylinder_hole_diameters
+4.18s call     tests/test_calibration.py::test_screw_hole_diameters
+310 passed in 210.18s (0:03:30)

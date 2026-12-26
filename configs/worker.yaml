@@ -1,0 +1,10 @@
+# Initial software settings for AI-05 (Intel N97 4C/4T, ~16 GiB). Tune from measurements (see reports/phase_c10_worker_management.md).
+worker:
+  concurrency: 1
+  max_memory_mib: 2048
+  min_available_memory_mib: 2048
+  task_timeout_seconds: 120
+  complex_task_timeout_seconds: 300
+  recycle_after_jobs: 100
+  temp_pause_c: 85
+  temp_resume_c: 75

@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "project": "plate_demo",
+  "rev": "rev_002",
+  "parent": "rev_001",
+  "created": "2026-12-26T23:07:11+00:00",
+  "status": "ok",
+  "template": "mounting_plate",
+  "parameters": {
+    "width": 80.0,
+    "length": 100.0,
+    "thickness": 1.68,
+    "corner_radius": 3.0,
+    "hole_diameter": 3.4,
+    "hole_spacing_x": 60.0,
+    "hole_spacing_y": 80.0
+  },
+  "environment": {
+    "python": "3.10.12",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "ai_cad": "0.1.0",
+    "ai-cad": "0.1.0",
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "trimesh": "5.2.6",
+    "numpy": "2.2.6",
+    "pydantic": "2.14.4",
+    "PyYAML": "6.0.5"
+  },
+  "validation": {
+    "overall": "REVIEW",
+    "counts": {
+      "PASS": 18,
+      "WARNING": 0,
+      "FAIL": 0,
+      "REVIEW": 1,
+      "SKIPPED": 1
+    }
+  },
+  "slice": null,
+  "timings_s": {
+    "build_s": 0.064,
+    "export_s": 0.038,
+    "validate_s": 0.164,
+    "total_s": 0.265
+  },
+  "files": {
+    "design.yaml": {
+      "sha256": "907aa6bec90939a5ee637929ff5f688e05917c7dbf0106c19fdc1f032df3ee00",
+      "bytes": 201
+    },
+    "models/design_resolved.json": {
+      "sha256": "3ffe47b3e3c9a0ad1fd14201ddafe8fef320b5a116e75428f26efdbfcff412ba",
+      "bytes": 267
+    },
+    "models/mounting_plate.step": {
+      "sha256": "3a5bd70027178dbf91947e877db9c04fe7644b37054875115dc3b65325ace9b1",
+      "bytes": 50878
+    },
+    "models/mounting_plate.stl": {
+      "sha256": "d6de52386d934cc6f710744719c0d69e4dceb019c22ac3b44f1a5d04d2af74db",
+      "bytes": 127884
+    },
+    "validation/validation.json": {
+      "sha256": "4e863cefcb0cc0b662c6af76a0ee3fa36c1e1511900b3a705a781e0d77b0f5ff",
+      "bytes": 10437
+    },
+    "validation/validation.md": {
+      "sha256": "aca9beab384e5abf26e571c5039240e7f6271746305732a9c3f0f3ff0d71e1fe",
+      "bytes": 3454
+    }
+  },
+  "metrics": {
+    "mounting_plate.step": {
+      "volume_mm3": 13366.008638315474,
+      "bbox_mm": [
+        80.0,
+        100.0,
+        1.68
+      ],
+      "solids": 1
+    }
+  },
+  "note": "STEP files carry timestamps; compare geometry (volume/bbox), not bytes."
+}

@@ -1,0 +1,205 @@
+[
+  {
+    "fixture": "uniform_shell",
+    "analytic_min_mm": 2.0,
+    "measured_min_mm": 2.0000000000000004,
+    "brep_min_mm": 2.0,
+    "p01": 2.0000000000000004,
+    "p05": 2.0000000000000004,
+    "p50": 2.0000000000000004,
+    "n_regions": 0,
+    "spacing_mm": 0.893,
+    "seconds": 0.44,
+    "note": "closed-bottom open-top box, all walls 2.0 mm",
+    "abs_error_mm": 0.0,
+    "region_locations": []
+  },
+  {
+    "fixture": "stepped_plate",
+    "analytic_min_mm": 0.4,
+    "measured_min_mm": 0.4000000059604645,
+    "brep_min_mm": 0.4,
+    "p01": 0.4000000059604645,
+    "p05": 0.4000000059604645,
+    "p50": 1.600000023841858,
+    "n_regions": 2,
+    "spacing_mm": 0.442,
+    "seconds": 2.28,
+    "note": null,
+    "abs_error_mm": 0.0,
+    "region_locations": [
+      [
+        5.0,
+        -0.1,
+        0.2
+      ],
+      [
+        15.1,
+        0.1,
+        0.4
+      ]
+    ]
+  },
+  {
+    "fixture": "local_thin_floor",
+    "analytic_min_mm": 0.3,
+    "measured_min_mm": 0.2999999523162842,
+    "brep_min_mm": 0.3,
+    "p01": 0.2999999523162842,
+    "p05": 0.2999999523162842,
+    "p50": 3.0000000000000004,
+    "n_regions": 1,
+    "spacing_mm": 0.435,
+    "seconds": 0.76,
+    "note": "10x10 pocket leaves a 0.3 mm floor",
+    "abs_error_mm": 0.0,
+    "region_locations": [
+      [
+        -0.0,
+        0.0,
+        -1.4
+      ]
+    ]
+  },
+  {
+    "fixture": "plate_with_holes",
+    "analytic_min_mm": 0.5,
+    "measured_min_mm": 0.5005236424789767,
+    "brep_min_mm": 3.0,
+    "p01": 2.9999999999999996,
+    "p05": 3.0,
+    "p50": 3.0,
+    "n_regions": 1,
+    "spacing_mm": 0.419,
+    "seconds": 1.44,
+    "note": "hole 4.0 mm dia, 0.5 mm from the plate edge",
+    "abs_error_mm": 0.0005,
+    "region_locations": [
+      [
+        0.4,
+        0.1,
+        1.5
+      ]
+    ]
+  },
+  {
+    "fixture": "thin_tube",
+    "analytic_min_mm": 0.8,
+    "measured_min_mm": 0.799750809142095,
+    "brep_min_mm": 0.8,
+    "p01": 0.7997508578184807,
+    "p05": 0.79975098433241,
+    "p50": 0.7997512864511072,
+    "n_regions": 1,
+    "spacing_mm": 0.431,
+    "seconds": 10.77,
+    "note": "tube OD 20.0, wall 0.8",
+    "abs_error_mm": 0.0002,
+    "region_locations": [
+      [
+        0.0,
+        -0.1,
+        14.9
+      ]
+    ]
+  },
+  {
+    "fixture": "wedge",
+    "analytic_min_mm": 0.4,
+    "measured_min_mm": 0.40001780132015413,
+    "brep_min_mm": null,
+    "p01": 0.4224495266864294,
+    "p05": 0.5016055691335746,
+    "p50": 1.4776527992875204,
+    "n_regions": 1,
+    "spacing_mm": 0.4,
+    "seconds": 2.83,
+    "note": "wedge 0.4->2.4 mm over 40.0 mm (perpendicular thickness slightly below vertical thickness)",
+    "abs_error_mm": 0.0,
+    "region_locations": [
+      [
+        6.5,
+        0.1,
+        0.4
+      ]
+    ]
+  },
+  {
+    "fixture": "knife_edge",
+    "analytic_min_mm": 0.0,
+    "measured_min_mm": 0.0013525556053562604,
+    "brep_min_mm": null,
+    "p01": 0.09627479089555119,
+    "p05": 0.49577163747970987,
+    "p50": 5.273340035098242,
+    "n_regions": 46,
+    "spacing_mm": 0.4,
+    "seconds": 1.32,
+    "note": "triangular prism: ridge tip thickness -> 0 (real sharp edge)",
+    "abs_error_mm": 0.0014,
+    "region_locations": [
+      [
+        5.0,
+        -0.2,
+        9.7
+      ],
+      [
+        10.0,
+        -6.6,
+        0.0
+      ],
+      [
+        0.2,
+        1.2,
+        0.1
+      ],
+      [
+        0.1,
+        -6.3,
+        0.1
+      ]
+    ]
+  },
+  {
+    "fixture": "rib_on_plate",
+    "analytic_min_mm": 0.6,
+    "measured_min_mm": 0.6000000238418579,
+    "brep_min_mm": 0.6,
+    "p01": 0.6000000238418579,
+    "p05": 0.6000000238418579,
+    "p50": 2.0,
+    "n_regions": 1,
+    "spacing_mm": 0.443,
+    "seconds": 1.73,
+    "note": "0.6 mm rib on a 2.0 mm plate",
+    "abs_error_mm": 0.0,
+    "region_locations": [
+      [
+        -0.0,
+        -0.1,
+        7.0
+      ]
+    ]
+  },
+  {
+    "fixture": "standoff_thin_wall",
+    "analytic_min_mm": 0.5,
+    "measured_min_mm": 0.4998444116326332,
+    "brep_min_mm": 0.5,
+    "p01": 0.4998444748944635,
+    "p05": 0.49984458657019665,
+    "p50": 2.0,
+    "n_regions": 1,
+    "spacing_mm": 0.4,
+    "seconds": 3.19,
+    "note": "standoff OD 6.0 with 5.0 mm bore: wall 0.5 mm",
+    "abs_error_mm": 0.0002,
+    "region_locations": [
+      [
+        -0.0,
+        -0.0,
+        5.1
+      ]
+    ]
+  }
+]

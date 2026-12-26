@@ -1,0 +1,8 @@
+[2026-12-26 16:28:01.008811] [0x0000739f94bf7540] [trace]   Initializing StaticPrintConfigs
+[2026-12-26 16:28:01.018766] [0x0000739f94bf7540] [warning] cli mode, Current BambuStudio Version 02.08.02.61
+[2026-12-26 16:28:01.022603] [0x0000739f94bf7540] [warning] no filament colors found in projects
+[2026-12-26 16:28:01.072716] [0x0000739f94bf7540] [warning] tree support default to organic support
+[2026-12-26 16:28:01.235195] [0x0000739f94bf7540] [error]   error_code 65542, description: OSMesa: Library not found
+
+[2026-12-26 16:28:01.235224] [0x0000739f94bf7540] [error]   Failed to create GLFW window
+

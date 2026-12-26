@@ -1,0 +1,11 @@
+parameters:
+  corner_radius: 3.0
+  hole_diameter: 3.4
+  hole_spacing_x: 60.0
+  hole_spacing_y: 80.0
+  length: 100.0
+  thickness: 1.0
+  width: 80.0
+schema_version: 1
+template: mounting_plate
+units: mm

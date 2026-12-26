@@ -1,0 +1,82 @@
+{
+  "jobs": 500,
+  "minutes": 10.92,
+  "stop_reason": null,
+  "valid_jobs": 417,
+  "valid_ok": 334,
+  "valid_outcomes": {
+    "ok": 334,
+    "geometry_FAIL": 83
+  },
+  "injected_jobs": 83,
+  "injected_handled_as_expected": 83,
+  "injected_by_kind": {
+    "crash": [
+      21,
+      21
+    ],
+    "timeout": [
+      21,
+      21
+    ],
+    "invalid_params": [
+      20,
+      20
+    ],
+    "corrupt_input": [
+      21,
+      21
+    ]
+  },
+  "valid_latency_s": {
+    "n": 417,
+    "p50": 0.7,
+    "p95": 5.218,
+    "max": 5.44,
+    "mean": 1.433
+  },
+  "latency_first_fifth_p50": 0.711,
+  "latency_last_fifth_p50": 0.695,
+  "rss_first_mib": 552.5,
+  "rss_last_mib": 1246.7,
+  "rss_max_mib": 1274.7,
+  "threads_first_last": [
+    10,
+    10
+  ],
+  "fds_first_last": [
+    5,
+    5
+  ],
+  "temp_max_c": 90.0,
+  "temp_max_threshold_c": 90.0,
+  "temp_residue_entries": [],
+  "host_before": {
+    "t": 1798325561.1074035,
+    "mem_available_mib": 9636.30078125,
+    "swap_used_mib": 2166.71484375,
+    "cpu_temp_c": 84.0,
+    "rss_mib": 507.28515625,
+    "threads": 7,
+    "fds": 4,
+    "pswpin": 449918,
+    "pswpout": 1481411,
+    "load1": 1.083984375
+  },
+  "host_after": {
+    "t": 1798326216.3004262,
+    "mem_available_mib": 9109.73828125,
+    "swap_used_mib": 2166.21484375,
+    "cpu_temp_c": 79.0,
+    "rss_mib": 1246.65625,
+    "threads": 10,
+    "fds": 4,
+    "pswpin": 450038,
+    "pswpout": 1481411,
+    "load1": 1.943359375
+  },
+  "swap_io_during": {
+    "pswpin": 120,
+    "pswpout": 0
+  }
+}

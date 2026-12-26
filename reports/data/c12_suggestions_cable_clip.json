@@ -1,0 +1,219 @@
+{
+  "suggestions": [
+    {
+      "issue_id": "wall.min@cable_clip",
+      "affected_part": "cable_clip",
+      "affected_feature": "local thin region",
+      "current_parameter": {
+        "wall": 1.6,
+        "base_thickness": 2.5
+      },
+      "recommended_parameter": null,
+      "reason": "thin region is local (feature interaction such as a boss clearance cut or sharp edge); the global wall parameters already meet the minimum",
+      "expected_effect": "needs a geometry change at the reported location (move/resize the neighbouring feature); no automatic patch is offered",
+      "confidence": 0.4,
+      "requires_user_review": true,
+      "kind": "increase_wall_thickness",
+      "patch": null,
+      "source": {
+        "rule_id": "wall.min",
+        "status": "FAIL",
+        "method": "MEASURED",
+        "message": "4 thin region(s); global minimum 0.011 mm; percentiles P01 0.60 / P05 1.60 / P50 2.50 mm - percentiles do not replace the region list",
+        "location": null
+      }
+    },
+    {
+      "issue_id": "wall.thin_region@cable_clip",
+      "affected_part": "cable_clip",
+      "affected_feature": "local thin region",
+      "current_parameter": {
+        "wall": 1.6,
+        "base_thickness": 2.5
+      },
+      "recommended_parameter": null,
+      "reason": "thin region is local (feature interaction such as a boss clearance cut or sharp edge); the global wall parameters already meet the minimum",
+      "expected_effect": "needs a geometry change at the reported location (move/resize the neighbouring feature); no automatic patch is offered",
+      "confidence": 0.4,
+      "requires_user_review": true,
+      "kind": "increase_wall_thickness",
+      "patch": null,
+      "source": {
+        "rule_id": "wall.thin_region",
+        "status": "FAIL",
+        "method": "MEASURED",
+        "message": "thin sharp edge or knife edge #1: min 0.011 mm (< 0.84 mm), ~4.3 mm^2 around (-2.3, -0.5, 11.0)",
+        "location": {
+          "centroid": [
+            -2.298,
+            -0.476,
+            10.96
+          ],
+          "bbox_min": [
+            -2.42,
+            -3.83,
+            10.835
+          ],
+          "bbox_max": [
+            -2.25,
+            3.965,
+            11.027
+          ],
+          "region_id": 1
+        }
+      }
+    },
+    {
+      "issue_id": "wall.thin_region@cable_clip",
+      "affected_part": "cable_clip",
+      "affected_feature": "local thin region",
+      "current_parameter": {
+        "wall": 1.6,
+        "base_thickness": 2.5
+      },
+      "recommended_parameter": null,
+      "reason": "thin region is local (feature interaction such as a boss clearance cut or sharp edge); the global wall parameters already meet the minimum",
+      "expected_effect": "needs a geometry change at the reported location (move/resize the neighbouring feature); no automatic patch is offered",
+      "confidence": 0.4,
+      "requires_user_review": true,
+      "kind": "increase_wall_thickness",
+      "patch": null,
+      "source": {
+        "rule_id": "wall.thin_region",
+        "status": "FAIL",
+        "method": "MEASURED",
+        "message": "thin sharp edge or knife edge #2: min 0.011 mm (< 0.84 mm), ~11.5 mm^2 around (2.4, -0.1, 10.8)",
+        "location": {
+          "centroid": [
+            2.369,
+            -0.122,
+            10.779
+          ],
+          "bbox_min": [
+            2.25,
+            -3.79,
+            10.344
+          ],
+          "bbox_max": [
+            2.8,
+            3.844,
+            11.03
+          ],
+          "region_id": 2
+        }
+      }
+    },
+    {
+      "issue_id": "wall.thin_region@cable_clip",
+      "affected_part": "cable_clip",
+      "affected_feature": "local thin region",
+      "current_parameter": {
+        "wall": 1.6,
+        "base_thickness": 2.5
+      },
+      "recommended_parameter": null,
+      "reason": "thin region is local (feature interaction such as a boss clearance cut or sharp edge); the global wall parameters already meet the minimum",
+      "expected_effect": "needs a geometry change at the reported location (move/resize the neighbouring feature); no automatic patch is offered",
+      "confidence": 0.4,
+      "requires_user_review": true,
+      "kind": "increase_wall_thickness",
+      "patch": null,
+      "source": {
+        "rule_id": "wall.thin_region",
+        "status": "FAIL",
+        "method": "MEASURED",
+        "message": "thin planar wall #3: min 0.129 mm (< 0.84 mm), ~0.2 mm^2 around (2.2, 3.9, 11.0)",
+        "location": {
+          "centroid": [
+            2.25,
+            3.94,
+            10.96
+          ],
+          "bbox_min": [
+            2.25,
+            3.94,
+            10.96
+          ],
+          "bbox_max": [
+            2.25,
+            3.94,
+            10.96
+          ],
+          "region_id": 3
+        }
+      }
+    },
+    {
+      "issue_id": "wall.thin_region@cable_clip",
+      "affected_part": "cable_clip",
+      "affected_feature": "local thin region",
+      "current_parameter": {
+        "wall": 1.6,
+        "base_thickness": 2.5
+      },
+      "recommended_parameter": null,
+      "reason": "thin region is local (feature interaction such as a boss clearance cut or sharp edge); the global wall parameters already meet the minimum",
+      "expected_effect": "needs a geometry change at the reported location (move/resize the neighbouring feature); no automatic patch is offered",
+      "confidence": 0.4,
+      "requires_user_review": true,
+      "kind": "increase_wall_thickness",
+      "patch": null,
+      "source": {
+        "rule_id": "wall.thin_region",
+        "status": "WARNING",
+        "method": "MEASURED",
+        "message": "thin sharp edge or knife edge #4: min 0.447 mm (< 0.84 mm), ~5.3 mm^2 around (-2.5, 0.2, 10.8)",
+        "location": {
+          "centroid": [
+            -2.504,
+            0.233,
+            10.764
+          ],
+          "bbox_min": [
+            -2.802,
+            -3.825,
+            10.471
+          ],
+          "bbox_max": [
+            -2.25,
+            3.607,
+            10.894
+          ],
+          "region_id": 4
+        }
+      }
+    },
+    {
+      "issue_id": "print.thin_feature@-",
+      "affected_part": "",
+      "affected_feature": "local thin region",
+      "current_parameter": {
+        "wall": 1.6,
+        "base_thickness": 2.5
+      },
+      "recommended_parameter": null,
+      "reason": "thin region is local (feature interaction such as a boss clearance cut or sharp edge); the global wall parameters already meet the minimum",
+      "expected_effect": "needs a geometry change at the reported location (move/resize the neighbouring feature); no automatic patch is offered",
+      "confidence": 0.4,
+      "requires_user_review": true,
+      "kind": "increase_wall_thickness",
+      "patch": null,
+      "source": {
+        "rule_id": "print.thin_feature",
+        "status": "WARNING",
+        "method": "HEURISTIC",
+        "message": "2 thin feature region(s) in layer outlines (first at z=10.50 mm, (-2.6, -0.0)); limit 0.84 mm",
+        "location": {
+          "z_mm": 10.5,
+          "xy_mm": [
+            -2.64,
+            -0.0
+          ]
+        }
+      }
+    }
+  ],
+  "patch": null,
+  "applied": false,
+  "note": "nothing was changed; apply with 'patch apply' after review"
+}

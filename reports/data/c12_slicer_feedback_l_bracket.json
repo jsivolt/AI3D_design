@@ -1,0 +1,1923 @@
+{
+  "slice": {
+    "ok": true,
+    "model": "/home/sihot/AI3D_design/outputs/phase_c/models/l_bracket/l_bracket.stl",
+    "return_code": 0,
+    "time_s": 1207.6634521484375,
+    "filament_g": 4.4145002365112305,
+    "filament_mm": 1456.62,
+    "support_detected": false,
+    "gcode": "/home/sihot/AI3D_design/outputs/phase_c/slices/l_bracket/plate_1.gcode",
+    "threemf": "/home/sihot/AI3D_design/outputs/phase_c/slices/l_bracket/l_bracket.3mf",
+    "result_json": "/home/sihot/AI3D_design/outputs/phase_c/slices/l_bracket/result.json",
+    "log": "/home/sihot/AI3D_design/outputs/phase_c/slices/l_bracket/slice.log",
+    "wall_seconds": 0.34,
+    "slicer_version": "02.08.02.61",
+    "profiles": {
+      "printer": "/home/sihot/printerbot/profiles/generated/machine/Bambu_Lab_P1S_0.4_nozzle.json",
+      "process": "/home/sihot/printerbot/profiles/generated/process/0.20mm_Standard_@BBL_X1C.json",
+      "filament": "/home/sihot/printerbot/profiles/generated/filament/Bambu_PLA_Basic_@BBL_P1S_0.4_nozzle.json"
+    },
+    "errors": [],
+    "warnings": [],
+    "extra": {
+      "build_volume": {
+        "x": [
+          0.0,
+          256.0
+        ],
+        "y": [
+          0.0,
+          256.0
+        ],
+        "height": 250.0,
+        "exclude": [
+          [
+            0.0,
+            0.0,
+            18.0,
+            28.0
+          ]
+        ],
+        "size": [
+          256.0,
+          256.0,
+          250.0
+        ],
+        "nominal_mm": [
+          256.0,
+          256.0,
+          256.0
+        ],
+        "differs_from_nominal": true
+      },
+      "model_size_mm": [
+        40.0,
+        25.0,
+        30.0
+      ],
+      "command": [
+        "/home/sihot/.local/bin/bambu-studio",
+        "--debug",
+        "2",
+        "--datadir",
+        "/home/sihot/AI3D_design/outputs/phase_c/slices/l_bracket/_datadir",
+        "--slice",
+        "0",
+        "--outputdir",
+        "/home/sihot/AI3D_design/outputs/phase_c/slices/l_bracket",
+        "--export-3mf",
+        "l_bracket.3mf",
+        "--load-settings",
+        "/home/sihot/printerbot/profiles/generated/machine/Bambu_Lab_P1S_0.4_nozzle.json;/home/sihot/printerbot/profiles/generated/process/0.20mm_Standard_@BBL_X1C.json",
+        "--load-filaments",
+        "/home/sihot/printerbot/profiles/generated/filament/Bambu_PLA_Basic_@BBL_P1S_0.4_nozzle.json",
+        "/home/sihot/AI3D_design/outputs/phase_c/models/l_bracket/l_bracket.stl"
+      ],
+      "slicer_return_code": 0,
+      "slicer_error_string": "Success.",
+      "layer_height": 0.20000000298023224,
+      "triangle_count_in_result": 1164,
+      "time_text": "20m 7s",
+      "gcode_features": {
+        "Custom": 2,
+        "Inner wall": 185,
+        "Outer wall": 189,
+        "Bottom surface": 1,
+        "Internal solid infill": 48,
+        "Sparse infill": 123,
+        "Floating vertical shell": 14,
+        "Bridge": 2,
+        "Top surface": 3,
+        "Gap infill": 1,
+        "Overhang wall": 6
+      },
+      "effective_settings": {
+        "enable_support": "0",
+        "layer_height": "0.2",
+        "printable_area": [
+          "0x0",
+          "256x0",
+          "256x256",
+          "0x256"
+        ],
+        "printable_height": "250",
+        "bed_exclude_area": [
+          "0x0",
+          "18x0",
+          "18x28",
+          "0x28"
+        ],
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "printer_settings_id": "Bambu Lab P1S 0.4 nozzle",
+        "print_settings_id": "0.20mm Standard @BBL X1C",
+        "filament_settings_id": [
+          "Bambu PLA Basic @BBL P1S 0.4 nozzle"
+        ],
+        "sparse_infill_density": "15%",
+        "wall_loops": "2"
+      }
+    }
+  },
+  "gcode": {
+    "path": "/home/sihot/AI3D_design/outputs/phase_c/slices/l_bracket/plate_1.gcode",
+    "slicer_header": "BambuStudio 02.08.02.61",
+    "total_layers_header": 150,
+    "max_z_header": 30.0,
+    "est_time_header": "model printing time: 13m 52s; total estimated time: 20m 7s",
+    "layers": [
+      {
+        "index": 0,
+        "z": 0.2,
+        "extrude_len_mm": 2121.356,
+        "moves": 227,
+        "features": {
+          "Inner wall": 140.929,
+          "Outer wall": 141.718,
+          "Bottom surface": 1838.71
+        }
+      },
+      {
+        "index": 1,
+        "z": 0.4,
+        "extrude_len_mm": 2614.913,
+        "moves": 275,
+        "features": {
+          "Inner wall": 141.369,
+          "Outer wall": 142.046,
+          "Internal solid infill": 2331.499
+        }
+      },
+      {
+        "index": 2,
+        "z": 0.6,
+        "extrude_len_mm": 2614.902,
+        "moves": 276,
+        "features": {
+          "Inner wall": 141.369,
+          "Outer wall": 142.046,
+          "Internal solid infill": 2331.487
+        }
+      },
+      {
+        "index": 3,
+        "z": 0.8,
+        "extrude_len_mm": 615.151,
+        "moves": 56,
+        "features": {
+          "Inner wall": 141.375,
+          "Outer wall": 142.02,
+          "Sparse infill": 331.756
+        }
+      },
+      {
+        "index": 4,
+        "z": 1.0,
+        "extrude_len_mm": 615.157,
+        "moves": 56,
+        "features": {
+          "Inner wall": 141.37,
+          "Outer wall": 142.048,
+          "Sparse infill": 331.74
+        }
+      },
+      {
+        "index": 5,
+        "z": 1.2,
+        "extrude_len_mm": 615.173,
+        "moves": 56,
+        "features": {
+          "Inner wall": 141.375,
+          "Outer wall": 142.02,
+          "Sparse infill": 331.779
+        }
+      },
+      {
+        "index": 6,
+        "z": 1.4,
+        "extrude_len_mm": 615.176,
+        "moves": 56,
+        "features": {
+          "Inner wall": 141.37,
+          "Outer wall": 142.049,
+          "Sparse infill": 331.757
+        }
+      },
+      {
+        "index": 7,
+        "z": 1.6,
+        "extrude_len_mm": 615.154,
+        "moves": 56,
+        "features": {
+          "Inner wall": 141.378,
+          "Outer wall": 142.022,
+          "Sparse infill": 331.754
+        }
+      },
+      {
+        "index": 8,
+        "z": 1.8,
+        "extrude_len_mm": 615.149,
+        "moves": 54,
+        "features": {
+          "Inner wall": 141.375,
+          "Outer wall": 142.02,
+          "Sparse infill": 331.754
+        }
+      },
+      {
+        "index": 9,
+        "z": 2.0,
+        "extrude_len_mm": 736.594,
+        "moves": 97,
+        "features": {
+          "Inner wall": 141.375,
+          "Outer wall": 142.021,
+          "Floating vertical shell": 128.504,
+          "Sparse infill": 324.694
+        }
+      },
+      {
+        "index": 10,
+        "z": 2.2,
+        "extrude_len_mm": 2218.095,
+        "moves": 237,
+        "features": {
+          "Inner wall": 141.369,
+          "Outer wall": 142.046,
+          "Bridge": 1933.84,
+          "Sparse infill": 0.84
+        }
+      },
+      {
+        "index": 11,
+        "z": 2.4,
+        "extrude_len_mm": 2489.836,
+        "moves": 275,
+        "features": {
+          "Inner wall": 141.369,
+          "Outer wall": 142.046,
+          "Internal solid infill": 2175.639,
+          "Sparse infill": 30.783
+        }
+      },
+      {
+        "index": 12,
+        "z": 2.6,
+        "extrude_len_mm": 2489.779,
+        "moves": 274,
+        "features": {
+          "Inner wall": 141.375,
+          "Outer wall": 142.022,
+          "Internal solid infill": 2175.6,
+          "Sparse infill": 30.783
+        }
+      },
+      {
+        "index": 13,
+        "z": 2.8,
+        "extrude_len_mm": 2514.512,
+        "moves": 278,
+        "features": {
+          "Inner wall": 141.375,
+          "Outer wall": 142.021,
+          "Internal solid infill": 2200.889,
+          "Sparse infill": 30.226
+        }
+      },
+      {
+        "index": 14,
+        "z": 3.0,
+        "extrude_len_mm": 2512.959,
+        "moves": 168,
+        "features": {
+          "Outer wall": 142.049,
+          "Inner wall": 52.928,
+          "Top surface": 2262.105,
+          "Gap infill": 3.252,
+          "Floating vertical shell": 22.888,
+          "Sparse infill": 29.736
+        }
+      },
+      {
+        "index": 15,
+        "z": 3.2,
+        "extrude_len_mm": 209.859,
+        "moves": 27,
+        "features": {
+          "Inner wall": 53.878,
+          "Outer wall": 57.014,
+          "Sparse infill": 29.361,
+          "Floating vertical shell": 69.606
+        }
+      },
+      {
+        "index": 16,
+        "z": 3.4,
+        "extrude_len_mm": 184.963,
+        "moves": 26,
+        "features": {
+          "Inner wall": 53.018,
+          "Outer wall": 56.154,
+          "Sparse infill": 29.075,
+          "Floating vertical shell": 46.716
+        }
+      },
+      {
+        "index": 17,
+        "z": 3.6,
+        "extrude_len_mm": 159.711,
+        "moves": 22,
+        "features": {
+          "Inner wall": 52.48,
+          "Outer wall": 55.616,
+          "Floating vertical shell": 22.758,
+          "Sparse infill": 28.857
+        }
+      },
+      {
+        "index": 18,
+        "z": 3.8,
+        "extrude_len_mm": 158.9,
+        "moves": 22,
+        "features": {
+          "Inner wall": 52.086,
+          "Outer wall": 55.222,
+          "Floating vertical shell": 22.892,
+          "Sparse infill": 28.7
+        }
+      },
+      {
+        "index": 19,
+        "z": 4.0,
+        "extrude_len_mm": 158.304,
+        "moves": 22,
+        "features": {
+          "Inner wall": 51.784,
+          "Outer wall": 54.92,
+          "Floating vertical shell": 23.002,
+          "Sparse infill": 28.598
+        }
+      },
+      {
+        "index": 20,
+        "z": 4.2,
+        "extrude_len_mm": 135.516,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.554,
+          "Outer wall": 54.69,
+          "Sparse infill": 29.272
+        }
+      },
+      {
+        "index": 21,
+        "z": 4.4,
+        "extrude_len_mm": 134.947,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.378,
+          "Outer wall": 54.514,
+          "Sparse infill": 29.055
+        }
+      },
+      {
+        "index": 22,
+        "z": 4.6,
+        "extrude_len_mm": 134.538,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.252,
+          "Outer wall": 54.388,
+          "Sparse infill": 28.898
+        }
+      },
+      {
+        "index": 23,
+        "z": 4.8,
+        "extrude_len_mm": 134.27,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.17,
+          "Outer wall": 54.306,
+          "Sparse infill": 28.794
+        }
+      },
+      {
+        "index": 24,
+        "z": 5.0,
+        "extrude_len_mm": 134.139,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.128,
+          "Outer wall": 54.266,
+          "Sparse infill": 28.745
+        }
+      },
+      {
+        "index": 25,
+        "z": 5.2,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 26,
+        "z": 5.4,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 27,
+        "z": 5.6,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 28,
+        "z": 5.8,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 29,
+        "z": 6.0,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 30,
+        "z": 6.2,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 31,
+        "z": 6.4,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 32,
+        "z": 6.6,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 33,
+        "z": 6.8,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 34,
+        "z": 7.0,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 35,
+        "z": 7.2,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 36,
+        "z": 7.4,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 37,
+        "z": 7.6,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 38,
+        "z": 7.8,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 39,
+        "z": 8.0,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 40,
+        "z": 8.2,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 41,
+        "z": 8.4,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 42,
+        "z": 8.6,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 43,
+        "z": 8.8,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 44,
+        "z": 9.0,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 45,
+        "z": 9.2,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 46,
+        "z": 9.4,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 47,
+        "z": 9.6,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 48,
+        "z": 9.8,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 49,
+        "z": 10.0,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 50,
+        "z": 10.2,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 51,
+        "z": 10.4,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 52,
+        "z": 10.6,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 53,
+        "z": 10.8,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 54,
+        "z": 11.0,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 55,
+        "z": 11.2,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 56,
+        "z": 11.4,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 57,
+        "z": 11.6,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 58,
+        "z": 11.8,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 59,
+        "z": 12.0,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 60,
+        "z": 12.2,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 61,
+        "z": 12.4,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 62,
+        "z": 12.6,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 63,
+        "z": 12.8,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 64,
+        "z": 13.0,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 65,
+        "z": 13.2,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 66,
+        "z": 13.4,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 67,
+        "z": 13.6,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 68,
+        "z": 13.8,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 69,
+        "z": 14.0,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 70,
+        "z": 14.2,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 71,
+        "z": 14.4,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 72,
+        "z": 14.6,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 73,
+        "z": 14.8,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 74,
+        "z": 15.0,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 75,
+        "z": 15.2,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 76,
+        "z": 15.4,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 77,
+        "z": 15.6,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 78,
+        "z": 15.8,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 79,
+        "z": 16.0,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 80,
+        "z": 16.2,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 81,
+        "z": 16.4,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 82,
+        "z": 16.6,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 83,
+        "z": 16.8,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 84,
+        "z": 17.0,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 85,
+        "z": 17.2,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 86,
+        "z": 17.4,
+        "extrude_len_mm": 198.584,
+        "moves": 16,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Floating vertical shell": 93.2
+        }
+      },
+      {
+        "index": 87,
+        "z": 17.6,
+        "extrude_len_mm": 198.584,
+        "moves": 18,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Internal solid infill": 93.2
+        }
+      },
+      {
+        "index": 88,
+        "z": 17.8,
+        "extrude_len_mm": 198.584,
+        "moves": 18,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Internal solid infill": 93.2
+        }
+      },
+      {
+        "index": 89,
+        "z": 18.0,
+        "extrude_len_mm": 196.216,
+        "moves": 36,
+        "features": {
+          "Inner wall": 47.856,
+          "Outer wall": 54.26,
+          "Internal solid infill": 77.608,
+          "Top surface": 16.492
+        }
+      },
+      {
+        "index": 90,
+        "z": 18.2,
+        "extrude_len_mm": 132.584,
+        "moves": 32,
+        "features": {
+          "Inner wall": 49.756,
+          "Outer wall": 56.028,
+          "Sparse infill": 26.8
+        }
+      },
+      {
+        "index": 91,
+        "z": 18.4,
+        "extrude_len_mm": 180.32,
+        "moves": 35,
+        "features": {
+          "Inner wall": 48.036,
+          "Outer wall": 54.308,
+          "Floating vertical shell": 77.976
+        }
+      },
+      {
+        "index": 92,
+        "z": 18.6,
+        "extrude_len_mm": 176.016,
+        "moves": 32,
+        "features": {
+          "Inner wall": 46.96,
+          "Outer wall": 53.232,
+          "Internal solid infill": 75.824
+        }
+      },
+      {
+        "index": 93,
+        "z": 18.8,
+        "extrude_len_mm": 172.86,
+        "moves": 32,
+        "features": {
+          "Inner wall": 46.172,
+          "Outer wall": 52.444,
+          "Internal solid infill": 74.244
+        }
+      },
+      {
+        "index": 94,
+        "z": 19.0,
+        "extrude_len_mm": 170.448,
+        "moves": 32,
+        "features": {
+          "Inner wall": 45.568,
+          "Outer wall": 51.84,
+          "Internal solid infill": 73.04
+        }
+      },
+      {
+        "index": 95,
+        "z": 19.2,
+        "extrude_len_mm": 168.592,
+        "moves": 32,
+        "features": {
+          "Inner wall": 45.104,
+          "Outer wall": 51.376,
+          "Internal solid infill": 72.112
+        }
+      },
+      {
+        "index": 96,
+        "z": 19.4,
+        "extrude_len_mm": 167.2,
+        "moves": 32,
+        "features": {
+          "Inner wall": 44.756,
+          "Outer wall": 51.028,
+          "Internal solid infill": 71.416
+        }
+      },
+      {
+        "index": 97,
+        "z": 19.6,
+        "extrude_len_mm": 166.192,
+        "moves": 32,
+        "features": {
+          "Inner wall": 44.504,
+          "Outer wall": 50.776,
+          "Internal solid infill": 70.912
+        }
+      },
+      {
+        "index": 98,
+        "z": 19.8,
+        "extrude_len_mm": 165.536,
+        "moves": 32,
+        "features": {
+          "Inner wall": 44.34,
+          "Outer wall": 50.612,
+          "Internal solid infill": 70.584
+        }
+      },
+      {
+        "index": 99,
+        "z": 20.0,
+        "extrude_len_mm": 165.216,
+        "moves": 32,
+        "features": {
+          "Inner wall": 44.26,
+          "Outer wall": 50.532,
+          "Internal solid infill": 70.424
+        }
+      },
+      {
+        "index": 100,
+        "z": 20.2,
+        "extrude_len_mm": 165.216,
+        "moves": 32,
+        "features": {
+          "Inner wall": 44.26,
+          "Outer wall": 50.532,
+          "Internal solid infill": 70.424
+        }
+      },
+      {
+        "index": 101,
+        "z": 20.4,
+        "extrude_len_mm": 165.536,
+        "moves": 32,
+        "features": {
+          "Inner wall": 44.34,
+          "Outer wall": 50.612,
+          "Internal solid infill": 70.584
+        }
+      },
+      {
+        "index": 102,
+        "z": 20.6,
+        "extrude_len_mm": 166.192,
+        "moves": 32,
+        "features": {
+          "Inner wall": 44.504,
+          "Outer wall": 50.776,
+          "Internal solid infill": 70.912
+        }
+      },
+      {
+        "index": 103,
+        "z": 20.8,
+        "extrude_len_mm": 167.2,
+        "moves": 36,
+        "features": {
+          "Inner wall": 44.756,
+          "Outer wall": 51.028,
+          "Internal solid infill": 71.416
+        }
+      },
+      {
+        "index": 104,
+        "z": 21.0,
+        "extrude_len_mm": 168.592,
+        "moves": 35,
+        "features": {
+          "Inner wall": 45.104,
+          "Outer wall": 51.376,
+          "Internal solid infill": 72.112
+        }
+      },
+      {
+        "index": 105,
+        "z": 21.2,
+        "extrude_len_mm": 170.448,
+        "moves": 38,
+        "features": {
+          "Inner wall": 45.568,
+          "Outer wall": 51.84,
+          "Internal solid infill": 73.04
+        }
+      },
+      {
+        "index": 106,
+        "z": 21.4,
+        "extrude_len_mm": 172.86,
+        "moves": 40,
+        "features": {
+          "Inner wall": 46.172,
+          "Outer wall": 52.444,
+          "Internal solid infill": 74.244
+        }
+      },
+      {
+        "index": 107,
+        "z": 21.6,
+        "extrude_len_mm": 176.016,
+        "moves": 40,
+        "features": {
+          "Inner wall": 46.96,
+          "Outer wall": 53.232,
+          "Internal solid infill": 75.824
+        }
+      },
+      {
+        "index": 108,
+        "z": 21.8,
+        "extrude_len_mm": 180.32,
+        "moves": 40,
+        "features": {
+          "Inner wall": 48.036,
+          "Outer wall": 54.308,
+          "Internal solid infill": 77.976
+        }
+      },
+      {
+        "index": 109,
+        "z": 22.0,
+        "extrude_len_mm": 132.584,
+        "moves": 49,
+        "features": {
+          "Inner wall": 49.756,
+          "Outer wall": 50.788,
+          "Overhang wall": 5.24,
+          "Sparse infill": 26.8
+        }
+      },
+      {
+        "index": 110,
+        "z": 22.2,
+        "extrude_len_mm": 194.581,
+        "moves": 68,
+        "features": {
+          "Inner wall": 49.432,
+          "Overhang wall": 3.384,
+          "Outer wall": 52.568,
+          "Floating vertical shell": 77.808,
+          "Bridge": 11.389
+        }
+      },
+      {
+        "index": 111,
+        "z": 22.4,
+        "extrude_len_mm": 143.418,
+        "moves": 34,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 26.802,
+          "Internal solid infill": 11.232
+        }
+      },
+      {
+        "index": 112,
+        "z": 22.6,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 113,
+        "z": 22.8,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 114,
+        "z": 23.0,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 115,
+        "z": 23.2,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 116,
+        "z": 23.4,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 117,
+        "z": 23.6,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 118,
+        "z": 23.8,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 119,
+        "z": 24.0,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 120,
+        "z": 24.2,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 121,
+        "z": 24.4,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 122,
+        "z": 24.6,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 123,
+        "z": 24.8,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 124,
+        "z": 25.0,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 125,
+        "z": 25.2,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 126,
+        "z": 25.4,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 127,
+        "z": 25.6,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 128,
+        "z": 25.8,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 129,
+        "z": 26.0,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 130,
+        "z": 26.2,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 131,
+        "z": 26.4,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 132,
+        "z": 26.6,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 133,
+        "z": 26.8,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 134,
+        "z": 27.0,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 135,
+        "z": 27.2,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 136,
+        "z": 27.4,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 137,
+        "z": 27.6,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 138,
+        "z": 27.8,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 139,
+        "z": 28.0,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 140,
+        "z": 28.2,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 141,
+        "z": 28.4,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 142,
+        "z": 28.6,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 143,
+        "z": 28.8,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 144,
+        "z": 29.0,
+        "extrude_len_mm": 134.124,
+        "moves": 21,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Sparse infill": 28.74
+        }
+      },
+      {
+        "index": 145,
+        "z": 29.2,
+        "extrude_len_mm": 198.584,
+        "moves": 16,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Floating vertical shell": 93.2
+        }
+      },
+      {
+        "index": 146,
+        "z": 29.4,
+        "extrude_len_mm": 198.584,
+        "moves": 18,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Internal solid infill": 93.2
+        }
+      },
+      {
+        "index": 147,
+        "z": 29.6,
+        "extrude_len_mm": 198.584,
+        "moves": 18,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Internal solid infill": 93.2
+        }
+      },
+      {
+        "index": 148,
+        "z": 29.8,
+        "extrude_len_mm": 198.584,
+        "moves": 18,
+        "features": {
+          "Inner wall": 51.124,
+          "Outer wall": 54.26,
+          "Internal solid infill": 93.2
+        }
+      },
+      {
+        "index": 149,
+        "z": 30.0,
+        "extrude_len_mm": 192.661,
+        "moves": 52,
+        "features": {
+          "Outer wall": 54.26,
+          "Top surface": 138.401
+        }
+      }
+    ],
+    "feature_len_mm": {
+      "Inner wall": 8782.275112124491,
+      "Outer wall": 9416.004199268375,
+      "Bottom surface": 1838.7096920004813,
+      "Internal solid infill": 13005.041759850285,
+      "Sparse infill": 5508.9002703467,
+      "Floating vertical shell": 678.5498097596126,
+      "Bridge": 1945.2291823081837,
+      "Top surface": 2416.9984618842936,
+      "Gap infill": 3.2521058939989733,
+      "Overhang wall": 8.624000000000024
+    },
+    "model_bbox": [
+      108.21,
+      113.71,
+      0.2,
+      147.79,
+      138.29,
+      30.0
+    ],
+    "all_extrusion_bbox": [
+      108.21,
+      113.71,
+      0.2,
+      147.79,
+      138.29,
+      30.0
+    ],
+    "first_layer_bbox": [
+      108.4,
+      113.9,
+      0.2,
+      147.6,
+      138.1,
+      0.2
+    ],
+    "first_layer_len_mm": 2121.3563854554827,
+    "n_lines": 15972,
+    "n_extrude": 5652,
+    "n_retract": 969,
+    "n_travel": 2907,
+    "n_arcs": 332,
+    "units_inches": false,
+    "g92_xyz": false,
+    "start_marker_found": true,
+    "end_marker_found": true,
+    "executable_end": true,
+    "unknown_motion_modes": [],
+    "section_counts": {
+      "start": 211,
+      "model": 11435,
+      "end": 42
+    },
+    "model_extrude_len_mm": 43603.58459343754,
+    "notes": []
+  },
+  "findings": [
+    {
+      "rule_id": "slicer.status",
+      "status": "PASS",
+      "method": "SLICER_DERIVED",
+      "message": "slice succeeded in 0.3 s wall; est. print time 1207.6634521484375 s, filament 4.4145002365112305 g"
+    },
+    {
+      "rule_id": "slicer.gcode_integrity",
+      "status": "PASS",
+      "method": "SLICER_DERIVED",
+      "message": "G-code complete: 150 layers, header/start/end/executable markers present, 5652 extrusion moves"
+    },
+    {
+      "rule_id": "slicer.3mf_integrity",
+      "status": "PASS",
+      "method": "SLICER_DERIVED",
+      "message": "3MF opens, CRC ok, 14 members"
+    },
+    {
+      "rule_id": "slicer.toolpath_in_volume",
+      "status": "PASS",
+      "method": "SLICER_DERIVED",
+      "message": "toolpath (model section) lies inside the effective volume (256.0, 256.0, 250.0) and outside the exclusion zones"
+    },
+    {
+      "rule_id": "slicer.size_consistency",
+      "status": "PASS",
+      "method": "SLICER_DERIVED",
+      "message": "G-code model extents [39.58, 24.58, 29.8] mm vs CAD mesh [40.0, 25.0, 30.0] mm (centre-line expected within [-0.72, +0.3] mm XY, +-0.20 mm Z)"
+    },
+    {
+      "rule_id": "slicer.empty_layers",
+      "status": "PASS",
+      "method": "SLICER_DERIVED",
+      "message": "all 150 layers contain model extrusion"
+    },
+    {
+      "rule_id": "slicer.first_layer",
+      "status": "PASS",
+      "method": "SLICER_DERIVED",
+      "message": "first layer: 2121 mm of extrusion, footprint [108.4, 113.9, 0.2, 147.6, 138.1, 0.2]"
+    },
+    {
+      "rule_id": "slicer.support_markers",
+      "status": "PASS",
+      "method": "SLICER_DERIVED",
+      "message": "no support extrusion in G-code"
+    },
+    {
+      "rule_id": "slicer.bridge_markers",
+      "status": "REVIEW",
+      "method": "SLICER_DERIVED",
+      "message": "slicer flagged 1945 mm bridge and 9 mm overhang-wall extrusion"
+    },
+    {
+      "rule_id": "slicer.floating_shell",
+      "status": "WARNING",
+      "method": "SLICER_DERIVED",
+      "message": "slicer flagged 679 mm of 'Floating vertical shell' extrusion (a shell without a supporting layer below)"
+    },
+    {
+      "rule_id": "slicer.warnings",
+      "status": "PASS",
+      "method": "SLICER_DERIVED",
+      "message": "no actionable slicer warnings (known headless noise excluded)"
+    }
+  ]
+}

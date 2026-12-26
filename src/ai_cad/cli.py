@@ -271,6 +271,8 @@ def build_parser() -> argparse.ArgumentParser:
     z = msub.add_parser("template"); z.add_argument("--output", default="outputs/tolerance_record_template.csv")
     z = msub.add_parser("import"); z.add_argument("file")
     mt.set_defaults(fn=cmd_materials)
+    from . import cli_c
+    cli_c.register(sub)
     i = sub.add_parser("info", help="print geometry facts of a STEP or STL file")
     i.add_argument("--input", required=True)
     i.set_defaults(fn=cmd_info)

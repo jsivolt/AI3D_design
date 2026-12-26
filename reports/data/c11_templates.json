@@ -1,0 +1,612 @@
+{
+  "repeats": 5,
+  "slice": true,
+  "snapshot_before": {
+    "t": 1798327194.2652354,
+    "mem_available_mib": 9190.20703125,
+    "swap_used_mib": 2165.71484375,
+    "cpu_temp_c": 73.0,
+    "rss_mib": 506.83203125,
+    "threads": 7,
+    "fds": 4,
+    "pswpin": 450203,
+    "pswpout": 1481411,
+    "load1": 0.43212890625
+  },
+  "snapshot_after": {
+    "t": 1798327644.3656065,
+    "mem_available_mib": 9020.11328125,
+    "swap_used_mib": 2165.46484375,
+    "cpu_temp_c": 85.0,
+    "rss_mib": 1045.078125,
+    "threads": 10,
+    "fds": 4,
+    "pswpin": 450221,
+    "pswpout": 1481411,
+    "load1": 1.25341796875
+  },
+  "peak_rss_mib": 2636.4,
+  "rows": [
+    {
+      "template": "enclosure",
+      "recommended_orientation": "bottom=-Z (as modelled)",
+      "peak_rss_mib_so_far": 1482.6,
+      "validation": {
+        "quick": {
+          "overall": "FAIL",
+          "PASS": 65,
+          "WARNING": 1,
+          "FAIL": 10,
+          "REVIEW": 6,
+          "SKIPPED": 3
+        },
+        "full": {
+          "overall": "FAIL",
+          "PASS": 76,
+          "WARNING": 4,
+          "FAIL": 16,
+          "REVIEW": 10,
+          "SKIPPED": 1
+        },
+        "slice": {
+          "ok": true,
+          "time_s": 2602.944580078125,
+          "filament_g": 28.318349838256836
+        }
+      },
+      "gen": {
+        "n": 5,
+        "p50": 1.586,
+        "p95": 1.668,
+        "max": 1.668,
+        "mean": 1.594
+      },
+      "quick": {
+        "n": 5,
+        "p50": 3.639,
+        "p95": 3.767,
+        "max": 3.767,
+        "mean": 3.664
+      },
+      "full": {
+        "n": 5,
+        "p50": 9.551,
+        "p95": 9.718,
+        "max": 9.718,
+        "mean": 9.565
+      },
+      "orient": {
+        "n": 5,
+        "p50": 10.384,
+        "p95": 10.641,
+        "max": 10.641,
+        "mean": 10.395
+      },
+      "slice": {
+        "n": 1,
+        "p50": 2.276,
+        "p95": 2.276,
+        "max": 2.276,
+        "mean": 2.276
+      }
+    },
+    {
+      "template": "mounting_plate",
+      "recommended_orientation": "bottom=-Z (as modelled)",
+      "peak_rss_mib_so_far": 1482.6,
+      "validation": {
+        "quick": {
+          "overall": "WARNING",
+          "PASS": 17,
+          "WARNING": 1,
+          "FAIL": 0,
+          "REVIEW": 2,
+          "SKIPPED": 1
+        },
+        "full": {
+          "overall": "WARNING",
+          "PASS": 24,
+          "WARNING": 1,
+          "FAIL": 0,
+          "REVIEW": 3,
+          "SKIPPED": 0
+        },
+        "slice": {
+          "ok": true,
+          "time_s": 1876.3375244140625,
+          "filament_g": 21.036998748779297
+        }
+      },
+      "gen": {
+        "n": 5,
+        "p50": 0.103,
+        "p95": 0.103,
+        "max": 0.103,
+        "mean": 0.102
+      },
+      "quick": {
+        "n": 5,
+        "p50": 0.606,
+        "p95": 0.656,
+        "max": 0.656,
+        "mean": 0.616
+      },
+      "full": {
+        "n": 5,
+        "p50": 1.297,
+        "p95": 1.324,
+        "max": 1.324,
+        "mean": 1.301
+      },
+      "orient": {
+        "n": 5,
+        "p50": 5.948,
+        "p95": 6.091,
+        "max": 6.091,
+        "mean": 5.943
+      },
+      "slice": {
+        "n": 1,
+        "p50": 0.444,
+        "p95": 0.444,
+        "max": 0.444,
+        "mean": 0.444
+      }
+    },
+    {
+      "template": "l_bracket",
+      "recommended_orientation": "bottom=-Z (as modelled)",
+      "peak_rss_mib_so_far": 1482.6,
+      "validation": {
+        "quick": {
+          "overall": "WARNING",
+          "PASS": 17,
+          "WARNING": 1,
+          "FAIL": 0,
+          "REVIEW": 2,
+          "SKIPPED": 1
+        },
+        "full": {
+          "overall": "WARNING",
+          "PASS": 22,
+          "WARNING": 2,
+          "FAIL": 0,
+          "REVIEW": 5,
+          "SKIPPED": 0
+        },
+        "slice": {
+          "ok": true,
+          "time_s": 1207.6634521484375,
+          "filament_g": 4.4145002365112305
+        }
+      },
+      "gen": {
+        "n": 5,
+        "p50": 0.062,
+        "p95": 0.062,
+        "max": 0.062,
+        "mean": 0.062
+      },
+      "quick": {
+        "n": 5,
+        "p50": 0.315,
+        "p95": 0.318,
+        "max": 0.318,
+        "mean": 0.315
+      },
+      "full": {
+        "n": 5,
+        "p50": 1.273,
+        "p95": 1.421,
+        "max": 1.421,
+        "mean": 1.307
+      },
+      "orient": {
+        "n": 5,
+        "p50": 3.207,
+        "p95": 3.33,
+        "max": 3.33,
+        "mean": 3.228
+      },
+      "slice": {
+        "n": 1,
+        "p50": 0.339,
+        "p95": 0.339,
+        "max": 0.339,
+        "mean": 0.339
+      }
+    },
+    {
+      "template": "pcb_holder",
+      "recommended_orientation": "bottom=-Z (as modelled)",
+      "peak_rss_mib_so_far": 1482.6,
+      "validation": {
+        "quick": {
+          "overall": "WARNING",
+          "PASS": 35,
+          "WARNING": 1,
+          "FAIL": 0,
+          "REVIEW": 2,
+          "SKIPPED": 2
+        },
+        "full": {
+          "overall": "WARNING",
+          "PASS": 42,
+          "WARNING": 1,
+          "FAIL": 0,
+          "REVIEW": 3,
+          "SKIPPED": 1
+        },
+        "slice": {
+          "ok": true,
+          "time_s": 1511.3359375,
+          "filament_g": 13.360503196716309
+        }
+      },
+      "gen": {
+        "n": 5,
+        "p50": 0.361,
+        "p95": 0.377,
+        "max": 0.377,
+        "mean": 0.361
+      },
+      "quick": {
+        "n": 5,
+        "p50": 0.967,
+        "p95": 1.038,
+        "max": 1.038,
+        "mean": 0.982
+      },
+      "full": {
+        "n": 5,
+        "p50": 2.305,
+        "p95": 2.339,
+        "max": 2.339,
+        "mean": 2.307
+      },
+      "orient": {
+        "n": 5,
+        "p50": 5.299,
+        "p95": 5.456,
+        "max": 5.456,
+        "mean": 5.331
+      },
+      "slice": {
+        "n": 1,
+        "p50": 0.798,
+        "p95": 0.798,
+        "max": 0.798,
+        "mean": 0.798
+      }
+    },
+    {
+      "template": "adjustable_support",
+      "recommended_orientation": "bottom=-Z (as modelled)",
+      "peak_rss_mib_so_far": 1482.6,
+      "validation": {
+        "quick": {
+          "overall": "WARNING",
+          "PASS": 38,
+          "WARNING": 1,
+          "FAIL": 0,
+          "REVIEW": 2,
+          "SKIPPED": 2
+        },
+        "full": {
+          "overall": "WARNING",
+          "PASS": 51,
+          "WARNING": 2,
+          "FAIL": 0,
+          "REVIEW": 4,
+          "SKIPPED": 0
+        },
+        "slice": {
+          "ok": true,
+          "time_s": 1035.6842041015625,
+          "filament_g": 7.7882184982299805
+        }
+      },
+      "gen": {
+        "n": 5,
+        "p50": 0.13,
+        "p95": 0.159,
+        "max": 0.159,
+        "mean": 0.14
+      },
+      "quick": {
+        "n": 5,
+        "p50": 0.443,
+        "p95": 0.495,
+        "max": 0.495,
+        "mean": 0.46
+      },
+      "full": {
+        "n": 5,
+        "p50": 1.78,
+        "p95": 1.911,
+        "max": 1.911,
+        "mean": 1.81
+      },
+      "orient": {
+        "n": 5,
+        "p50": 3.781,
+        "p95": 6.447,
+        "max": 6.447,
+        "mean": 4.318
+      },
+      "slice": {
+        "n": 1,
+        "p50": 0.289,
+        "p95": 0.289,
+        "max": 0.289,
+        "mean": 0.289
+      }
+    },
+    {
+      "template": "u_bracket",
+      "recommended_orientation": "bottom=-Z (as modelled)",
+      "peak_rss_mib_so_far": 1482.6,
+      "validation": {
+        "quick": {
+          "overall": "WARNING",
+          "PASS": 17,
+          "WARNING": 1,
+          "FAIL": 0,
+          "REVIEW": 2,
+          "SKIPPED": 1
+        },
+        "full": {
+          "overall": "WARNING",
+          "PASS": 23,
+          "WARNING": 1,
+          "FAIL": 0,
+          "REVIEW": 6,
+          "SKIPPED": 0
+        },
+        "slice": {
+          "ok": true,
+          "time_s": 1280.965576171875,
+          "filament_g": 5.427450656890869
+        }
+      },
+      "gen": {
+        "n": 5,
+        "p50": 0.06,
+        "p95": 0.061,
+        "max": 0.061,
+        "mean": 0.06
+      },
+      "quick": {
+        "n": 5,
+        "p50": 0.458,
+        "p95": 0.467,
+        "max": 0.467,
+        "mean": 0.461
+      },
+      "full": {
+        "n": 5,
+        "p50": 1.807,
+        "p95": 1.842,
+        "max": 1.842,
+        "mean": 1.81
+      },
+      "orient": {
+        "n": 5,
+        "p50": 3.917,
+        "p95": 4.096,
+        "max": 4.096,
+        "mean": 3.97
+      },
+      "slice": {
+        "n": 1,
+        "p50": 0.445,
+        "p95": 0.445,
+        "max": 0.445,
+        "mean": 0.445
+      }
+    },
+    {
+      "template": "spacer",
+      "recommended_orientation": "bottom=-Z (as modelled)",
+      "peak_rss_mib_so_far": 1482.6,
+      "validation": {
+        "quick": {
+          "overall": "WARNING",
+          "PASS": 17,
+          "WARNING": 1,
+          "FAIL": 0,
+          "REVIEW": 2,
+          "SKIPPED": 1
+        },
+        "full": {
+          "overall": "WARNING",
+          "PASS": 24,
+          "WARNING": 1,
+          "FAIL": 0,
+          "REVIEW": 3,
+          "SKIPPED": 0
+        },
+        "slice": {
+          "ok": true,
+          "time_s": 610.8684692382812,
+          "filament_g": 0.5887643098831177
+        }
+      },
+      "gen": {
+        "n": 5,
+        "p50": 0.022,
+        "p95": 0.022,
+        "max": 0.022,
+        "mean": 0.022
+      },
+      "quick": {
+        "n": 5,
+        "p50": 0.492,
+        "p95": 0.505,
+        "max": 0.505,
+        "mean": 0.493
+      },
+      "full": {
+        "n": 5,
+        "p50": 0.845,
+        "p95": 0.847,
+        "max": 0.847,
+        "mean": 0.843
+      },
+      "orient": {
+        "n": 5,
+        "p50": 1.259,
+        "p95": 1.329,
+        "max": 1.329,
+        "mean": 1.275
+      },
+      "slice": {
+        "n": 1,
+        "p50": 0.888,
+        "p95": 0.888,
+        "max": 0.888,
+        "mean": 0.888
+      }
+    },
+    {
+      "template": "cable_clip",
+      "recommended_orientation": "bottom=-Z (as modelled)",
+      "peak_rss_mib_so_far": 1482.6,
+      "validation": {
+        "quick": {
+          "overall": "FAIL",
+          "PASS": 16,
+          "WARNING": 7,
+          "FAIL": 6,
+          "REVIEW": 3,
+          "SKIPPED": 1
+        },
+        "full": {
+          "overall": "FAIL",
+          "PASS": 22,
+          "WARNING": 3,
+          "FAIL": 4,
+          "REVIEW": 4,
+          "SKIPPED": 0
+        },
+        "slice": {
+          "ok": true,
+          "time_s": 651.8956909179688,
+          "filament_g": 0.9788920879364014
+        }
+      },
+      "gen": {
+        "n": 5,
+        "p50": 0.101,
+        "p95": 0.104,
+        "max": 0.104,
+        "mean": 0.101
+      },
+      "quick": {
+        "n": 5,
+        "p50": 1.213,
+        "p95": 1.282,
+        "max": 1.282,
+        "mean": 1.226
+      },
+      "full": {
+        "n": 5,
+        "p50": 2.473,
+        "p95": 2.527,
+        "max": 2.527,
+        "mean": 2.476
+      },
+      "orient": {
+        "n": 5,
+        "p50": 2.214,
+        "p95": 2.236,
+        "max": 2.236,
+        "mean": 2.203
+      },
+      "slice": {
+        "n": 1,
+        "p50": 0.944,
+        "p95": 0.944,
+        "max": 0.944,
+        "mean": 0.944
+      }
+    },
+    {
+      "template": "ventilation_panel",
+      "recommended_orientation": "bottom=-Z (as modelled)",
+      "peak_rss_mib_so_far": 2636.4,
+      "validation": {
+        "quick": {
+          "overall": "WARNING",
+          "PASS": 17,
+          "WARNING": 1,
+          "FAIL": 0,
+          "REVIEW": 2,
+          "SKIPPED": 1
+        },
+        "full": {
+          "overall": "WARNING",
+          "PASS": 24,
+          "WARNING": 1,
+          "FAIL": 0,
+          "REVIEW": 3,
+          "SKIPPED": 0
+        },
+        "slice": {
+          "ok": true,
+          "time_s": 1499.837890625,
+          "filament_g": 10.3473539352417
+        }
+      },
+      "gen": {
+        "n": 5,
+        "p50": 0.972,
+        "p95": 1.001,
+        "max": 1.001,
+        "mean": 0.98
+      },
+      "quick": {
+        "n": 5,
+        "p50": 2.62,
+        "p95": 2.763,
+        "max": 2.763,
+        "mean": 2.648
+      },
+      "full": {
+        "n": 5,
+        "p50": 6.631,
+        "p95": 6.738,
+        "max": 6.738,
+        "mean": 6.647
+      },
+      "orient": {
+        "n": 5,
+        "p50": 9.492,
+        "p95": 9.585,
+        "max": 9.585,
+        "mean": 9.475
+      },
+      "slice": {
+        "n": 1,
+        "p50": 1.007,
+        "p95": 1.007,
+        "max": 1.007,
+        "mean": 1.007
+      }
+    }
+  ],
+  "quick_p95_over_templates": {
+    "n": 9,
+    "p50": 0.656,
+    "p95": 3.767,
+    "max": 3.767,
+    "mean": 1.255
+  },
+  "full_p95_over_templates": {
+    "n": 9,
+    "p50": 1.911,
+    "p95": 9.718,
+    "max": 9.718,
+    "mean": 3.185
+  }
+}

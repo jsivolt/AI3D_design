@@ -1,0 +1,480 @@
+{
+  "thickness_accuracy": [
+    {
+      "fixture": "uniform_shell",
+      "analytic_min_mm": 2.0,
+      "measured_min_mm": 2.0000000000000004,
+      "brep_min_mm": 2.0,
+      "p01": 2.0000000000000004,
+      "p05": 2.0000000000000004,
+      "p50": 2.0000000000000004,
+      "n_regions": 0,
+      "spacing_mm": 0.893,
+      "seconds": 0.44,
+      "note": "closed-bottom open-top box, all walls 2.0 mm",
+      "abs_error_mm": 0.0,
+      "region_locations": []
+    },
+    {
+      "fixture": "stepped_plate",
+      "analytic_min_mm": 0.4,
+      "measured_min_mm": 0.4000000059604645,
+      "brep_min_mm": 0.4,
+      "p01": 0.4000000059604645,
+      "p05": 0.4000000059604645,
+      "p50": 1.600000023841858,
+      "n_regions": 2,
+      "spacing_mm": 0.442,
+      "seconds": 2.28,
+      "note": null,
+      "abs_error_mm": 0.0,
+      "region_locations": [
+        [
+          5.0,
+          -0.1,
+          0.2
+        ],
+        [
+          15.1,
+          0.1,
+          0.4
+        ]
+      ]
+    },
+    {
+      "fixture": "local_thin_floor",
+      "analytic_min_mm": 0.3,
+      "measured_min_mm": 0.2999999523162842,
+      "brep_min_mm": 0.3,
+      "p01": 0.2999999523162842,
+      "p05": 0.2999999523162842,
+      "p50": 3.0000000000000004,
+      "n_regions": 1,
+      "spacing_mm": 0.435,
+      "seconds": 0.76,
+      "note": "10x10 pocket leaves a 0.3 mm floor",
+      "abs_error_mm": 0.0,
+      "region_locations": [
+        [
+          -0.0,
+          0.0,
+          -1.4
+        ]
+      ]
+    },
+    {
+      "fixture": "plate_with_holes",
+      "analytic_min_mm": 0.5,
+      "measured_min_mm": 0.5005236424789767,
+      "brep_min_mm": 3.0,
+      "p01": 2.9999999999999996,
+      "p05": 3.0,
+      "p50": 3.0,
+      "n_regions": 1,
+      "spacing_mm": 0.419,
+      "seconds": 1.44,
+      "note": "hole 4.0 mm dia, 0.5 mm from the plate edge",
+      "abs_error_mm": 0.0005,
+      "region_locations": [
+        [
+          0.4,
+          0.1,
+          1.5
+        ]
+      ]
+    },
+    {
+      "fixture": "thin_tube",
+      "analytic_min_mm": 0.8,
+      "measured_min_mm": 0.799750809142095,
+      "brep_min_mm": 0.8,
+      "p01": 0.7997508578184807,
+      "p05": 0.79975098433241,
+      "p50": 0.7997512864511072,
+      "n_regions": 1,
+      "spacing_mm": 0.431,
+      "seconds": 10.77,
+      "note": "tube OD 20.0, wall 0.8",
+      "abs_error_mm": 0.0002,
+      "region_locations": [
+        [
+          0.0,
+          -0.1,
+          14.9
+        ]
+      ]
+    },
+    {
+      "fixture": "wedge",
+      "analytic_min_mm": 0.4,
+      "measured_min_mm": 0.40001780132015413,
+      "brep_min_mm": null,
+      "p01": 0.4224495266864294,
+      "p05": 0.5016055691335746,
+      "p50": 1.4776527992875204,
+      "n_regions": 1,
+      "spacing_mm": 0.4,
+      "seconds": 2.83,
+      "note": "wedge 0.4->2.4 mm over 40.0 mm (perpendicular thickness slightly below vertical thickness)",
+      "abs_error_mm": 0.0,
+      "region_locations": [
+        [
+          6.5,
+          0.1,
+          0.4
+        ]
+      ]
+    },
+    {
+      "fixture": "knife_edge",
+      "analytic_min_mm": 0.0,
+      "measured_min_mm": 0.0013525556053562604,
+      "brep_min_mm": null,
+      "p01": 0.09627479089555119,
+      "p05": 0.49577163747970987,
+      "p50": 5.273340035098242,
+      "n_regions": 46,
+      "spacing_mm": 0.4,
+      "seconds": 1.32,
+      "note": "triangular prism: ridge tip thickness -> 0 (real sharp edge)",
+      "abs_error_mm": 0.0014,
+      "region_locations": [
+        [
+          5.0,
+          -0.2,
+          9.7
+        ],
+        [
+          10.0,
+          -6.6,
+          0.0
+        ],
+        [
+          0.2,
+          1.2,
+          0.1
+        ],
+        [
+          0.1,
+          -6.3,
+          0.1
+        ]
+      ]
+    },
+    {
+      "fixture": "rib_on_plate",
+      "analytic_min_mm": 0.6,
+      "measured_min_mm": 0.6000000238418579,
+      "brep_min_mm": 0.6,
+      "p01": 0.6000000238418579,
+      "p05": 0.6000000238418579,
+      "p50": 2.0,
+      "n_regions": 1,
+      "spacing_mm": 0.443,
+      "seconds": 1.73,
+      "note": "0.6 mm rib on a 2.0 mm plate",
+      "abs_error_mm": 0.0,
+      "region_locations": [
+        [
+          -0.0,
+          -0.1,
+          7.0
+        ]
+      ]
+    },
+    {
+      "fixture": "standoff_thin_wall",
+      "analytic_min_mm": 0.5,
+      "measured_min_mm": 0.4998444116326332,
+      "brep_min_mm": 0.5,
+      "p01": 0.4998444748944635,
+      "p05": 0.49984458657019665,
+      "p50": 2.0,
+      "n_regions": 1,
+      "spacing_mm": 0.4,
+      "seconds": 3.19,
+      "note": "standoff OD 6.0 with 5.0 mm bore: wall 0.5 mm",
+      "abs_error_mm": 0.0002,
+      "region_locations": [
+        [
+          -0.0,
+          -0.0,
+          5.1
+        ]
+      ]
+    }
+  ],
+  "printability": {
+    "bridge": {
+      "rating": "HIGH",
+      "counts": {
+        "bridge": 1
+      },
+      "bridge_max_span": 19.598000000000003,
+      "overhang_area": 0.0,
+      "island_area": 0.0,
+      "build_ok": true,
+      "build_notes": [],
+      "findings": [
+        [
+          "print.bridge",
+          "REVIEW",
+          "HEURISTIC"
+        ],
+        [
+          "print.support_risk",
+          "WARNING",
+          "HEURISTIC"
+        ],
+        [
+          "print.real_print_quality",
+          "REVIEW",
+          "MANUAL"
+        ]
+      ]
+    },
+    "t_overhang": {
+      "rating": "HIGH",
+      "counts": {
+        "overhang": 1
+      },
+      "bridge_max_span": 0.0,
+      "overhang_area": 259.1,
+      "island_area": 0.0,
+      "build_ok": true,
+      "build_notes": [],
+      "findings": [
+        [
+          "print.overhang",
+          "WARNING",
+          "HEURISTIC"
+        ],
+        [
+          "print.support_risk",
+          "WARNING",
+          "HEURISTIC"
+        ],
+        [
+          "print.real_print_quality",
+          "REVIEW",
+          "MANUAL"
+        ]
+      ]
+    },
+    "hanging_pillar": {
+      "rating": "HIGH",
+      "counts": {
+        "island": 1
+      },
+      "bridge_max_span": 0.0,
+      "overhang_area": 0.0,
+      "island_area": 60.0,
+      "build_ok": true,
+      "build_notes": [],
+      "findings": [
+        [
+          "print.unsupported_island",
+          "FAIL",
+          "HEURISTIC"
+        ],
+        [
+          "print.support_risk",
+          "WARNING",
+          "HEURISTIC"
+        ],
+        [
+          "print.real_print_quality",
+          "REVIEW",
+          "MANUAL"
+        ]
+      ]
+    },
+    "slender_column": {
+      "rating": "NONE",
+      "counts": {
+        "slender": 1
+      },
+      "bridge_max_span": 0.0,
+      "overhang_area": 0.0,
+      "island_area": 0.0,
+      "build_ok": true,
+      "build_notes": [],
+      "findings": [
+        [
+          "print.slender",
+          "WARNING",
+          "HEURISTIC"
+        ],
+        [
+          "print.real_print_quality",
+          "REVIEW",
+          "MANUAL"
+        ]
+      ]
+    },
+    "oversize": {
+      "rating": "NONE",
+      "counts": {},
+      "bridge_max_span": 0.0,
+      "overhang_area": 0.0,
+      "island_area": 0.0,
+      "build_ok": false,
+      "build_notes": [
+        "footprint 256.00x240.00 cannot be placed inside the 256x256 bed clear of excluded zones [[0.0, 0.0, 18.0, 28.0]] (rotation about Z not tried)"
+      ],
+      "findings": [
+        [
+          "print.build_volume",
+          "FAIL",
+          "EXACT"
+        ],
+        [
+          "print.real_print_quality",
+          "REVIEW",
+          "MANUAL"
+        ]
+      ]
+    }
+  },
+  "orientation_l_bracket": {
+    "recommended": "bottom=-Z (as modelled)",
+    "sliced": true,
+    "seconds": 3.917,
+    "candidates": [
+      {
+        "name": "bottom=-Z (as modelled)",
+        "rank": 1,
+        "cost": -0.8547795297962948,
+        "slice": {
+          "ok": true,
+          "time_s": 1207.6634521484375,
+          "filament_g": 4.414498805999756,
+          "support_detected": false,
+          "wall_seconds": 0.339,
+          "errors": [],
+          "gcode": "/home/sihot/AI3D_design/outputs/phase_c/slices/orient_l_bracket/bottom__Z__as_modelled/slice/plate_1.gcode",
+          "support_override": null
+        }
+      },
+      {
+        "name": "bottom=-X",
+        "rank": 2,
+        "cost": -0.6505924756021773,
+        "slice": {
+          "ok": true,
+          "time_s": 1382.140625,
+          "filament_g": 4.424596309661865,
+          "support_detected": false,
+          "wall_seconds": 0.391,
+          "errors": [],
+          "gcode": "/home/sihot/AI3D_design/outputs/phase_c/slices/orient_l_bracket/bottom__X/slice/plate_1.gcode",
+          "support_override": null
+        }
+      },
+      {
+        "name": "bottom=-Y",
+        "rank": 3,
+        "cost": -0.11155385854066857,
+        "slice": null
+      },
+      {
+        "name": "bottom=+Y",
+        "rank": 4,
+        "cost": -0.11155385854066857,
+        "slice": null
+      },
+      {
+        "name": "bottom=+Z",
+        "rank": 5,
+        "cost": 4.779302953596448,
+        "slice": null
+      },
+      {
+        "name": "bottom=+X",
+        "rank": 6,
+        "cost": 4.890321741008508,
+        "slice": null
+      }
+    ]
+  },
+  "slicer_feedback": {
+    "ok": true,
+    "findings": [
+      [
+        "slicer.status",
+        "PASS"
+      ],
+      [
+        "slicer.gcode_integrity",
+        "PASS"
+      ],
+      [
+        "slicer.3mf_integrity",
+        "PASS"
+      ],
+      [
+        "slicer.toolpath_in_volume",
+        "PASS"
+      ],
+      [
+        "slicer.size_consistency",
+        "PASS"
+      ],
+      [
+        "slicer.empty_layers",
+        "PASS"
+      ],
+      [
+        "slicer.first_layer",
+        "PASS"
+      ],
+      [
+        "slicer.support_markers",
+        "PASS"
+      ],
+      [
+        "slicer.bridge_markers",
+        "REVIEW"
+      ],
+      [
+        "slicer.floating_shell",
+        "WARNING"
+      ],
+      [
+        "slicer.warnings",
+        "PASS"
+      ]
+    ]
+  },
+  "engine_phase_a_enclosure": {
+    "overall": "FAIL",
+    "PASS": 76,
+    "WARNING": 4,
+    "FAIL": 16,
+    "REVIEW": 10,
+    "SKIPPED": 1,
+    "timings_s": {
+      "brep": 0.1919,
+      "mesh": 0.0782,
+      "thickness": 5.6762,
+      "printability": 2.7608,
+      "assembly": 0.4824,
+      "total": 9.5978
+    }
+  },
+  "engine_cable_clip": {
+    "overall": "FAIL",
+    "PASS": 22,
+    "WARNING": 3,
+    "FAIL": 4,
+    "REVIEW": 4,
+    "SKIPPED": 0,
+    "timings_s": {
+      "brep": 0.0083,
+      "mesh": 0.0103,
+      "thickness": 2.2317,
+      "printability": 0.2469,
+      "total": 2.5221
+    }
+  }
+}

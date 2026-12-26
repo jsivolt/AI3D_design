@@ -1,0 +1,6 @@
+schema_version: 1
+name: plate_demo
+template: mounting_plate
+description: ''
+created: '2026-12-26T23:07:10+00:00'
+units: mm

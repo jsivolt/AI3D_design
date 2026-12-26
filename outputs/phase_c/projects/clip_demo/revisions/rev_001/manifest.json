@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "project": "clip_demo",
+  "rev": "rev_001",
+  "parent": null,
+  "created": "2026-12-26T23:06:46+00:00",
+  "status": "ok",
+  "template": "cable_clip",
+  "parameters": {
+    "cable_diameter": 6.0,
+    "cable_clearance": 0.3,
+    "wall": 1.6,
+    "width": 8.0,
+    "base_thickness": 2.5,
+    "base_length": 30.0,
+    "screw_hole_diameter": 3.4,
+    "opening_ratio": 0.75
+  },
+  "environment": {
+    "python": "3.10.12",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "ai_cad": "0.1.0",
+    "ai-cad": "0.1.0",
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "trimesh": "5.2.6",
+    "numpy": "2.2.6",
+    "pydantic": "2.14.4",
+    "PyYAML": "6.0.5"
+  },
+  "validation": {
+    "overall": "WARNING",
+    "counts": {
+      "PASS": 15,
+      "WARNING": 2,
+      "FAIL": 0,
+      "REVIEW": 2,
+      "SKIPPED": 1
+    }
+  },
+  "slice": null,
+  "timings_s": {
+    "build_s": 0.105,
+    "export_s": 0.025,
+    "validate_s": 0.329,
+    "total_s": 0.458
+  },
+  "files": {
+    "design.yaml": {
+      "sha256": "a98d977cf69f6739556fda79fb8f5dfbb96ac458b4b421392e7b2ca66f4dfe66",
+      "bytes": 222
+    },
+    "models/cable_clip.step": {
+      "sha256": "b8adddcf49af90c214f965726e571219a83a44a30ff7532f8c89afc7cecd55d6",
+      "bytes": 49620
+    },
+    "models/cable_clip.stl": {
+      "sha256": "abb01b9a114cab4f58d2f68273399d218643ba5b8f08361e139efd6e52d0eea9",
+      "bytes": 88884
+    },
+    "models/design_resolved.json": {
+      "sha256": "5413ecda4cf8757a3f8b1f109c5127d038398fb695332a779aa427ec269019ee",
+      "bytes": 293
+    },
+    "validation/validation.json": {
+      "sha256": "a3dff89291bcc189aaeebf839eaf4c5f0fa84cda28cf601b72f79b3e3c091a8c",
+      "bytes": 10508
+    },
+    "validation/validation.md": {
+      "sha256": "c1caab3b686b02a17363b598ac5980da3056020be9730e6f3460dc060c95d344",
+      "bytes": 3472
+    }
+  },
+  "metrics": {
+    "cable_clip.step": {
+      "volume_mm3": 802.5365022698445,
+      "bbox_mm": [
+        30.0,
+        8.0,
+        11.033300132670295
+      ],
+      "solids": 1
+    }
+  },
+  "note": "STEP files carry timestamps; compare geometry (volume/bbox), not bytes."
+}

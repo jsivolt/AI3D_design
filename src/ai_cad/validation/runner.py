@@ -69,6 +69,7 @@ def validate_directory(input_dir: str | Path, out_dir: str | Path | None = None,
         raise GeometryError(f"input directory not found: {inp}")
     out = Path(out_dir) if out_dir else inp
     out.mkdir(parents=True, exist_ok=True)
+    nominal_profile = profile is None
     profile = profile or printability.PrinterProfile()
     steps = sorted(inp.glob("*.step"))
     stls = sorted(inp.glob("*.stl"))
@@ -128,6 +129,8 @@ def validate_directory(input_dir: str | Path, out_dir: str | Path | None = None,
         "input": str(inp),
         "platform": platform.platform(),
         "printer_profile": {**profile.__dict__, "build_volume_mm": list(profile.build_volume_mm)},
+        "profile_basis": ("NOMINAL: legacy API without a PrinterProfile; 256x256x256 mm manufacturer envelope, not the slicer effective volume"
+                          if nominal_profile else "caller supplied legacy PrinterProfile"),
         "status_definitions": {
             "PASS": "check executed and criterion met", "WARNING": "criterion marginal or heuristic hint of a problem",
             "FAIL": "criterion violated (blocks use)", "REVIEW": "cannot be decided automatically; human review required",
