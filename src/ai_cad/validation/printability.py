@@ -80,7 +80,7 @@ def check_printability(rep: Report, mesh: trimesh.Trimesh, prof: PrinterProfile 
         dmin, p1 = float(d.min()), float(np.percentile(d, 1))
         rep.add(f"{p}thin_walls", "print", HEURISTIC, PASS if p1 >= prof.min_wall_mm else WARNING,
                 f"sampled local thickness (n={len(d)}): min {dmin:.2f} mm, 1st percentile {p1:.2f} mm; limit {prof.min_wall_mm} mm "
-                f"(2 x assumed {prof.nozzle_mm} mm nozzle). Random sampling can miss thin features.",
+                f"(2 x assumed {prof.nozzle_mm} mm nozzle). Random sampling can miss thin features; very small minima usually come from rays grazing edges, so the 1st percentile decides the status.",
                 {"min": dmin, "p1": p1, "n": int(len(d))}, f">= {prof.min_wall_mm} mm")
     else:
         rep.add(f"{p}thin_walls", "print", HEURISTIC, REVIEW, "thickness sampling returned no hits", None)

@@ -1,0 +1,256 @@
+{
+  "base": {
+    "return_code": 0,
+    "error_string": "Success.",
+    "estimated_time_s": 2603.09375,
+    "main_predication_s": 2199.417236328125,
+    "filament_g": 28.318349838256836,
+    "filament_len_mm": 9343.97,
+    "support_gcode_extrusion_moves": 0,
+    "extrusion_moves_by_type": {
+      "Custom": 10,
+      "Inner wall": 2796,
+      "Outer wall": 2259,
+      "Bottom surface": 404,
+      "Internal solid infill": 17056,
+      "Sparse infill": 154,
+      "Floating vertical shell": 137,
+      "Top surface": 1005,
+      "Gap infill": 7063,
+      "Bridge": 507,
+      "Overhang wall": 4
+    },
+    "has_support_type": false,
+    "gcode_outer_wall_extents_mm": [
+      59.58,
+      79.58,
+      27.8
+    ],
+    "expected_mm": [
+      60.0,
+      80.0,
+      28.0
+    ],
+    "gcode_header_time": [
+      "37m 8s",
+      "43m 23s"
+    ],
+    "settings": {
+      "enable_support": "0",
+      "support_type": "tree(auto)",
+      "layer_height": "0.2",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "printable_area": [
+        "0x0",
+        "256x0",
+        "256x256",
+        "0x256"
+      ],
+      "printable_height": "250",
+      "sparse_infill_density": "15%",
+      "wall_loops": "2",
+      "brim_type": "auto_brim",
+      "curr_bed_type": "Cool Plate",
+      "printer_model": "Bambu Lab P1S",
+      "filament_type": [
+        "PLA"
+      ],
+      "print_settings_id": "0.20mm Standard @BBL X1C",
+      "printer_settings_id": "Bambu Lab P1S 0.4 nozzle",
+      "filament_settings_id": [
+        "Bambu PLA Basic @BBL P1S 0.4 nozzle"
+      ],
+      "initial_layer_print_height": "0.2"
+    },
+    "zip_members": [
+      "[Content_Types].xml",
+      "Metadata/plate_1.json",
+      "3D/3dmodel.model",
+      "3D/_rels/3dmodel.model.rels",
+      "3D/Objects/object_1.model",
+      "Metadata/project_settings.config",
+      "Metadata/plate_1.gcode.md5",
+      "Metadata/plate_1.gcode",
+      "Metadata/_rels/model_settings.config.rels",
+      "Metadata/model_settings.config",
+      "Metadata/cut_information.xml",
+      "Metadata/slice_info.config",
+      "Metadata/filament_sequence.json",
+      "_rels/.rels"
+    ],
+    "generate_support_material_time_s": 144,
+    "triangle_count": 7120,
+    "layer_height": 0.20000000298023224
+  },
+  "lid": {
+    "return_code": 0,
+    "error_string": "Success.",
+    "estimated_time_s": 1372.461181640625,
+    "main_predication_s": 968.717529296875,
+    "filament_g": 11.53187084197998,
+    "filament_len_mm": 3805.08,
+    "support_gcode_extrusion_moves": 0,
+    "extrusion_moves_by_type": {
+      "Custom": 10,
+      "Inner wall": 464,
+      "Outer wall": 498,
+      "Gap infill": 191,
+      "Bottom surface": 670,
+      "Internal solid infill": 4083,
+      "Sparse infill": 260,
+      "Floating vertical shell": 174,
+      "Bridge": 562,
+      "Top surface": 880
+    },
+    "has_support_type": false,
+    "gcode_outer_wall_extents_mm": [
+      59.58,
+      79.579,
+      4.8
+    ],
+    "expected_mm": [
+      60.0,
+      80.0,
+      5.0
+    ],
+    "gcode_header_time": [
+      "16m 37s",
+      "22m 52s"
+    ],
+    "settings": {
+      "enable_support": "0",
+      "support_type": "tree(auto)",
+      "layer_height": "0.2",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "printable_area": [
+        "0x0",
+        "256x0",
+        "256x256",
+        "0x256"
+      ],
+      "printable_height": "250",
+      "sparse_infill_density": "15%",
+      "wall_loops": "2",
+      "brim_type": "auto_brim",
+      "curr_bed_type": "Cool Plate",
+      "printer_model": "Bambu Lab P1S",
+      "filament_type": [
+        "PLA"
+      ],
+      "print_settings_id": "0.20mm Standard @BBL X1C",
+      "printer_settings_id": "Bambu Lab P1S 0.4 nozzle",
+      "filament_settings_id": [
+        "Bambu PLA Basic @BBL P1S 0.4 nozzle"
+      ],
+      "initial_layer_print_height": "0.2"
+    },
+    "zip_members": [
+      "[Content_Types].xml",
+      "Metadata/plate_1.json",
+      "3D/3dmodel.model",
+      "3D/_rels/3dmodel.model.rels",
+      "3D/Objects/object_1.model",
+      "Metadata/project_settings.config",
+      "Metadata/plate_1.gcode.md5",
+      "Metadata/plate_1.gcode",
+      "Metadata/_rels/model_settings.config.rels",
+      "Metadata/model_settings.config",
+      "Metadata/cut_information.xml",
+      "Metadata/slice_info.config",
+      "Metadata/filament_sequence.json",
+      "_rels/.rels"
+    ],
+    "generate_support_material_time_s": 27,
+    "triangle_count": 4928,
+    "layer_height": 0.20000000298023224
+  },
+  "base_support": {
+    "return_code": 0,
+    "error_string": "Success.",
+    "estimated_time_s": 2603.09375,
+    "main_predication_s": 2199.417236328125,
+    "filament_g": 28.318349838256836,
+    "filament_len_mm": 9343.97,
+    "support_gcode_extrusion_moves": 0,
+    "extrusion_moves_by_type": {
+      "Custom": 10,
+      "Inner wall": 2796,
+      "Outer wall": 2259,
+      "Bottom surface": 404,
+      "Internal solid infill": 17056,
+      "Sparse infill": 154,
+      "Floating vertical shell": 137,
+      "Top surface": 1005,
+      "Gap infill": 7063,
+      "Bridge": 507,
+      "Overhang wall": 4
+    },
+    "has_support_type": false,
+    "gcode_outer_wall_extents_mm": [
+      59.58,
+      79.58,
+      27.8
+    ],
+    "expected_mm": [
+      60.0,
+      80.0,
+      28.0
+    ],
+    "gcode_header_time": [
+      "37m 8s",
+      "43m 23s"
+    ],
+    "settings": {
+      "enable_support": "1",
+      "support_type": "tree(auto)",
+      "layer_height": "0.2",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "printable_area": [
+        "0x0",
+        "256x0",
+        "256x256",
+        "0x256"
+      ],
+      "printable_height": "250",
+      "sparse_infill_density": "15%",
+      "wall_loops": "2",
+      "brim_type": "auto_brim",
+      "curr_bed_type": "Cool Plate",
+      "printer_model": "Bambu Lab P1S",
+      "filament_type": [
+        "PLA"
+      ],
+      "print_settings_id": "0.20mm Standard @BBL X1C (support on)",
+      "printer_settings_id": "Bambu Lab P1S 0.4 nozzle",
+      "filament_settings_id": [
+        "Bambu PLA Basic @BBL P1S 0.4 nozzle"
+      ],
+      "initial_layer_print_height": "0.2"
+    },
+    "zip_members": [
+      "[Content_Types].xml",
+      "Metadata/plate_1.json",
+      "3D/3dmodel.model",
+      "3D/_rels/3dmodel.model.rels",
+      "3D/Objects/object_1.model",
+      "Metadata/project_settings.config",
+      "Metadata/plate_1.gcode.md5",
+      "Metadata/plate_1.gcode",
+      "Metadata/_rels/model_settings.config.rels",
+      "Metadata/model_settings.config",
+      "Metadata/cut_information.xml",
+      "Metadata/slice_info.config",
+      "Metadata/filament_sequence.json",
+      "_rels/.rels"
+    ],
+    "generate_support_material_time_s": 192,
+    "triangle_count": 7120,
+    "layer_height": 0.20000000298023224
+  }
+}

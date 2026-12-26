@@ -16,7 +16,7 @@ Features are labelled with g in hundredths of mm (e.g. `15` = 0.15 mm). Print fl
 | cylinder_pin_strip.step/.stl | Round hole test, pins | 8 pins, diameter 10.00 mm, 8 mm tall, on a 1.5 mm base strip. | 132.0 x 10.0 x 9.5 |
 | screw_hole_plate.step/.stl | Screw hole test | 8 holes, diameter = 3.00 + g (M3 nominal major diameter), 6 mm plate. | 100.0 x 16.0 x 6.0 |
 | wall_thickness_test.step/.stl | Wall thickness test | 8 free-standing walls 20 mm long, 15 mm high, thickness 0.4 0.6 0.8 1.0 1.2 1.6 2.0 2.4 mm (left to right) on a 1.5 mm base. | 46.0 x 28.0 x 16.5 |
-| sliding_fit_set.step/.stl | Sliding fit test | Rail 10.00 x 6.00 x 120 mm plus 8 loose sliders with a channel (10.00+g) x (6.00+g) x 14 mm long; slider label = g in hundredths of mm. Sliders print channel-down on the bed-facing side. | 120.0 x 61.3 x 9.5 |
+| sliding_fit_set.step/.stl | Sliding fit test | Rail 10.00 x 6.00 x 120 mm plus 8 loose sliders with a channel (10.00+g) x (6.00+g) x 14 mm long; slider label = g in hundredths of mm. Each slider's channel runs along X and is open on the underside, so the channel roof is a ~10 mm bridge when printed as modelled; slide the rail through the channel. | 120.0 x 61.3 x 9.5 |
 
 ## Measuring and feedback
 

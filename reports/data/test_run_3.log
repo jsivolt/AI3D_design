@@ -1,0 +1,11 @@
+..........................................                               [100%]
+============================= slowest 8 durations ==============================
+19.39s call     tests/test_cli.py::test_calibration_cli
+15.04s setup    tests/test_calibration.py::test_all_valid_and_expected_solids
+8.48s call     tests/test_cli.py::test_generate_validate_info
+7.54s call     tests/test_cli.py::test_errors_give_nonzero_exit
+4.53s call     tests/test_cli.py::test_generate_with_override
+4.50s call     tests/test_calibration.py::test_cylinder_hole_diameters
+4.19s call     tests/test_calibration.py::test_screw_hole_diameters
+2.21s call     tests/test_cli.py::test_validate_fail_exit_code
+42 passed in 75.78s (0:01:15)

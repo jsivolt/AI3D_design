@@ -1,0 +1,3 @@
+run=1 rc=0 wall_s=77.985731444 summary=42 passed in 75.59s (0:01:15)
+run=2 rc=0 wall_s=77.368941588 summary=42 passed in 75.23s (0:01:15)
+run=3 rc=0 wall_s=77.922440581 summary=42 passed in 75.78s (0:01:15)
