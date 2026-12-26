@@ -1,0 +1,23 @@
+# Generic electronic enclosure. Dimensions are SAMPLE values for software validation,
+# NOT the dimensions of any real hardware.
+enclosure:
+  width_mm: 60
+  length_mm: 80
+  height_mm: 30
+  wall_thickness_mm: 2
+  bottom_thickness_mm: 2
+  lid_thickness_mm: 2
+  corner_radius_mm: 3
+  assembly_clearance_mm: 0.3
+pcb:            # MOCK board
+  width_mm: 50
+  length_mm: 70
+  thickness_mm: 1.6
+mounting:
+  screw_type: M3
+  standoff_height_mm: 5
+  standoff_diameter_mm: 6
+features:
+  usb_opening: true
+  ventilation: true
+  screw_mount: true

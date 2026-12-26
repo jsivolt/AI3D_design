@@ -1,0 +1,82 @@
+[
+  {
+    "operation": "Primitive solid: 20x20x20 cube (volume/bbox)",
+    "result": "PASS",
+    "detail": "volume 8000.0000, bbox 20.0x20.0x20.0",
+    "seconds": 0.008
+  },
+  {
+    "operation": "Boolean union (overlapping boxes)",
+    "result": "PASS",
+    "detail": "union volume 1500.000 (expected 1500)",
+    "seconds": 0.021
+  },
+  {
+    "operation": "Boolean cut (cylinder through cube)",
+    "result": "PASS",
+    "detail": "cut volume 6429.204 (expected 6429.204)",
+    "seconds": 0.013
+  },
+  {
+    "operation": "Hole (4 through holes in plate)",
+    "result": "PASS",
+    "detail": "4 through holes d=6: volume 11434.513 (expected 11434.513)",
+    "seconds": 0.03
+  },
+  {
+    "operation": "Fillet + Chamfer (analytic volume + combined block)",
+    "result": "PASS",
+    "detail": "fillet analytic volume ok (965.6637); chamfer analytic ok (980.0000); combined block volume 23467.422, 18 faces",
+    "seconds": 0.073
+  },
+  {
+    "operation": "Shell (open-top box, wall 2 mm)",
+    "result": "PASS",
+    "detail": "shell wall 2 mm open-top: volume 8472.000 (expected 8472)",
+    "seconds": 0.016
+  },
+  {
+    "operation": "Union+Cut: base plate with screw standoffs",
+    "result": "PASS",
+    "detail": "union posts + cut pilot holes: volume 7947.699 (expected 7947.699)",
+    "seconds": 0.052
+  },
+  {
+    "operation": "Assembly + Intersection volume (2 parts, mate)",
+    "result": "PASS",
+    "detail": "fit-state intersection volume 0.00e+00 mm^3; contact distance 0.00e+00; deliberate 1 mm overlap detected: 396.827 mm^3",
+    "seconds": 0.05
+  },
+  {
+    "operation": "Assembly STEP export + reimport",
+    "result": "PASS",
+    "detail": "assembly STEP re-imported: 2 solids",
+    "seconds": 0.032
+  },
+  {
+    "operation": "STEP export / STEP import round-trip / STL export / watertight mesh (all models)",
+    "result": "PASS",
+    "detail": [
+      "cube_20: STEP 15470 B, STL 684 B, 12 tris, vol B-rep 8000.000 / mesh 8000.000 (err 0.0000%)",
+      "plate_with_holes: STEP 34260 B, STL 102284 B, 2044 tris, vol B-rep 11434.513 / mesh 11434.748 (err 0.0020%)",
+      "filleted_block: STEP 53967 B, STL 57484 B, 1148 tris, vol B-rep 23467.422 / mesh 23466.987 (err 0.0019%)",
+      "hollow_box: STEP 30302 B, STL 1484 B, 28 tris, vol B-rep 8472.000 / mesh 8472.000 (err 0.0000%)",
+      "base_with_standoffs: STEP 46472 B, STL 202284 B, 4044 tris, vol B-rep 7947.699 / mesh 7947.389 (err 0.0039%)",
+      "assembly_part_a_peg_block: STEP 19907 B, STL 25884 B, 516 tris, vol B-rep 4628.319 / mesh 4628.058 (err 0.0056%)",
+      "assembly_part_b_socket_plate: STEP 19903 B, STL 25884 B, 516 tris, vol B-rep 15346.297 / mesh 15346.568 (err 0.0018%)"
+    ],
+    "seconds": 0.307
+  },
+  {
+    "operation": "STEP import (self-generated asset)",
+    "result": "PASS",
+    "detail": "assets/step/selftest_bracket.step imported: valid=True, volume 2195.504, faces 14",
+    "seconds": 0.088
+  },
+  {
+    "operation": "Bounding box + centre of mass",
+    "result": "PASS",
+    "detail": "bbox min=(-30.0,-20.0,-0.0) max=(30.0,20.0,5.0); center of mass (0.0, 0.0, 2.5)",
+    "seconds": 0.002
+  }
+]

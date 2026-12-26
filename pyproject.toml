@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-cad"
+version = "0.1.0"
+description = "AI parametric Code-CAD environment: CadQuery models, geometry validation, FDM calibration (Phase A)"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+  "cadquery>=2.7,<3",
+  "trimesh>=4.0",
+  "numpy>=1.26",
+  "pydantic>=2.5",
+  "pyyaml>=6.0",
+  "scipy",
+  "networkx",
+  "rtree",
+  "shapely",
+  "matplotlib",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = ["slow: slower tests"]
