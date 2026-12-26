@@ -61,7 +61,8 @@ def check_wall_thicknesses(rep: Report, cfg, base_mesh: trimesh.Trimesh, lid_mes
         rep.add(f"thickness_{name}", "walls", MEASURED, PASS if ok else FAIL, f"ray-measured {t:.3f} mm vs configured {want:.3f} mm", t, f"{want} mm +-0.05")
 
 
-def validate_directory(input_dir: str | Path, out_dir: str | Path | None = None, profile: printability.PrinterProfile | None = None) -> dict:
+def validate_directory(input_dir: str | Path, out_dir: str | Path | None = None, profile: printability.PrinterProfile | None = None,
+                       expected_solids: dict[str, int] | None = None, not_printed: set[str] | None = None) -> dict:
     t0 = time.perf_counter()
     inp = Path(input_dir)
     if not inp.is_dir():
@@ -87,7 +88,7 @@ def validate_directory(input_dir: str | Path, out_dir: str | Path | None = None,
             continue
         shapes[f.stem] = sh
         rep.add("step_import", "brep", EXACT, PASS, "STEP imported")
-        brep.check_shape(rep, sh, expect_solids=EXPECTED_SOLIDS.get(f.stem))
+        brep.check_shape(rep, sh, expect_solids={**EXPECTED_SOLIDS, **(expected_solids or {})}.get(f.stem))
     for f in stls:
         rep = Report(f.name)
         reports[f.name] = rep
@@ -100,7 +101,7 @@ def validate_directory(input_dir: str | Path, out_dir: str | Path | None = None,
         sh = shapes.get(f.stem)
         bb = [h - l for l, h in zip(*brep.tight_bbox(sh))] if sh is not None else None
         meshmod.check_mesh(rep, m, brep_bbox=bb, brep_volume=sh.Volume() if sh is not None else None)
-        if f.stem in NOT_PRINTED:
+        if f.stem in (NOT_PRINTED | set(not_printed or ())):
             rep.add("printability", "print", EXACT, SKIPPED, "mock part is not printed")
         else:
             printability.check_printability(rep, m, profile)

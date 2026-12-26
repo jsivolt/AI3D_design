@@ -23,43 +23,43 @@ class _Strict(BaseModel):
 
 
 class EnclosureDims(_Strict):
-    width_mm: float = Field(60, gt=0)       # X outer
-    length_mm: float = Field(80, gt=0)      # Y outer
-    height_mm: float = Field(30, gt=0)      # Z outer, base + lid closed
-    wall_thickness_mm: float = Field(2, ge=0.8)
-    bottom_thickness_mm: float = Field(2, ge=0.8)
-    lid_thickness_mm: float = Field(2, ge=0.8)
-    corner_radius_mm: float = Field(3, ge=0)
-    assembly_clearance_mm: float = Field(0.3, ge=0, le=2)
-    lid_lip_height_mm: float = Field(3, gt=0)
-    lid_lip_thickness_mm: float = Field(1.5, gt=0)
+    width_mm: float = Field(60, gt=0, description="outer width (X)")
+    length_mm: float = Field(80, gt=0, description="outer length (Y)")
+    height_mm: float = Field(30, gt=0, description="outer height with lid closed (Z)")
+    wall_thickness_mm: float = Field(2, ge=0.8, description="side wall thickness")
+    bottom_thickness_mm: float = Field(2, ge=0.8, description="floor thickness")
+    lid_thickness_mm: float = Field(2, ge=0.8, description="lid plate thickness")
+    corner_radius_mm: float = Field(3, ge=0, description="vertical corner radius")
+    assembly_clearance_mm: float = Field(0.3, ge=0, le=2, description="lid-to-base fit clearance (per side)")
+    lid_lip_height_mm: float = Field(3, gt=0, description="height of the lid lip that enters the base")
+    lid_lip_thickness_mm: float = Field(1.5, gt=0, description="wall thickness of the lid lip")
 
 
 class PcbParams(_Strict):
-    width_mm: float = Field(50, gt=0)
-    length_mm: float = Field(70, gt=0)
-    thickness_mm: float = Field(1.6, gt=0)
-    hole_inset_mm: float = Field(3.5, gt=0)  # mounting hole centre distance from PCB edges
+    width_mm: float = Field(50, gt=0, description="mock PCB width (software test size)")
+    length_mm: float = Field(70, gt=0, description="mock PCB length (software test size)")
+    thickness_mm: float = Field(1.6, gt=0, description="PCB thickness")
+    hole_inset_mm: float = Field(3.5, gt=0, description="mounting hole centre distance from PCB edges")
 
 
 class MountingParams(_Strict):
-    screw_type: str = "M3"
-    standoff_height_mm: float = Field(5, gt=0)
-    standoff_diameter_mm: float = Field(6, gt=0)
-    lid_boss_diameter_mm: float = Field(6, gt=0)
+    screw_type: str = Field("M3", description="screw size (M2, M2.5, M3, M4)")
+    standoff_height_mm: float = Field(5, gt=0, description="PCB standoff height")
+    standoff_diameter_mm: float = Field(6, gt=0, description="PCB standoff outer diameter")
+    lid_boss_diameter_mm: float = Field(6, gt=0, description="lid screw boss outer diameter")
 
 
 class FeatureParams(_Strict):
-    usb_opening: bool = True
-    ventilation: bool = True
-    screw_mount: bool = True
-    usb_width_mm: float = Field(12, gt=0)
-    usb_height_mm: float = Field(6, gt=0)
-    usb_x_offset_mm: float = 0
-    vent_slot_width_mm: float = Field(2, gt=0)
-    vent_slot_length_mm: float = Field(16, gt=0)
-    vent_count: int = Field(5, ge=1, le=40)
-    vent_pitch_mm: float = Field(5, gt=0)
+    usb_opening: bool = Field(True, description="cut a USB connector opening in the front wall")
+    ventilation: bool = Field(True, description="cut ventilation slots")
+    screw_mount: bool = Field(True, description="fix the lid with screws")
+    usb_width_mm: float = Field(12, gt=0, description="USB opening width")
+    usb_height_mm: float = Field(6, gt=0, description="USB opening height")
+    usb_x_offset_mm: float = Field(0, description="USB opening X offset from wall centre")
+    vent_slot_width_mm: float = Field(2, gt=0, description="ventilation slot width")
+    vent_slot_length_mm: float = Field(16, gt=0, description="ventilation slot length")
+    vent_count: int = Field(5, ge=1, le=40, description="number of ventilation slots")
+    vent_pitch_mm: float = Field(5, gt=0, description="ventilation slot pitch")
 
 
 class EnclosureConfig(_Strict):

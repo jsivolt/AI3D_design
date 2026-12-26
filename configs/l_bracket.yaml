@@ -1,0 +1,15 @@
+# ai_cad design config. Dimensions are SAMPLE values for software validation, not real hardware dimensions.
+schema_version: 1
+template: l_bracket
+units: mm
+parameters:
+  horizontal_length: 40.0
+  vertical_height: 30.0
+  width: 25.0
+  thickness: 3.0
+  inner_radius: 2.0
+  hole_diameter: 4.0
+  hole_edge_distance: 10.0
+  gusset: false
+  gusset_size: 12.0
+  gusset_thickness: 3.0

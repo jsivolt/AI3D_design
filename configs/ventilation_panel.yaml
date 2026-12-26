@@ -1,0 +1,17 @@
+# ai_cad design config. Dimensions are SAMPLE values for software validation, not real hardware dimensions.
+schema_version: 1
+template: ventilation_panel
+units: mm
+parameters:
+  width: 80.0
+  length: 60.0
+  thickness: 2.5
+  corner_radius: 3.0
+  rows: 3
+  cols: 6
+  slot_width: 2.5
+  slot_length: 10.0
+  pitch_x: 7.0
+  pitch_y: 15.0
+  mount_hole_diameter: 3.2
+  mount_hole_inset: 5.0

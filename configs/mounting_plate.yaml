@@ -1,0 +1,12 @@
+# ai_cad design config. Dimensions are SAMPLE values for software validation, not real hardware dimensions.
+schema_version: 1
+template: mounting_plate
+units: mm
+parameters:
+  width: 80.0
+  length: 100.0
+  thickness: 4.0
+  corner_radius: 3.0
+  hole_diameter: 3.4
+  hole_spacing_x: 60.0
+  hole_spacing_y: 80.0

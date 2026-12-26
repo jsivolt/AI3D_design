@@ -1,0 +1,11 @@
+# ai_cad design config. Dimensions are SAMPLE values for software validation, not real hardware dimensions.
+schema_version: 1
+template: u_bracket
+units: mm
+parameters:
+  inner_width: 40.0
+  leg_height: 30.0
+  depth: 20.0
+  thickness: 3.0
+  hole_diameter: 4.0
+  leg_holes: true

@@ -1,0 +1,13 @@
+# ai_cad design config. Dimensions are SAMPLE values for software validation, not real hardware dimensions.
+schema_version: 1
+template: cable_clip
+units: mm
+parameters:
+  cable_diameter: 6.0
+  cable_clearance: 0.3
+  wall: 1.6
+  width: 8.0
+  base_thickness: 2.5
+  base_length: 30.0
+  screw_hole_diameter: 3.4
+  opening_ratio: 0.75

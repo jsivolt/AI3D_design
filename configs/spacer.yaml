@@ -1,0 +1,9 @@
+# ai_cad design config. Dimensions are SAMPLE values for software validation, not real hardware dimensions.
+schema_version: 1
+template: spacer
+units: mm
+parameters:
+  outer_diameter: 8.0
+  inner_diameter: 3.4
+  height: 10.0
+  hex: false

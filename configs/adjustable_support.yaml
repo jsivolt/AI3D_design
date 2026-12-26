@@ -1,0 +1,14 @@
+# ai_cad design config. Dimensions are SAMPLE values for software validation, not real hardware dimensions.
+schema_version: 1
+template: adjustable_support
+units: mm
+parameters:
+  plate_length: 100.0
+  plate_width: 30.0
+  plate_thickness: 4.0
+  slot_length: 50.0
+  slot_width: 5.5
+  post_height: 40.0
+  post_thickness: 4.0
+  foot_length: 20.0
+  position_mm: 0.0
